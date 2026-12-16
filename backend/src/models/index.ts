@@ -165,7 +165,7 @@ const settingSchema = new Schema(
     phoneTel: { type: String, trim: true, maxlength: 20, default: '+919780176249' },
     whatsappNumber: { type: String, trim: true, maxlength: 20, default: '919780176249' },
     whatsappMessage: { type: String, trim: true, maxlength: 200, default: "Hello Monia, I'd like to enquire about makeup services." },
-    email: { type: String, trim: true, lowercase: true, maxlength: 120, default: '' },
+    email: { type: String, trim: true, lowercase: true, maxlength: 120, default: 'moniathaur285@gmail.com' },
     address: { type: String, trim: true, maxlength: 200, default: '' },
     hours: { type: String, trim: true, maxlength: 100, default: '' },
     instagramHandle: { type: String, trim: true, maxlength: 60, default: '@monia_makeupartist' },

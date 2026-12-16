@@ -51,7 +51,7 @@ export const site = {
   tagline: 'Beauty, composed.',
   description: 'Bridal and occasion makeup artistry by Monia.',
   phone: { display: '+91 97801 76249', tel: '+919780176249', whatsapp: '919780176249' },
-  email: '', // add when available
+  email: 'moniathaur285@gmail.com',
   address: '', // add when available, shown on Contact page and footer only if set
   city: '', // add when available
   hours: '', // e.g. 'Mon-Sat, 10am - 7pm'. Hidden when empty
