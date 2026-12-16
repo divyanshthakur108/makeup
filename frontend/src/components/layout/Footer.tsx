@@ -1,9 +1,11 @@
 import { Link } from 'react-router-dom';
-import { nav, services, site } from '@/content/site';
-import { telLink, waLink } from '@/lib/contact';
+import { nav } from '@/content/site';
+import { useServices, useContact } from '@/hooks/useContent';
 import { Logo } from './Header';
 
 export function Footer() {
+  const { site, telLink, waLink } = useContact();
+  const services = useServices();
   return (
     <footer className="bg-charcoal text-ivory/75">
       <div className="container-luxe grid gap-12 py-16 md:grid-cols-4">

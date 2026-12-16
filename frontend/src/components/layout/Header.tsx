@@ -1,11 +1,12 @@
 import { useEffect, useState } from 'react';
 import { Link, NavLink, useLocation } from 'react-router-dom';
 import { AnimatePresence, motion } from 'framer-motion';
-import { nav, site } from '@/content/site';
-import { telLink } from '@/lib/contact';
+import { nav } from '@/content/site';
+import { useContact } from '@/hooks/useContent';
 import { startScroll, stopScroll } from '@/lib/smoothScroll';
 
 export function Logo({ className = '', light = false }: { className?: string; light?: boolean }) {
+  const { site } = useContact();
   return (
     <Link to="/" aria-label={`${site.name} - home`} className={`inline-flex flex-col leading-none ${className}`}>
       <span className={`font-display text-[2rem] italic ${light ? 'text-ivory' : 'text-charcoal'}`}>{site.shortName}</span>
@@ -18,6 +19,7 @@ export function Header() {
   const [open, setOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
   const { pathname } = useLocation();
+  const { site, telLink } = useContact();
 
   useEffect(() => {
     setOpen(false);

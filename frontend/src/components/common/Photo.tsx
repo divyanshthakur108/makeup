@@ -41,7 +41,7 @@ export function Photo({
   const override = useSiteImages().data?.[slot ?? ''];
   const aspect = ratio ?? (entry ? `${entry.width}/${entry.height}` : '4/5');
   const text = alt ?? override?.alt ?? entry?.alt ?? label ?? '';
-  const url = override?.url ?? src;
+  const url = src ?? override?.url;
   const ref = useRef<HTMLDivElement>(null);
   const imgRef = useRef<HTMLImageElement>(null);
   const [loaded, setLoaded] = useState(false);

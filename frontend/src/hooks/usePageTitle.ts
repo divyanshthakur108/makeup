@@ -1,8 +1,9 @@
 import { useEffect } from 'react';
-import { site } from '@/content/site';
+import { useSite } from '@/hooks/useContent';
 
 export function usePageTitle(title?: string) {
+  const site = useSite();
   useEffect(() => {
     document.title = title ? `${title} | ${site.name}` : `${site.name} | ${site.tagline}`;
-  }, [title]);
+  }, [title, site.name, site.tagline]);
 }

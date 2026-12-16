@@ -2,9 +2,9 @@ import { useState, type FormEvent } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
 import { useMutation } from '@tanstack/react-query';
 import { z } from 'zod';
-import { faqs, services, site } from '@/content/site';
+import { faqs } from '@/content/site';
 import { api, ApiError } from '@/lib/api';
-import { waLink } from '@/lib/contact';
+import { useContact, useServices } from '@/hooks/useContent';
 import { usePageTitle } from '@/hooks/usePageTitle';
 import { PageHero } from '@/components/common/PageHero';
 import { Field } from '@/components/ui/Field';
@@ -14,7 +14,8 @@ import { SectionHeading } from '@/components/common/SectionHeading';
 
 const schema = z.object({
   name: z.string().trim().min(2, 'Please enter your name'),
-  phone: z.string().trim().regex(/^[+\d][\d\s-]{7,15}$/, 'Enter a valid phone number'),
+  phone: z.string().trim().regex(/^\+?\d[\d\s-]{7,17}$/, 'Enter a valid phone number'),
+  email: z.union([z.literal(''), z.email('Enter a valid email address')]).optional(),
   service: z.string().min(1, 'Please choose a service'),
   eventDate: z.string().min(1, 'Please choose your event date'),
   location: z.string().trim().max(120).optional(),
@@ -25,13 +26,20 @@ type Errors = Partial<Record<keyof Values, string>>;
 
 export default function Booking() {
   usePageTitle('Book Appointment');
+  const { site, waLink } = useContact();
+  const services = useServices();
   const [params] = useSearchParams();
   const preset = services.find((s) => s.slug === params.get('service'))?.slug ?? '';
-  const [v, setV] = useState<Values>({ name: '', phone: '', service: preset, eventDate: '', location: '', message: '' });
+  const [v, setV] = useState<Values>({ name: '', phone: '', email: '', service: preset, eventDate: '', location: '', message: '' });
   const [errors, setErrors] = useState<Errors>({});
   const set = (k: keyof Values) => (e: { target: { value: string } }) => setV((p) => ({ ...p, [k]: e.target.value }));
 
-  const mutation = useMutation({ mutationFn: (body: Values) => api('/bookings', { method: 'POST', body: JSON.stringify(body) }) });
+  const mutation = useMutation({
+    mutationFn: (body: Values) => api('/appointments', { method: 'POST', json: body }),
+    onError: (err) => {
+      if (err instanceof ApiError && err.status === 400) setErrors(err.fields as Errors);
+    },
+  });
 
   const submit = (e: FormEvent) => {
     e.preventDefault();
@@ -52,6 +60,7 @@ export default function Booking() {
   const serviceTitle = services.find((s) => s.slug === v.service)?.title ?? 'makeup';
   const wa = waLink(`Hello Monia, I'd like to book ${serviceTitle}${v.eventDate ? ` on ${v.eventDate}` : ''}${v.location ? ` in ${v.location}` : ''}. My name is ${v.name || '[name]'}.`);
   const today = new Date().toISOString().split('T')[0];
+  const err = mutation.error;
 
   return (
     <>
@@ -68,6 +77,7 @@ export default function Booking() {
             <form onSubmit={submit} noValidate className="grid gap-x-10 gap-y-8 md:grid-cols-2" aria-label="Booking enquiry">
               <Field label="Full name" autoComplete="name" value={v.name} onChange={set('name')} error={errors.name} />
               <Field label="Phone / WhatsApp" type="tel" autoComplete="tel" placeholder="+91" value={v.phone} onChange={set('phone')} error={errors.phone} />
+              <Field label="Email (optional)" type="email" autoComplete="email" value={v.email} onChange={set('email')} error={errors.email} />
               <div>
                 <label htmlFor="service" className="label">Service</label>
                 <select id="service" className={`field ${errors.service ? 'field-error' : ''}`} value={v.service} onChange={set('service')} aria-invalid={!!errors.service}>
@@ -80,9 +90,7 @@ export default function Booking() {
                 {errors.service && <p className="error-text">{errors.service}</p>}
               </div>
               <Field label="Event date" type="date" min={today} value={v.eventDate} onChange={set('eventDate')} error={errors.eventDate} />
-              <div className="md:col-span-2">
-                <Field label="Event location (optional)" placeholder="Venue or city" value={v.location} onChange={set('location')} />
-              </div>
+              <Field label="Event location (optional)" placeholder="Venue or city" value={v.location} onChange={set('location')} error={errors.location} />
               <div className="md:col-span-2">
                 <label htmlFor="message" className="label">Message (optional)</label>
                 <textarea id="message" rows={4} className="field resize-none" placeholder="Tell us about your outfit, the look you love, or any questions." value={v.message} onChange={set('message')} />
@@ -90,9 +98,11 @@ export default function Booking() {
               </div>
               {mutation.isError && (
                 <p role="alert" className="error-text md:col-span-2">
-                  {mutation.error instanceof ApiError && mutation.error.status === 400
-                    ? 'Please check your details and try again.'
-                    : 'We could not send your enquiry right now. Please use WhatsApp or call instead.'}
+                  {err instanceof ApiError && err.status === 400
+                    ? 'Please check the highlighted details and try again.'
+                    : err instanceof ApiError && err.status === 429
+                      ? err.message
+                      : 'We could not send your enquiry right now. Please use WhatsApp or call instead.'}
                 </p>
               )}
               <div className="flex flex-wrap items-center gap-4 md:col-span-2">

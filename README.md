@@ -48,13 +48,22 @@ All copy, services, FAQs, gallery, testimonials and contact details live in `fro
 ## Brand assets
 `frontend/src/assets/brand/` holds the SVG logo concepts (regenerate with `node scripts/build-logos.mjs` in `frontend/`). Screenshots of every page at desktop, tablet and mobile are in `docs/screenshots/`.
 
+## Backend, admin dashboard and API
+
+The backend (`backend/`) provides secure admin login with roles, CRUD for services, portfolio, gallery categories, testimonials, appointment requests, contact messages, website settings and media uploads. Every public page and form on the site reads and writes through this API.
+
+- **API reference:** `backend/docs/API.md`
+- **Tests:** `cd backend && npm test` (isolated database, never touches real data)
+- **First run:** set ADMIN_EMAIL and ADMIN_PASSWORD in `backend/.env`, then `npm run seed:admin` and `npm run seed:content`
+- **Dashboard:** open `/admin` on the site and sign in. Manage enquiries, services, portfolio, photos, settings and team members from there.
+- **Storage:** local disk in development; set `STORAGE_DRIVER=s3` plus the S3 variables for production object storage.
+
 ## Photography and replacing images
 
-The site currently shows **licensed Unsplash stock photos as demonstration content**. They are not Monia's work and the people shown are not Monia. Sources and photographer credits: `frontend/IMAGE_CREDITS.md` and the public `/credits` page. Set `demoContent: false` in `frontend/src/content/site.ts` to remove the demo labels once real photos are in.
+The site currently shows **licensed Unsplash stock photos as demonstration content**. They are not Monia's work and the people shown are not Monia. Sources and credits: `frontend/IMAGE_CREDITS.md` and the public `/credits` page. In the admin dashboard, **Site settings → demonstration photography** removes the labels once real photos are in.
 
-- Originals are preserved in `frontend/assets-source/photos/` (never served). `npm run` is not needed: `node scripts/fetch-photos.mjs` downloads them, and `node scripts/build-images.mjs` creates AVIF + WebP at 480/960/1600 px in `public/images/` plus `src/content/imageManifest.json` (dimensions, blur placeholder, credits).
-- **Replace any image from the admin dashboard**: set `ADMIN_EMAIL` and `ADMIN_PASSWORD` in `backend/.env`, run `npm run seed:admin` in `backend`, then open `/admin`, sign in and use "Replace" on any image ("Restore original" undoes it). Uploads are re-encoded to WebP, stored in `backend/uploads/` and recorded in MongoDB (`SiteImage`). API: `GET /api/images`, `PUT|DELETE /api/images/:slot` (admin only).
-- In production serve `/uploads` from the API origin (the dev proxy handles it locally).
+- Originals are preserved in `frontend/assets-source/photos/`. `node scripts/fetch-photos.mjs` downloads them and `node scripts/build-images.mjs` creates AVIF + WebP sizes and the manifest.
+- **Replace any photo from the dashboard:** *Demo photos* swaps a built-in image; *Media library* uploads new ones to use on services and portfolio items.
 
 ## Motion
 

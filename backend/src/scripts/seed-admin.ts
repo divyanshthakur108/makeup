@@ -1,9 +1,9 @@
 import bcrypt from 'bcryptjs';
 import mongoose from 'mongoose';
 import { env } from '../config/env.js';
-import { User } from '../models/User.js';
+import { User } from '../models/index.js';
 
-/** Creates or updates the admin from ADMIN_EMAIL / ADMIN_PASSWORD in backend/.env. Usage: npm run seed:admin */
+/** Creates or updates the first admin from ADMIN_EMAIL / ADMIN_PASSWORD in backend/.env. Usage: npm run seed:admin */
 const email = process.env.ADMIN_EMAIL?.trim().toLowerCase();
 const password = process.env.ADMIN_PASSWORD;
 if (!email || !password || password.length < 10) {
@@ -12,6 +12,10 @@ if (!email || !password || password.length < 10) {
 }
 await mongoose.connect(env.MONGODB_URI);
 const passwordHash = await bcrypt.hash(password, 12);
-await User.findOneAndUpdate({ email }, { email, passwordHash, role: 'admin' }, { upsert: true });
-console.log(`Admin account ready for ${email}`);
+const user = await User.findOneAndUpdate(
+  { email },
+  { email, passwordHash, role: 'admin', active: true, name: process.env.ADMIN_NAME?.trim() || 'Admin', $inc: { tokenVersion: 1 } },
+  { upsert: true, returnDocument: 'after' },
+);
+console.log(`Admin account ready for ${user.email}`);
 await mongoose.disconnect();

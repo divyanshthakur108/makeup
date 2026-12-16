@@ -1,7 +1,8 @@
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { AnimatePresence, motion } from 'framer-motion';
-import { beforeAfter, portfolio, portfolioCategories, site } from '@/content/site';
+import { beforeAfter } from '@/content/site';
+import { useCategories, usePortfolio, useSite } from '@/hooks/useContent';
 import { usePageTitle } from '@/hooks/usePageTitle';
 import { PageHero } from '@/components/common/PageHero';
 import { Photo } from '@/components/common/Photo';
@@ -13,7 +14,10 @@ import { ease } from '@/lib/motion';
 
 export default function Portfolio() {
   usePageTitle('Portfolio');
-  const [cat, setCat] = useState<(typeof portfolioCategories)[number]>('All');
+  const site = useSite();
+  const portfolio = usePortfolio();
+  const portfolioCategories = ['All', ...useCategories()];
+  const [cat, setCat] = useState('All');
   const [idx, setIdx] = useState<number | null>(null);
   const items = cat === 'All' ? portfolio : portfolio.filter((p) => p.category === cat);
 

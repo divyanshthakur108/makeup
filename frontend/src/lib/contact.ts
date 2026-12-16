@@ -1,5 +1,2 @@
-import { site } from '@/content/site';
-
-export const waLink = (text: string = site.whatsappMessage) =>
-  `https://wa.me/${site.phone.whatsapp}?text=${encodeURIComponent(text)}`;
-export const telLink = `tel:${site.phone.tel}`;
+// Contact links now come from the website settings API: see useContact() in hooks/useContent.ts
+export { useContact } from '@/hooks/useContent';

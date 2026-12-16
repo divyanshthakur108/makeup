@@ -1,4 +1,5 @@
-import { about, site } from '@/content/site';
+import { about } from '@/content/site';
+import { useSite } from '@/hooks/useContent';
 import { usePageTitle } from '@/hooks/usePageTitle';
 import { PageHero } from '@/components/common/PageHero';
 import { Photo } from '@/components/common/Photo';
@@ -8,6 +9,7 @@ import { BookingCta } from '@/components/common/Sections';
 
 export default function About() {
   usePageTitle('About');
+  const site = useSite();
   return (
     <>
       <PageHero eyebrow="About" title={about.heading} text={about.intro} image="studio-getting-ready" />

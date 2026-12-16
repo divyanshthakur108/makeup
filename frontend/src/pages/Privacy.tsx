@@ -1,4 +1,4 @@
-import { site } from '@/content/site';
+import { useSite } from '@/hooks/useContent';
 import { usePageTitle } from '@/hooks/usePageTitle';
 import { PageHero } from '@/components/common/PageHero';
 
@@ -13,6 +13,7 @@ const sections = [
 
 export default function Privacy() {
   usePageTitle('Privacy Policy');
+  const site = useSite();
   return (
     <>
       <PageHero eyebrow="Legal" title="Privacy Policy" text={`Last updated ${site.privacyUpdated}`} />

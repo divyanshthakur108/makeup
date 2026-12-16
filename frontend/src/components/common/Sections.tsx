@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
-import { about, featuredPortfolio, instagramTiles, portfolio, services, site, testimonials } from '@/content/site';
+import { about, instagramTiles } from '@/content/site';
+import { useServices, usePortfolio, useSite, useTestimonials } from '@/hooks/useContent';
 import { fadeUp, stagger } from '@/lib/motion';
 import { Photo } from './Photo';
 import { Reveal } from './Reveal';
@@ -10,6 +11,7 @@ import { ParallaxBand } from './ParallaxBand';
 import { Bloom } from './Bloom';
 
 export function Marquee() {
+  const services = useServices();
   const words = services.map((s) => s.title.replace(' Makeup', ''));
   const row = [...words, ...words];
   return (
@@ -27,13 +29,14 @@ export function Marquee() {
 }
 
 export function ServicesGrid({ featuredOnly = true }: { featuredOnly?: boolean }) {
+  const services = useServices();
   const list = featuredOnly ? services.filter((s) => s.featured) : services;
   return (
     <motion.div variants={stagger(0.12)} initial="hidden" whileInView="show" viewport={{ once: true, margin: '-60px' }} className="grid grid-cols-2 gap-4 md:gap-6 lg:grid-cols-4">
       {list.map((s, i) => (
         <motion.div key={s.slug} variants={fadeUp} className={i % 2 ? 'lg:mt-12' : ''}>
           <Link to={`/booking?service=${s.slug}`} className="tap group block">
-            <Photo slot={s.image} alt={s.title} ratio="3/4" tone={i} reveal="none" sizes="(min-width:1024px) 25vw, 50vw" />
+            <Photo slot={s.image} src={s.imageUrl} alt={s.title} ratio="3/4" tone={i} reveal="none" sizes="(min-width:1024px) 25vw, 50vw" />
             <div className="pt-4 text-center md:pt-5">
               <h3 className="font-display text-xl transition-colors duration-500 group-hover:text-champagne-dark md:text-2xl">{s.title}</h3>
               <p className="mt-1 text-sm text-charcoal-soft">{s.short}</p>
@@ -47,14 +50,15 @@ export function ServicesGrid({ featuredOnly = true }: { featuredOnly?: boolean }
 }
 
 export function PortfolioPreview() {
-  const items = featuredPortfolio.map((slot) => portfolio.find((p) => p.slot === slot)!).filter(Boolean);
+  const all = usePortfolio();
+  const items = [...all.filter((p) => p.featured), ...all.filter((p) => !p.featured)].slice(0, 6);
   const ratios = ['4/5', '1/1', '3/4', '3/4', '4/5', '1/1'];
   return (
     <motion.div variants={stagger(0.1)} initial="hidden" whileInView="show" viewport={{ once: true, margin: '-60px' }} className="grid grid-cols-2 items-start gap-3 md:grid-cols-3 md:gap-5">
       {items.map((p, i) => (
         <motion.div key={p.id} variants={fadeUp} className={i === 1 || i === 4 ? 'md:mt-10' : ''}>
           <Link to="/portfolio" aria-label={`${p.title} - view portfolio`} className="tap group relative block">
-            <Photo slot={p.slot} alt={p.alt} ratio={ratios[i]} reveal="none" demo sizes="(min-width:768px) 33vw, 50vw" />
+            <Photo slot={p.slot} src={p.src} alt={p.alt} ratio={ratios[i]} reveal="none" demo sizes="(min-width:768px) 33vw, 50vw" />
             <span className="pointer-events-none absolute inset-x-0 bottom-0 translate-y-2 bg-gradient-to-t from-charcoal/70 to-transparent p-4 text-xs uppercase tracking-luxe text-ivory opacity-0 transition duration-500 ease-luxe group-hover:translate-y-0 group-hover:opacity-100">
               {p.category}
             </span>
@@ -97,6 +101,8 @@ export function AboutTeaser() {
 }
 
 export function Testimonials() {
+  const testimonials = useTestimonials();
+  const site = useSite();
   return (
     <section className="section bg-blush-light">
       <div className="container-luxe">
@@ -127,6 +133,7 @@ export function Testimonials() {
 }
 
 export function InstagramSection() {
+  const site = useSite();
   return (
     <section className="section">
       <div className="container-luxe">

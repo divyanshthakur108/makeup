@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useRef } from 'react';
 import { AnimatePresence, motion, type PanInfo } from 'framer-motion';
-import { site, type PortfolioItem } from '@/content/site';
+import type { PortfolioItem } from '@/content/site';
+import { useSite } from '@/hooks/useContent';
 import { startScroll, stopScroll } from '@/lib/smoothScroll';
 import { ease } from '@/lib/motion';
 import { Photo, hasImage, manifest } from './Photo';
@@ -9,6 +10,7 @@ export function Lightbox({ items, index, onClose, onChange }: {
   items: PortfolioItem[]; index: number | null; onClose: () => void; onChange: (i: number) => void;
 }) {
   const closeRef = useRef<HTMLButtonElement>(null);
+  const site = useSite();
   const open = index !== null;
   const go = useCallback((d: number) => { if (index !== null) onChange((index + d + items.length) % items.length); }, [index, items.length, onChange]);
 

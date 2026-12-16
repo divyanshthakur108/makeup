@@ -1,3 +1,4 @@
+import { lazy, Suspense } from 'react';
 import { createBrowserRouter } from 'react-router-dom';
 import { Layout } from '@/components/layout/Layout';
 import Home from '@/pages/Home';
@@ -9,7 +10,8 @@ import Contact from '@/pages/Contact';
 import Faq from '@/pages/Faq';
 import Privacy from '@/pages/Privacy';
 import Credits from '@/pages/Credits';
-import Admin from '@/pages/Admin';
+
+const Admin = lazy(() => import('@/pages/admin/AdminApp'));
 import NotFound from '@/pages/NotFound';
 
 export const router = createBrowserRouter([
@@ -25,7 +27,7 @@ export const router = createBrowserRouter([
       { path: '/faq', element: <Faq /> },
       { path: '/privacy', element: <Privacy /> },
       { path: '/credits', element: <Credits /> },
-      { path: '/admin', element: <Admin /> },
+      { path: '/admin', element: <Suspense fallback={null}><Admin /></Suspense> },
       { path: '*', element: <NotFound /> },
     ],
   },

@@ -17,7 +17,7 @@ export interface Service {
 
 export interface PortfolioItem {
   id: string;
-  category: PortfolioCategory;
+  category: string;
   title: string;
   alt: string;
   slot?: string; // image key (see imageManifest.json / admin dashboard)

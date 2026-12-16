@@ -1,6 +1,7 @@
-import { waLink } from '@/lib/contact';
+import { useContact } from '@/hooks/useContent';
 
 export function WhatsAppButton() {
+  const { waLink } = useContact();
   return (
     <a
       href={waLink()} target="_blank" rel="noopener noreferrer" aria-label="Chat with Monia on WhatsApp"
