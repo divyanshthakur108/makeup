@@ -49,7 +49,7 @@ export function Overview({ go }: { go: (tab: string) => void }) {
             <ul className="divide-y divide-champagne/30 border-y border-champagne/30">
               {s.upcoming.map((a) => (
                 <li key={a._id} className="flex items-center gap-3 py-3">
-                  <div className="w-24 shrink-0 text-sm">{fmtDate(a.eventDate)}</div>
+                  <div className="w-24 shrink-0 text-sm">{fmtDate(a.eventDate)}{a.preferredTime ? <span className="block text-xs text-charcoal-muted">{String(a.preferredTime)}</span> : null}</div>
                   <div className="min-w-0 flex-1"><p className="truncate">{String(a.name)}</p><p className="truncate text-xs text-charcoal-muted">{String(a.service)}{a.location ? ` · ${String(a.location)}` : ''}</p></div>
                   <Badge tone={STATUS_TONE[String(a.status)]}>{cap(String(a.status))}</Badge>
                 </li>

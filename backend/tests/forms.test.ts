@@ -46,7 +46,7 @@ describe('appointment requests', () => {
   it('admin can filter, update status/notes and delete; the public cannot read', async () => {
     expect((await api().get('/api/admin/appointments')).status).toBe(401);
     const created = (await api().post('/api/appointments').send({ ...valid(), name: 'Status Test' })).body.data;
-    const upd = await api().put(`/api/admin/appointments/${created.id}`).set(editor.auth).send({ status: 'confirmed', adminNotes: 'Advance paid' });
+    const upd = await api().put(`/api/admin/appointments/${created.id}`).set(editor.auth).send({ status: 'confirmed', preferredTime: '10:00', adminNotes: 'Advance paid' });
     expect(upd.body.data).toMatchObject({ status: 'confirmed', adminNotes: 'Advance paid' });
     expect((await api().put(`/api/admin/appointments/${created.id}`).set(editor.auth).send({ status: 'bogus' })).status).toBe(400);
     const confirmed = await api().get('/api/admin/appointments?status=confirmed').set(editor.auth);

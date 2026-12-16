@@ -84,9 +84,42 @@ export const testimonials = crud({
   filter: (f) => (f.published !== undefined ? { published: f.published } : {}),
 });
 
+/** A confirmed appointment blocks this many minutes (makeup + travel); two confirmed bookings may not overlap. */
+export const APPOINTMENT_BLOCK_MINUTES = 180;
+const toMinutes = (t: string) => Number(t.slice(0, 2)) * 60 + Number(t.slice(3, 5));
+
+/**
+ * Rejects a change that would leave two confirmed appointments on the same day closer
+ * than APPOINTMENT_BLOCK_MINUTES. A booking needs a time before it can be confirmed.
+ */
+async function assertNoConflict(data: Record<string, unknown>, id?: string) {
+  const current = id ? await Appointment.findById(id) : null;
+  if (id && !current) throw new AppError(404, 'Appointment not found');
+  const status = (data.status ?? current?.status) as string | undefined;
+  if (status !== 'confirmed') return;
+  const date = (data.eventDate ?? current?.eventDate) as Date | undefined;
+  const time = (data.preferredTime !== undefined ? data.preferredTime : current?.preferredTime) as string | undefined;
+  if (!date) return;
+  if (!time) throw new AppError(409, 'Set the appointment time before confirming', [{ path: 'preferredTime', message: 'A time is needed to check for clashes' }]);
+  const day = new Date(date);
+  day.setUTCHours(0, 0, 0, 0);
+  const next = new Date(day.getTime() + 86400000);
+  const others = await Appointment.find({ status: 'confirmed', eventDate: { $gte: day, $lt: next }, ...(id ? { _id: { $ne: id } } : {}) });
+  const clash = others.find((o) => o.preferredTime && Math.abs(toMinutes(o.preferredTime) - toMinutes(time)) < APPOINTMENT_BLOCK_MINUTES);
+  if (clash) {
+    throw new AppError(409, `This clashes with a confirmed appointment for ${clash.name} at ${clash.preferredTime}. Appointments need at least ${APPOINTMENT_BLOCK_MINUTES / 60} hours between them.`, [
+      { path: 'preferredTime', message: `Clashes with ${clash.name} at ${clash.preferredTime}` },
+    ]);
+  }
+}
+
 export const appointments = crud({
   model: Appointment,
   label: 'Appointment',
+  prepare: async (data, id) => {
+    await assertNoConflict(data, id);
+    return data;
+  },
   searchFields: ['name', 'phone', 'email', 'service', 'location'],
   sort: { createdAt: -1 },
   filter: (f) => {

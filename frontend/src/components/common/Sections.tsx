@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
-import { about, instagramTiles } from '@/content/site';
+import { about } from '@/content/site';
+import { ContactActions } from './ContactActions';
 import { useServices, usePortfolio, useSite, useTestimonials } from '@/hooks/useContent';
 import { fadeUp, stagger } from '@/lib/motion';
 import { Photo } from './Photo';
@@ -134,17 +135,23 @@ export function Testimonials() {
   );
 }
 
+/**
+ * A curated gallery that links to the Instagram profile. A live feed needs Instagram API credentials
+ * (a professional account plus a Meta app token), so until those exist we show hand-picked portfolio photos.
+ */
 export function InstagramSection() {
   const site = useSite();
+  const all = usePortfolio();
+  const tiles = [...all.filter((p) => p.featured), ...all.filter((p) => !p.featured)].slice(0, 6);
   return (
     <section className="section">
       <div className="container-luxe">
-        <SectionHeading eyebrow="Instagram" title={site.instagram.handle} text="Follow along for recent looks and behind-the-scenes moments." />
+        <SectionHeading eyebrow="Instagram" title={site.instagram.handle} text="A few favourite looks. See the latest work and behind-the-scenes moments on Instagram." />
         <div className="grid grid-cols-3 gap-2 md:grid-cols-6 md:gap-3">
-          {instagramTiles.map((t, i) => (
-            <Reveal key={i} delay={i * 0.05}>
-              <a href={site.instagram.url} target="_blank" rel="noopener noreferrer" aria-label="Open Instagram" className="tap block">
-                <Photo src={t.src} alt={t.alt} ratio="1/1" tone={i + 1} reveal="none" />
+          {tiles.map((t, i) => (
+            <Reveal key={t.id} delay={i * 0.05}>
+              <a href={site.instagram.url} target="_blank" rel="noopener noreferrer" aria-label={`${t.title}. Open ${site.instagram.handle} on Instagram`} className="tap block">
+                <Photo slot={t.slot} src={t.src} alt={t.alt} ratio="1/1" tone={i + 1} reveal="none" demo={site.demoContent} sizes="(min-width:768px) 16vw, 33vw" />
               </a>
             </Reveal>
           ))}
@@ -163,6 +170,8 @@ export function BookingCta({ dark = true }: { dark?: boolean }) {
         <p className={`eyebrow ${dark ? '!text-champagne-light' : ''}`}>Reserve your date</p>
         <SplitText className={`display-lg mx-auto mt-3 max-w-2xl ${dark ? '!text-ivory' : ''}`}>{site.home.ctaHeading}</SplitText>
         <Link to="/booking" className="btn-gold mt-10">Book Appointment</Link>
+        <p className={`mx-auto mt-6 max-w-md text-sm ${dark ? 'text-ivory/70' : 'text-charcoal-muted'}`}>Send a request and Monia confirms your date personally. Prefer to talk?</p>
+        <ContactActions dark={dark} className="mt-4 justify-center" />
       </Reveal>
     </div>
   );

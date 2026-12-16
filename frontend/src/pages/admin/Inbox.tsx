@@ -14,6 +14,7 @@ function Item({ kind, r }: { kind: Kind; r: Row }) {
   const [open, setOpen] = useState(false);
   const [notes, setNotes] = useState(String(r.adminNotes ?? ''));
   const [date, setDate] = useState(r.eventDate ? isoDay(r.eventDate) : '');
+  const [time, setTime] = useState(String(r.preferredTime ?? ''));
   const [confirmCancel, setConfirmCancel] = useState(false);
   const refresh = () => Promise.all([qc.invalidateQueries({ queryKey: ['admin', kind] }), qc.invalidateQueries({ queryKey: ['admin', 'stats'] }), qc.invalidateQueries({ queryKey: ['admin', 'calendar'] })]);
   const update = useMutation({ mutationFn: (patch: Record<string, unknown>) => adminCall(`/${kind}/${r._id}`, { method: 'PUT', json: patch }), onSuccess: refresh });
@@ -25,7 +26,7 @@ function Item({ kind, r }: { kind: Kind; r: Row }) {
     <li className="py-4">
       <div className="flex flex-wrap items-center gap-3">
         <button className="min-w-0 flex-1 text-left" onClick={() => setOpen((o) => !o)} aria-expanded={open}>
-          <p className="truncate font-display text-xl">{String(r.name)}{kind === 'appointments' && <span className="font-sans text-sm text-charcoal-muted"> · {String(r.service)} · {fmtDate(r.eventDate)}</span>}</p>
+          <p className="truncate font-display text-xl">{String(r.name)}{kind === 'appointments' && <span className="font-sans text-sm text-charcoal-muted"> · {String(r.service)} · {fmtDate(r.eventDate)}{r.preferredTime ? ` · ${String(r.preferredTime)}` : ''}</span>}</p>
           <p className="truncate text-sm text-charcoal-muted">{kind === 'inquiries' ? String(r.message) : String(r.location || r.message || phone)}</p>
         </button>
         <Badge tone={STATUS_TONE[status]}>{cap(status)}</Badge>
@@ -42,17 +43,19 @@ function Item({ kind, r }: { kind: Kind; r: Row }) {
           <div className="space-y-3">
             <div>
               <label className="label" htmlFor={`st-${r._id}`}>Status</label>
-              <select id={`st-${r._id}`} className="field" value={status} disabled={update.isPending} onChange={(e) => (e.target.value === 'cancelled' ? setConfirmCancel(true) : update.mutate({ status: e.target.value }))}>
+              <select id={`st-${r._id}`} className="field" value={status} disabled={update.isPending} onChange={(e) => (e.target.value === 'cancelled' ? setConfirmCancel(true) : update.mutate(e.target.value === 'confirmed' && kind === 'appointments' ? { status: 'confirmed', eventDate: date, preferredTime: time } : { status: e.target.value }))}>
                 {STATUSES[kind].map((s) => <option key={s} value={s}>{cap(s)}</option>)}
               </select>
             </div>
             {kind === 'appointments' && (
               <div>
-                <label className="label" htmlFor={`dt-${r._id}`}>Event date</label>
-                <div className="flex gap-2">
-                  <input id={`dt-${r._id}`} type="date" className="field" value={date} onChange={(e) => setDate(e.target.value)} />
-                  <button className="btn-outline !px-4 !py-2" disabled={update.isPending || !date || date === isoDay(r.eventDate)} onClick={() => update.mutate({ eventDate: date })}>Reschedule</button>
+                <label className="label" htmlFor={`dt-${r._id}`}>Date and time</label>
+                <div className="flex flex-wrap gap-2">
+                  <input id={`dt-${r._id}`} type="date" className="field !w-auto" value={date} onChange={(e) => setDate(e.target.value)} />
+                  <input aria-label="Time" type="time" className="field !w-auto" value={time} onChange={(e) => setTime(e.target.value)} />
+                  <button className="btn-outline !px-4 !py-2" disabled={update.isPending || !date || (date === isoDay(r.eventDate) && time === String(r.preferredTime ?? ''))} onClick={() => update.mutate({ eventDate: date, preferredTime: time })}>{status === 'confirmed' ? 'Reschedule' : 'Save date/time'}</button>
                 </div>
+                {status === 'pending' && <p className="help-text">Set a time, then choose Confirmed. Two confirmed bookings cannot be less than 3 hours apart.</p>}
               </div>
             )}
             <div>

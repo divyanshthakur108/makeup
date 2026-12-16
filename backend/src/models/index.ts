@@ -116,6 +116,7 @@ const appointmentSchema = new Schema(
     email: { type: String, trim: true, lowercase: true, maxlength: 120 },
     service: { type: String, required: true, trim: true, maxlength: 80 },
     eventDate: { type: Date, required: true, index: true },
+    preferredTime: { type: String, trim: true, match: /^([01]\d|2[0-3]):[0-5]\d$/ },
     location: { type: String, trim: true, maxlength: 120 },
     message: { type: String, trim: true, maxlength: 1000 },
     status: { type: String, enum: APPOINTMENT_STATUSES, default: 'pending', index: true },

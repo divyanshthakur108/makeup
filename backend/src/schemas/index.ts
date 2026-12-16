@@ -101,6 +101,7 @@ export const settingsSchema = z
   .partial();
 
 // ---------- Public forms ----------
+const timeOfDay = /^([01]\d|2[0-3]):[0-5]\d$/;
 export const appointmentSchema = z.object({
   name: z.string().trim().min(2, 'Please enter your name').max(80),
   phone,
@@ -110,6 +111,7 @@ export const appointmentSchema = z.object({
     .date()
     .refine((d) => d.getTime() > Date.now() - 36 * 3600 * 1000, 'Choose a date in the future')
     .refine((d) => d.getTime() < Date.now() + 5 * 366 * 24 * 3600 * 1000, 'Choose a date within the next 5 years'),
+  preferredTime: blankToUndef(z.string().regex(timeOfDay, 'Use a time like 10:30').optional()),
   location: optText(120),
   message: optText(1000),
 });
@@ -124,7 +126,7 @@ export const inquirySchema = z
   .refine((v) => v.email || v.phone, { message: 'Provide an email or phone number so Monia can reply', path: ['email'] });
 
 export const appointmentUpdateSchema = z
-  .object({ status: z.enum(APPOINTMENT_STATUSES), adminNotes: z.string().trim().max(1000), eventDate: z.coerce.date(), location: z.string().trim().max(120) })
+  .object({ status: z.enum(APPOINTMENT_STATUSES), adminNotes: z.string().trim().max(1000), eventDate: z.coerce.date(), preferredTime: z.string().regex(timeOfDay, 'Use a time like 10:30').or(z.literal('')), location: z.string().trim().max(120) })
   .partial();
 
 export const profileSchema = z.object({ name: z.string().trim().min(1).max(80), email: z.email().max(120) }).partial();

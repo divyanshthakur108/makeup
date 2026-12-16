@@ -4,6 +4,7 @@ import { motion } from 'framer-motion';
 import { Header } from './Header';
 import { Footer } from './Footer';
 import { WhatsAppButton } from './WhatsAppButton';
+import { MobileActionBar } from './MobileActionBar';
 import { scrollToTop, useSmoothScroll } from '@/lib/smoothScroll';
 import { ease } from '@/lib/motion';
 
@@ -33,8 +34,9 @@ export function Layout() {
       <motion.main id="main" key={pathname} className="flex-1" initial={{ opacity: 0, y: 14 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.7, ease }}>
         <Outlet />
       </motion.main>
-      <Footer />
+      <div className="pb-14 md:pb-0"><Footer /></div>
       <WhatsAppButton />
+      <MobileActionBar />
     </div>
   );
 }

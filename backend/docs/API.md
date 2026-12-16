@@ -39,9 +39,10 @@ All responses are JSON:
 ### POST /appointments
 ```json
 { "name": "Priya Sharma", "phone": "+91 98765 43210", "email": "optional@example.com",
-  "service": "bridal", "eventDate": "2027-02-14", "location": "Jalandhar", "message": "optional" }
+  "service": "bridal", "eventDate": "2027-02-14", "preferredTime": "10:30", "location": "Jalandhar", "message": "optional" }
 ```
 `service` must be the slug of a published service or `"other"`. `eventDate` must be in the future (within 5 years). Returns `201 { data: { id, status: "pending" } }`.
+`preferredTime` is optional, 24-hour `HH:MM`. A request is only a *request*: it is saved as `pending` and does not reserve the date until an admin confirms it.
 
 ### POST /inquiries
 ```json
@@ -68,7 +69,10 @@ Generic CRUD for each resource: `GET /admin/<r>` (list), `GET /admin/<r>/:id`, `
 | `categories` | `name*, slug, order` | Cannot delete while portfolio images use it (409). |
 | `portfolio` | `title*, category* (id), alt, imageSlot, media, featured, published, order` | Filters: `category` (id or slug), `published`, `featured`. |
 | `testimonials` | `name*, quote*, occasion, rating (1-5), published (default false), order` | Hidden until published. |
-| `appointments` | list/get/delete + `PUT { status, adminNotes, eventDate, location }` | `status`: pending, confirmed, completed, cancelled. Filters: `status`, `q`, `from` / `to` (YYYY-MM-DD, event date). |
+| `appointments` | list/get/delete + `PUT { status, adminNotes, eventDate, preferredTime, location }` | `status`: pending, confirmed, completed, cancelled. Filters: `status`, `q`, `from` / `to` (YYYY-MM-DD, event date). |
+
+**Clash prevention.** A booking can only be set to `confirmed` once it has a `preferredTime`. Two confirmed bookings on the same date must be at least 3 hours apart (`APPOINTMENT_BLOCK_MINUTES`); otherwise the update returns `409` naming the clashing booking and nothing is changed. The same check runs when a confirmed booking is rescheduled. Pending, completed and cancelled bookings never block a slot.
+
 | `inquiries` | list/get/delete + `PUT { status, adminNotes }` | `status`: new, read, replied, archived. |
 
 `media` is the id of an uploaded file; `imageSlot` names a built-in demo photo. An uploaded `media` wins over `imageSlot`.

@@ -96,7 +96,7 @@ export function BookingCalendar({ openAppointments }: { openAppointments: () => 
                 <li key={a._id} className="flex flex-wrap items-center gap-4 py-4">
                   <div className="min-w-0 flex-1">
                     <p className="font-display text-xl">{String(a.name)} <span className="font-sans text-sm text-charcoal-muted">· {String(a.service)}</span></p>
-                    <p className="text-sm text-charcoal-muted">{String(a.phone)}{a.location ? ` · ${String(a.location)}` : ''}</p>
+                    <p className="text-sm text-charcoal-muted">{a.preferredTime ? `${String(a.preferredTime)} · ` : ''}{String(a.phone)}{a.location ? ` · ${String(a.location)}` : ''}</p>
                   </div>
                   <Badge tone={STATUS_TONE[String(a.status)]}>{cap(String(a.status))}</Badge>
                   <label className="sr-only" htmlFor={`cal-${a._id}`}>Change status</label>

@@ -19,7 +19,7 @@ describe('dashboard overview', () => {
     const a = (await make('Stats A', 10)).body.data;
     const b = (await make('Stats B', 20)).body.data;
     await make('Stats C', 30);
-    await api().put(`/api/admin/appointments/${b.id}`).set(editor.auth).send({ status: 'confirmed' });
+    await api().put(`/api/admin/appointments/${b.id}`).set(editor.auth).send({ status: 'confirmed', preferredTime: '10:00' });
     await api().put(`/api/admin/appointments/${a.id}`).set(editor.auth).send({ status: 'cancelled' });
     await api().post('/api/inquiries').send({ name: 'Anita', email: 'a@example.test', message: 'Hello there' });
 
@@ -36,7 +36,7 @@ describe('appointment statuses, filters and calendar', () => {
   it('only accepts pending / confirmed / completed / cancelled', async () => {
     const id = (await api().post('/api/appointments').send({ name: 'Status', phone: '9876543210', service: 'other', eventDate: inDays(5) })).body.data.id;
     for (const s of ['pending', 'confirmed', 'completed', 'cancelled']) {
-      expect((await api().put(`/api/admin/appointments/${id}`).set(editor.auth).send({ status: s })).body.data.status).toBe(s);
+      expect((await api().put(`/api/admin/appointments/${id}`).set(editor.auth).send({ status: s, preferredTime: '10:00' })).body.data.status).toBe(s);
     }
     for (const s of ['new', 'contacted', 'done']) expect((await api().put(`/api/admin/appointments/${id}`).set(editor.auth).send({ status: s })).status).toBe(400);
   });
