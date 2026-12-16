@@ -71,11 +71,11 @@ Generic CRUD for each resource: `GET /admin/<r>` (list), `GET /admin/<r>/:id`, `
 | `testimonials` | `name*, quote*, occasion, rating (1-5), published (default false), order` | Hidden until published. |
 | `appointments` | list/get/delete + `PUT { status, adminNotes, eventDate, preferredTime, location }` | `status`: pending, confirmed, completed, cancelled. Filters: `status`, `q`, `from` / `to` (YYYY-MM-DD, event date). |
 
-**Clash prevention.** A booking can only be set to `confirmed` once it has a `preferredTime`. Two confirmed bookings on the same date must be at least 3 hours apart (`APPOINTMENT_BLOCK_MINUTES`); otherwise the update returns `409` naming the clashing booking and nothing is changed. The same check runs when a confirmed booking is rescheduled. Pending, completed and cancelled bookings never block a slot.
-
 | `inquiries` | list/get/delete + `PUT { status, adminNotes }` | `status`: new, read, replied, archived. |
 
 `media` is the id of an uploaded file; `imageSlot` names a built-in demo photo. An uploaded `media` wins over `imageSlot`.
+
+**Clash prevention.** A booking can only be set to `confirmed` once it has a `preferredTime`. Two confirmed bookings on the same date must be at least 3 hours apart (`APPOINTMENT_BLOCK_MINUTES`); otherwise the update returns `409` naming the clashing booking and nothing is changed. The same check runs when a confirmed booking is rescheduled. Pending, completed and cancelled bookings never block a slot.
 
 ### Dashboard overview and calendar
 | Method | Path | Description |
