@@ -94,7 +94,7 @@ export function Photo({
       ref={ref}
       className={`group relative overflow-hidden bg-blush-light ${className}`}
       style={{ aspectRatio: aspect, backgroundColor: entry?.color, backgroundImage: entry ? `url(${entry.blur})` : undefined, backgroundSize: 'cover' }}
-      initial={animate && reveal === 'curtain' ? { clipPath: 'inset(0 0 100% 0)' } : animate && reveal === 'fade' ? { opacity: 0 } : false}
+      initial={animate && reveal === 'curtain' ? { clipPath: 'inset(0 0 99% 0)' } : animate && reveal === 'fade' ? { opacity: 0 } : false}
       whileInView={animate && !priority ? (reveal === 'curtain' ? { clipPath: 'inset(0 0 0% 0)' } : { opacity: 1 }) : undefined}
       animate={animate && priority ? (reveal === 'curtain' ? { clipPath: 'inset(0 0 0% 0)' } : { opacity: 1 }) : undefined}
       viewport={{ once: true, margin: '-40px' }}

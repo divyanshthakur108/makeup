@@ -74,7 +74,7 @@ export function PortfolioPreview() {
 export function ExperienceBand() {
   const site = useSite();
   return (
-    <ParallaxBand slot="studio-getting-ready" className="py-28 md:py-44">
+    <ParallaxBand slot="studio-getting-ready" className="on-dark py-28 md:py-44" overlay="from-charcoal/85 via-charcoal/70 to-charcoal/85">
       <div className="container-luxe text-center">
         <Reveal><p className="eyebrow !text-champagne-light">The Monia approach</p></Reveal>
         <SplitText className="display-lg mx-auto mt-4 max-w-3xl !text-ivory" accent={['you,', 'luminous.']}>{site.home.bandHeading}</SplitText>

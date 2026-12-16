@@ -52,15 +52,15 @@ export function Header() {
     <header className={`sticky top-0 z-40 transition duration-500 ease-luxe ${scrolled || open ? 'border-b border-champagne/30 bg-ivory/95 shadow-soft backdrop-blur' : 'border-b border-transparent bg-ivory/80 backdrop-blur-sm'}`}>
       <div className="container-luxe flex h-20 items-center justify-between">
         <Logo />
-        <nav aria-label="Primary" className="hidden items-center gap-8 lg:flex">
+        <nav aria-label="Primary" className="hidden items-center gap-6 lg:flex xl:gap-8">
           {nav.map((n) => (
             <NavLink key={n.to} to={n.to} end className={({ isActive }) => `relative py-2 text-xs font-medium uppercase tracking-luxe transition-colors duration-300 after:absolute after:-bottom-0.5 after:left-0 after:h-px after:bg-champagne after:transition-all after:duration-500 ${isActive ? 'text-champagne-dark after:w-full' : 'text-charcoal after:w-0 hover:text-champagne-dark hover:after:w-full'}`}>
               {n.label}
             </NavLink>
           ))}
         </nav>
-        <div className="hidden items-center gap-6 lg:flex">
-          <a href={telLink} className="text-sm tracking-wide text-charcoal-soft hover:text-champagne-dark">{site.phone.display}</a>
+        <div className="hidden items-center gap-6 whitespace-nowrap lg:flex">
+          <a href={telLink} className="hidden text-sm tracking-wide xl:inline text-charcoal-soft hover:text-champagne-dark">{site.phone.display}</a>
           <Link to="/booking" className="btn-primary !px-6 !py-3">Book Appointment</Link>
         </div>
         <button ref={burgerRef} className="flex h-11 w-11 flex-col items-center justify-center gap-[6px] lg:hidden" aria-label={open ? 'Close menu' : 'Open menu'} aria-expanded={open} onClick={() => setOpen(!open)}>

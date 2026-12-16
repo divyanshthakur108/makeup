@@ -252,7 +252,7 @@
   {
     "name": "Slow API (2.5 s) does not block the page: content is visible within 2 s",
     "pass": true,
-    "detail": "609 ms"
+    "detail": "492 ms"
   },
   {
     "name": "Reduced motion: smooth-scroll library is disabled",

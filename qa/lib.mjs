@@ -30,7 +30,7 @@ export async function scrollThrough(page) {
     const step = Math.max(300, innerHeight * 0.7);
     for (let y = 0; y < document.documentElement.scrollHeight; y += step) {
       window.scrollTo({ top: y, behavior: 'instant' });
-      await new Promise((r) => setTimeout(r, 180));
+      await new Promise((r) => setTimeout(r, 450));
     }
     window.scrollTo({ top: 0, behavior: 'instant' });
     await new Promise((r) => setTimeout(r, 300));

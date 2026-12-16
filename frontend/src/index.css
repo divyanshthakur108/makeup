@@ -22,7 +22,9 @@
   .display-lg { @apply font-display text-4xl leading-tight md:text-6xl; }
   .display-md { @apply font-display text-3xl leading-snug md:text-4xl; }
   .lead { @apply text-lg leading-relaxed text-charcoal-soft; }
-  .gold-text { @apply bg-gradient-to-br from-champagne-light via-champagne to-champagne-dark bg-clip-text text-transparent; }
+  .gold-text { @apply bg-gradient-to-br from-[#B0903F] via-[#9A7B30] to-champagne-dark bg-clip-text text-transparent; }
+  /* on photo / charcoal backgrounds the gold must be light, not dark */
+  .on-dark .gold-text { @apply from-champagne-light via-champagne-light to-champagne; }
   .gold-rule { @apply h-px w-16 bg-gradient-to-r from-champagne-light to-champagne-dark; }
 
   /* Layout */
