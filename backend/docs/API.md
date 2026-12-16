@@ -70,7 +70,6 @@ Generic CRUD for each resource: `GET /admin/<r>` (list), `GET /admin/<r>/:id`, `
 | `portfolio` | `title*, category* (id), alt, imageSlot, media, featured, published, order` | Filters: `category` (id or slug), `published`, `featured`. |
 | `testimonials` | `name*, quote*, occasion, rating (1-5), published (default false), order` | Hidden until published. |
 | `appointments` | list/get/delete + `PUT { status, adminNotes, eventDate, preferredTime, location }` | `status`: pending, confirmed, completed, cancelled. Filters: `status`, `q`, `from` / `to` (YYYY-MM-DD, event date). |
-
 | `inquiries` | list/get/delete + `PUT { status, adminNotes }` | `status`: new, read, replied, archived. |
 
 `media` is the id of an uploaded file; `imageSlot` names a built-in demo photo. An uploaded `media` wins over `imageSlot`.
