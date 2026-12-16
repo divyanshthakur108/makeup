@@ -1,10 +1,14 @@
 import { Link } from 'react-router-dom';
+import { usePageTitle } from '@/hooks/usePageTitle';
+import { Bloom } from '@/components/common/Bloom';
 
 export default function NotFound() {
+  usePageTitle('Page not found');
   return (
-    <section className="mx-auto max-w-3xl px-6 py-24 text-center">
-      <h1 className="text-6xl text-plum">404</h1>
-      <Link to="/" className="mt-6 inline-block underline">Back home</Link>
+    <section className="container-luxe py-28 text-center">
+      <Bloom className="mx-auto w-20 text-champagne" />
+      <h1 className="display-lg mt-8">This page can’t be found</h1>
+      <Link to="/" className="btn-primary mt-8">Back to home</Link>
     </section>
   );
 }

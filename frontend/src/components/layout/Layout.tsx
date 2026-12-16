@@ -1,33 +1,26 @@
-import { Link, NavLink, Outlet } from 'react-router-dom';
-import { config } from '@/config/env';
+import { useEffect } from 'react';
+import { Outlet, useLocation } from 'react-router-dom';
+import { Header } from './Header';
+import { Footer } from './Footer';
+import { WhatsAppButton } from './WhatsAppButton';
 
-const nav = [
-  { to: '/', label: 'Home' },
-  { to: '/about', label: 'About' },
-  { to: '/services', label: 'Services' },
-  { to: '/portfolio', label: 'Portfolio' },
-  { to: '/contact', label: 'Contact' },
-];
+function ScrollToTop() {
+  const { pathname } = useLocation();
+  useEffect(() => {
+    window.scrollTo(0, 0);
+  }, [pathname]);
+  return null;
+}
 
 export function Layout() {
   return (
     <div className="flex min-h-screen flex-col">
-      <header className="sticky top-0 z-40 border-b border-champagne/30 bg-ivory/90 backdrop-blur">
-        <div className="mx-auto flex max-w-6xl items-center justify-between px-6 py-4">
-          <Link to="/" className="font-display text-2xl tracking-wide text-plum">Monia</Link>
-          <nav className="flex gap-6 text-xs uppercase tracking-widest">
-            {nav.map((n) => (
-              <NavLink key={n.to} to={n.to} end className={({ isActive }) => (isActive ? 'text-champagne' : 'hover:text-champagne')}>
-                {n.label}
-              </NavLink>
-            ))}
-          </nav>
-        </div>
-      </header>
-      <main className="flex-1"><Outlet /></main>
-      <footer className="bg-espresso py-8 text-center text-sm text-ivory/70">
-        © {new Date().getFullYear()} Monia Makeup Artist · {config.phoneDisplay}
-      </footer>
+      <a href="#main" className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[200] focus:bg-ivory focus:p-3">Skip to content</a>
+      <ScrollToTop />
+      <Header />
+      <main id="main" className="flex-1"><Outlet /></main>
+      <Footer />
+      <WhatsAppButton />
     </div>
   );
 }

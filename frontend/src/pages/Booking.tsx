@@ -1,0 +1,117 @@
+import { useState, type FormEvent } from 'react';
+import { Link, useSearchParams } from 'react-router-dom';
+import { useMutation } from '@tanstack/react-query';
+import { z } from 'zod';
+import { faqs, services, site } from '@/content/site';
+import { api, ApiError } from '@/lib/api';
+import { waLink } from '@/lib/contact';
+import { usePageTitle } from '@/hooks/usePageTitle';
+import { PageHero } from '@/components/common/PageHero';
+import { Field } from '@/components/ui/Field';
+import { Button } from '@/components/ui/Button';
+import { Accordion } from '@/components/common/Accordion';
+import { SectionHeading } from '@/components/common/SectionHeading';
+
+const schema = z.object({
+  name: z.string().trim().min(2, 'Please enter your name'),
+  phone: z.string().trim().regex(/^[+\d][\d\s-]{7,15}$/, 'Enter a valid phone number'),
+  service: z.string().min(1, 'Please choose a service'),
+  eventDate: z.string().min(1, 'Please choose your event date'),
+  location: z.string().trim().max(120).optional(),
+  message: z.string().trim().max(1000, 'Please keep it under 1000 characters').optional(),
+});
+type Values = z.infer<typeof schema>;
+type Errors = Partial<Record<keyof Values, string>>;
+
+export default function Booking() {
+  usePageTitle('Book Appointment');
+  const [params] = useSearchParams();
+  const preset = services.find((s) => s.slug === params.get('service'))?.slug ?? '';
+  const [v, setV] = useState<Values>({ name: '', phone: '', service: preset, eventDate: '', location: '', message: '' });
+  const [errors, setErrors] = useState<Errors>({});
+  const set = (k: keyof Values) => (e: { target: { value: string } }) => setV((p) => ({ ...p, [k]: e.target.value }));
+
+  const mutation = useMutation({ mutationFn: (body: Values) => api('/bookings', { method: 'POST', body: JSON.stringify(body) }) });
+
+  const submit = (e: FormEvent) => {
+    e.preventDefault();
+    const r = schema.safeParse(v);
+    if (!r.success) {
+      const next: Errors = {};
+      r.error.issues.forEach((i) => {
+        const k = i.path[0] as keyof Values;
+        next[k] ??= i.message;
+      });
+      setErrors(next);
+      return;
+    }
+    setErrors({});
+    mutation.mutate(r.data);
+  };
+
+  const serviceTitle = services.find((s) => s.slug === v.service)?.title ?? 'makeup';
+  const wa = waLink(`Hello Monia, I'd like to book ${serviceTitle}${v.eventDate ? ` on ${v.eventDate}` : ''}${v.location ? ` in ${v.location}` : ''}. My name is ${v.name || '[name]'}.`);
+  const today = new Date().toISOString().split('T')[0];
+
+  return (
+    <>
+      <PageHero eyebrow="Booking" title="Book your appointment" text="Share a few details and Monia will get back to you to confirm availability." />
+      <section className="section container-luxe">
+        <div className="mx-auto max-w-3xl">
+          {mutation.isSuccess ? (
+            <div className="card bg-blush-light text-center" role="status">
+              <h2 className="display-md">Thank you, your enquiry is in.</h2>
+              <p className="lead mt-4">Monia will contact you on {v.phone} to confirm. For a faster reply, message on WhatsApp.</p>
+              <a href={wa} target="_blank" rel="noopener noreferrer" className="btn-primary mt-8">Continue on WhatsApp</a>
+            </div>
+          ) : (
+            <form onSubmit={submit} noValidate className="grid gap-x-10 gap-y-8 md:grid-cols-2" aria-label="Booking enquiry">
+              <Field label="Full name" autoComplete="name" value={v.name} onChange={set('name')} error={errors.name} />
+              <Field label="Phone / WhatsApp" type="tel" autoComplete="tel" placeholder="+91" value={v.phone} onChange={set('phone')} error={errors.phone} />
+              <div>
+                <label htmlFor="service" className="label">Service</label>
+                <select id="service" className={`field ${errors.service ? 'field-error' : ''}`} value={v.service} onChange={set('service')} aria-invalid={!!errors.service}>
+                  <option value="">Select a service</option>
+                  {services.map((s) => (
+                    <option key={s.slug} value={s.slug}>{s.title}</option>
+                  ))}
+                  <option value="other">Other</option>
+                </select>
+                {errors.service && <p className="error-text">{errors.service}</p>}
+              </div>
+              <Field label="Event date" type="date" min={today} value={v.eventDate} onChange={set('eventDate')} error={errors.eventDate} />
+              <div className="md:col-span-2">
+                <Field label="Event location (optional)" placeholder="Venue or city" value={v.location} onChange={set('location')} />
+              </div>
+              <div className="md:col-span-2">
+                <label htmlFor="message" className="label">Message (optional)</label>
+                <textarea id="message" rows={4} className="field resize-none" placeholder="Tell us about your outfit, the look you love, or any questions." value={v.message} onChange={set('message')} />
+                {errors.message && <p className="error-text">{errors.message}</p>}
+              </div>
+              {mutation.isError && (
+                <p role="alert" className="error-text md:col-span-2">
+                  {mutation.error instanceof ApiError && mutation.error.status === 400
+                    ? 'Please check your details and try again.'
+                    : 'We could not send your enquiry right now. Please use WhatsApp or call instead.'}
+                </p>
+              )}
+              <div className="flex flex-wrap items-center gap-4 md:col-span-2">
+                <Button type="submit" disabled={mutation.isPending}>{mutation.isPending ? 'Sending…' : 'Send enquiry'}</Button>
+                <a href={wa} target="_blank" rel="noopener noreferrer" className="btn-outline">Or WhatsApp {site.phone.display}</a>
+              </div>
+              <p className="help-text md:col-span-2">
+                Your details are used only to respond to your enquiry. See our <Link className="underline" to="/privacy">Privacy Policy</Link>.
+              </p>
+            </form>
+          )}
+        </div>
+      </section>
+      <section className="section bg-ivory-deep">
+        <div className="container-luxe max-w-3xl">
+          <SectionHeading eyebrow="FAQ" title="Before you book" />
+          <Accordion items={faqs.slice(0, 5)} />
+        </div>
+      </section>
+    </>
+  );
+}

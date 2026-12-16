@@ -38,3 +38,12 @@ No admin user is seeded; create one yourself with a hashed password (a seed scri
 
 ## Scripts
 `npm run dev | build | typecheck` in each package; backend also `npm start`.
+
+## Frontend content (no code changes needed)
+All copy, services, FAQs, gallery, testimonials and contact details live in `frontend/src/content/site.ts`.
+- Add photos under `frontend/public/images/` and reference them (`hero.image`, `about.image`, `services[].image`, `portfolio[].src`). Until then, branded placeholders are shown.
+- `testimonials`, `about.background` and `beforeAfter` are empty on purpose. They render only when you add genuine entries.
+- `site.email`, `site.address`, `site.hours` and service `startingPrice` are hidden while empty.
+
+## Brand assets
+`frontend/src/assets/brand/` holds the SVG logo concepts (regenerate with `node scripts/build-logos.mjs` in `frontend/`). Screenshots of every page at desktop, tablet and mobile are in `docs/screenshots/`.

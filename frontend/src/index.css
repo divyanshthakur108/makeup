@@ -1,9 +1,48 @@
-@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Jost:wght@300;400;500&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&family=Jost:wght@300;400;500&display=swap');
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
 @layer base {
-  body { @apply bg-ivory font-sans text-espresso antialiased; }
-  h1, h2, h3 { @apply font-display; }
+  html { scroll-behavior: smooth; }
+  body { @apply bg-ivory font-sans font-light text-charcoal antialiased; }
+  h1, h2, h3, h4 { @apply font-display font-medium text-charcoal; }
+  :focus-visible { @apply outline outline-2 outline-offset-2 outline-champagne-dark; }
+  @media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
+  }
+}
+
+@layer components {
+  /* Type */
+  .eyebrow { @apply font-sans text-xs font-medium uppercase tracking-luxe text-champagne-dark; }
+  .display-xl { @apply font-display text-6xl leading-[1.05] md:text-8xl; }
+  .display-lg { @apply font-display text-4xl leading-tight md:text-6xl; }
+  .display-md { @apply font-display text-3xl leading-snug md:text-4xl; }
+  .lead { @apply text-lg leading-relaxed text-charcoal-soft; }
+  .gold-text { @apply bg-gradient-to-br from-champagne-light via-champagne to-champagne-dark bg-clip-text text-transparent; }
+  .gold-rule { @apply h-px w-16 bg-gradient-to-r from-champagne-light to-champagne-dark; }
+
+  /* Layout */
+  .container-luxe { @apply mx-auto w-full max-w-6xl px-6 md:px-10; }
+  .section { @apply py-20 md:py-32; }
+
+  /* Buttons */
+  .btn { @apply inline-flex items-center justify-center gap-2 px-8 py-3.5 text-xs font-medium uppercase tracking-luxe transition duration-500 ease-luxe disabled:cursor-not-allowed disabled:opacity-50; }
+  .btn-primary { @apply btn bg-charcoal text-ivory hover:bg-champagne-dark hover:shadow-gold; }
+  .btn-gold { @apply btn bg-gradient-to-br from-champagne-light to-champagne text-charcoal hover:shadow-gold hover:brightness-105; }
+  .btn-outline { @apply btn border border-charcoal text-charcoal hover:bg-charcoal hover:text-ivory; }
+  .btn-ghost { @apply btn px-0 text-charcoal underline decoration-champagne decoration-1 underline-offset-8 hover:text-champagne-dark; }
+
+  /* Cards */
+  .card { @apply border border-champagne/25 bg-white/60 p-8 transition duration-500 ease-luxe hover:-translate-y-1 hover:shadow-soft; }
+  .card-blush { @apply bg-blush-light p-8 transition duration-500 ease-luxe hover:-translate-y-1 hover:shadow-soft; }
+  .card-dark { @apply bg-charcoal p-8 text-ivory [&_h3]:text-ivory; }
+
+  /* Forms */
+  .label { @apply mb-2 block text-xs font-medium uppercase tracking-luxe text-charcoal-soft; }
+  .field { @apply w-full border-0 border-b border-charcoal/30 bg-transparent px-0 py-3 text-base text-charcoal placeholder:text-charcoal-muted/70 transition duration-300 focus:border-champagne-dark focus:outline-none focus:ring-0; }
+  .field-error { @apply border-red-700 focus:border-red-700; }
+  .help-text { @apply mt-2 text-xs text-charcoal-muted; }
+  .error-text { @apply mt-2 text-xs text-red-700; }
 }

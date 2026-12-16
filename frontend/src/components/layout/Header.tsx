@@ -1,0 +1,75 @@
+import { useEffect, useState } from 'react';
+import { Link, NavLink, useLocation } from 'react-router-dom';
+import { AnimatePresence, motion } from 'framer-motion';
+import { nav, site } from '@/content/site';
+import { telLink } from '@/lib/contact';
+
+export function Logo({ className = '', light = false }: { className?: string; light?: boolean }) {
+  return (
+    <Link to="/" aria-label={`${site.name} - home`} className={`inline-flex flex-col leading-none ${className}`}>
+      <span className={`font-display text-[2rem] italic ${light ? 'text-ivory' : 'text-charcoal'}`}>{site.shortName}</span>
+      <span className={`mt-0.5 text-[8px] font-medium uppercase tracking-[0.42em] ${light ? 'text-champagne-light' : 'text-champagne-dark'}`}>Makeup Artist</span>
+    </Link>
+  );
+}
+
+export function Header() {
+  const [open, setOpen] = useState(false);
+  const [scrolled, setScrolled] = useState(false);
+  const { pathname } = useLocation();
+
+  useEffect(() => {
+    setOpen(false);
+  }, [pathname]);
+  useEffect(() => {
+    const on = () => setScrolled(window.scrollY > 24);
+    on(); window.addEventListener('scroll', on, { passive: true });
+    return () => window.removeEventListener('scroll', on);
+  }, []);
+  useEffect(() => { document.body.style.overflow = open ? 'hidden' : ''; return () => { document.body.style.overflow = ''; }; }, [open]);
+
+  return (
+    <>
+    <header className={`sticky top-0 z-40 transition duration-500 ease-luxe ${scrolled || open ? 'border-b border-champagne/30 bg-ivory/95 shadow-soft backdrop-blur' : 'border-b border-transparent bg-ivory/80 backdrop-blur-sm'}`}>
+      <div className="container-luxe flex h-20 items-center justify-between">
+        <Logo />
+        <nav aria-label="Primary" className="hidden items-center gap-8 lg:flex">
+          {nav.map((n) => (
+            <NavLink key={n.to} to={n.to} end className={({ isActive }) => `relative py-2 text-xs font-medium uppercase tracking-luxe transition-colors duration-300 after:absolute after:-bottom-0.5 after:left-0 after:h-px after:bg-champagne after:transition-all after:duration-500 ${isActive ? 'text-champagne-dark after:w-full' : 'text-charcoal after:w-0 hover:text-champagne-dark hover:after:w-full'}`}>
+              {n.label}
+            </NavLink>
+          ))}
+        </nav>
+        <div className="hidden items-center gap-6 lg:flex">
+          <a href={telLink} className="text-sm tracking-wide text-charcoal-soft hover:text-champagne-dark">{site.phone.display}</a>
+          <Link to="/booking" className="btn-primary !px-6 !py-3">Book Appointment</Link>
+        </div>
+        <button className="flex h-11 w-11 flex-col items-center justify-center gap-[6px] lg:hidden" aria-label={open ? 'Close menu' : 'Open menu'} aria-expanded={open} onClick={() => setOpen(!open)}>
+          <span className={`h-px w-6 bg-charcoal transition duration-500 ease-luxe ${open ? 'translate-y-[7px] rotate-45' : ''}`} />
+          <span className={`h-px w-6 bg-charcoal transition duration-300 ${open ? 'opacity-0' : ''}`} />
+          <span className={`h-px w-6 bg-charcoal transition duration-500 ease-luxe ${open ? '-translate-y-[7px] -rotate-45' : ''}`} />
+        </button>
+      </div>
+    </header>
+
+      <AnimatePresence>
+        {open && (
+          <motion.div id="mobile-menu" initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} transition={{ duration: 0.3 }}
+            className="fixed inset-x-0 bottom-0 top-20 z-30 overflow-y-auto bg-ivory lg:hidden">
+            <nav aria-label="Mobile" className="container-luxe flex min-h-full flex-col justify-center gap-1 py-10">
+              {nav.map((n, i) => (
+                <motion.div key={n.to} initial={{ opacity: 0, y: 14 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.05 * i + 0.1, duration: 0.5 }}>
+                  <NavLink to={n.to} end className={({ isActive }) => `block border-b border-champagne/25 py-4 font-display text-3xl ${isActive ? 'text-champagne-dark' : 'text-charcoal'}`}>{n.label}</NavLink>
+                </motion.div>
+              ))}
+              <div className="mt-8 flex flex-col gap-4">
+                <Link to="/booking" className="btn-primary">Book Appointment</Link>
+                <a href={telLink} className="btn-outline">Call {site.phone.display}</a>
+              </div>
+            </nav>
+          </motion.div>
+        )}
+      </AnimatePresence>
+    </>
+  );
+}

@@ -13,7 +13,7 @@ export class ErrorBoundary extends Component<{ children: ReactNode }, { error: E
       return (
         <div className="grid min-h-screen place-items-center p-8 text-center">
           <div>
-            <h1 className="text-4xl text-plum">Something went wrong</h1>
+            <h1 className="text-4xl text-charcoal">Something went wrong</h1>
             <button className="mt-6 underline" onClick={() => location.reload()}>Reload page</button>
           </div>
         </div>
