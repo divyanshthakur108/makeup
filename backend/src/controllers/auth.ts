@@ -96,3 +96,16 @@ export async function deleteUser(req: Request, res: Response) {
   await target.deleteOne();
   res.json({ success: true, data: { id } });
 }
+
+export async function updateProfile(req: Request, res: Response) {
+  const user = await User.findById(authUser(req).id);
+  if (!user) throw new AppError(404, 'User not found');
+  const { name, email } = req.body as { name?: string; email?: string };
+  if (name !== undefined) user.name = name;
+  if (email !== undefined && email.toLowerCase() !== user.email) {
+    if (await User.exists({ email: email.toLowerCase(), _id: { $ne: user.id } })) throw new AppError(409, 'That email is already used by another account');
+    user.email = email.toLowerCase();
+  }
+  await user.save();
+  res.json({ success: true, data: user });
+}

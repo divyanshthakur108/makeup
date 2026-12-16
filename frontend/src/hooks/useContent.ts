@@ -1,6 +1,6 @@
 import { useQuery } from '@tanstack/react-query';
 import { api } from '@/lib/api';
-import { portfolio as staticPortfolio, services as staticServices, site as staticSite, hero as staticHero, testimonials as staticTestimonials } from '@/content/site';
+import { about as staticAbout, portfolio as staticPortfolio, services as staticServices, site as staticSite, hero as staticHero, testimonials as staticTestimonials } from '@/content/site';
 import type { PortfolioItem, Service, Testimonial } from '@/content/site';
 
 const STALE = 60_000;
@@ -14,12 +14,24 @@ interface ApiTestimonial { _id: string; name: string; occasion: string; quote: s
 interface ApiSettings {
   businessName: string; tagline: string; description: string; phoneDisplay: string; phoneTel: string; whatsappNumber: string; whatsappMessage: string;
   email: string; address: string; hours: string; instagramHandle: string; instagramUrl: string; heroHeadline: string; heroSubheadline: string; demoContent: boolean;
+  heroEyebrow: string; bandHeading: string; aboutHeading: string; aboutIntro: string; aboutBody: string; ctaHeading: string; pricingNote: string;
 }
 
 // ---------- Settings ----------
-export type SiteSettings = typeof staticSite & { hero: { headline: string; subheadline: string } };
+export type SiteSettings = typeof staticSite & {
+  hero: { eyebrow: string; headline: string; subheadline: string };
+  about: { heading: string; intro: string; body: string[] };
+  home: { bandHeading: string; ctaHeading: string };
+  pricingNote: string;
+};
 
-const fallbackSite: SiteSettings = { ...staticSite, hero: { headline: staticHero.headline, subheadline: staticHero.subheadline } };
+const fallbackSite: SiteSettings = {
+  ...staticSite,
+  hero: { eyebrow: staticHero.eyebrow, headline: staticHero.headline, subheadline: staticHero.subheadline },
+  about: { heading: staticAbout.heading, intro: staticAbout.intro, body: staticAbout.body },
+  home: { bandHeading: 'Makeup that looks like you, only more luminous.', ctaHeading: 'Let’s create your look' },
+  pricingNote: 'Every look is tailored to you. Pricing is personal, so share your plans and receive a quote.',
+};
 
 const mapSettings = (s: ApiSettings): SiteSettings => ({
   ...staticSite,
@@ -33,7 +45,10 @@ const mapSettings = (s: ApiSettings): SiteSettings => ({
   hours: s.hours,
   instagram: { handle: s.instagramHandle, url: s.instagramUrl },
   demoContent: s.demoContent,
-  hero: { headline: s.heroHeadline, subheadline: s.heroSubheadline },
+  hero: { eyebrow: s.heroEyebrow, headline: s.heroHeadline, subheadline: s.heroSubheadline },
+  about: { heading: s.aboutHeading, intro: s.aboutIntro, body: s.aboutBody.split(/\n+/).filter(Boolean) },
+  home: { bandHeading: s.bandHeading, ctaHeading: s.ctaHeading },
+  pricingNote: s.pricingNote,
 });
 
 /** Website settings from the API; the bundled defaults are only used until the API answers (or if it is unreachable). */

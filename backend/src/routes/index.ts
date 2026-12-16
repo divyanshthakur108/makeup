@@ -28,6 +28,7 @@ router.post('/inquiries', formLimiter, validate({ body: S.inquirySchema }), h(c.
 // ================= Auth =================
 router.post('/auth/login', authLimiter, validate({ body: S.loginSchema }), h(auth.login));
 router.get('/auth/me', requireAuth, h(auth.me));
+router.put('/auth/profile', requireAuth, validate({ body: S.profileSchema }), h(auth.updateProfile));
 router.post('/auth/change-password', requireAuth, validate({ body: S.changePasswordSchema }), h(auth.changePassword));
 
 // ================= Admin (admin + editor) =================
@@ -50,8 +51,11 @@ mount('/testimonials', c.testimonials, { create: S.testimonialSchema, update: S.
 mount('/appointments', c.appointments, { update: S.appointmentUpdateSchema, list: S.appointmentListQuery });
 mount('/inquiries', c.inquiries, { update: S.inquiryUpdateSchema, list: S.inquiryListQuery });
 
+admin.get('/stats', h(c.stats));
+admin.get('/calendar', validate({ query: S.calendarQuery }), h(c.calendar));
 admin.get('/media', validate({ query: S.mediaListQuery }), h(media.listMedia));
 admin.post('/media', uploadImage, h(media.uploadMedia));
+admin.put('/media/:id', validate({ params: S.idParams, body: S.mediaUpdateSchema }), h(media.updateMedia));
 admin.delete('/media/:id', validate({ params: S.idParams }), h(media.deleteMedia));
 
 admin.put('/images/:slot', validate({ params: S.slotParams }), uploadImage, h(media.replaceSlot));

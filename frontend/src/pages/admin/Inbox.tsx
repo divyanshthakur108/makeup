@@ -1,31 +1,26 @@
 import { useState } from 'react';
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
-import { adminCall, errMessage, fmtDate, fmtDateTime, qs, type Row } from './adminApi';
-import { Badge, DeleteButton, Loading, Notice, Pager } from './ui';
+import { adminCall, errMessage, fmtDate, fmtDateTime, isoDay, qs, type Row } from './adminApi';
+import { Badge, ConfirmDialog, DeleteButton, Loading, Notice, Pager, STATUS_TONE, cap } from './ui';
 
 type Kind = 'appointments' | 'inquiries';
 const STATUSES: Record<Kind, string[]> = {
-  appointments: ['new', 'contacted', 'confirmed', 'completed', 'cancelled'],
+  appointments: ['pending', 'confirmed', 'completed', 'cancelled'],
   inquiries: ['new', 'read', 'replied', 'archived'],
 };
-const tone = (s: string) => (s === 'new' ? 'gold' : s === 'confirmed' || s === 'completed' || s === 'replied' ? 'green' : s === 'cancelled' ? 'red' : 'plain') as 'gold' | 'green' | 'red' | 'plain';
 
-function Item({ kind, r, onChanged }: { kind: Kind; r: Row; onChanged: (m: string) => void }) {
+function Item({ kind, r }: { kind: Kind; r: Row }) {
   const qc = useQueryClient();
   const [open, setOpen] = useState(false);
   const [notes, setNotes] = useState(String(r.adminNotes ?? ''));
-  const refresh = () => qc.invalidateQueries({ queryKey: ['admin', kind] });
-  const update = useMutation({
-    mutationFn: (patch: Record<string, unknown>) => adminCall(`/${kind}/${r._id}`, { method: 'PUT', json: patch }),
-    onSuccess: async () => { await refresh(); onChanged('Saved.'); },
-    onError: (e) => onChanged(errMessage(e)),
-  });
-  const del = useMutation({
-    mutationFn: () => adminCall(`/${kind}/${r._id}`, { method: 'DELETE' }),
-    onSuccess: async () => { await refresh(); onChanged('Deleted.'); },
-    onError: (e) => onChanged(errMessage(e)),
-  });
+  const [date, setDate] = useState(r.eventDate ? isoDay(r.eventDate) : '');
+  const [confirmCancel, setConfirmCancel] = useState(false);
+  const refresh = () => Promise.all([qc.invalidateQueries({ queryKey: ['admin', kind] }), qc.invalidateQueries({ queryKey: ['admin', 'stats'] }), qc.invalidateQueries({ queryKey: ['admin', 'calendar'] })]);
+  const update = useMutation({ mutationFn: (patch: Record<string, unknown>) => adminCall(`/${kind}/${r._id}`, { method: 'PUT', json: patch }), onSuccess: refresh });
+  const del = useMutation({ mutationFn: () => adminCall(`/${kind}/${r._id}`, { method: 'DELETE' }), onSuccess: refresh });
   const phone = String(r.phone ?? '');
+  const status = String(r.status);
+
   return (
     <li className="py-4">
       <div className="flex flex-wrap items-center gap-3">
@@ -33,7 +28,7 @@ function Item({ kind, r, onChanged }: { kind: Kind; r: Row; onChanged: (m: strin
           <p className="truncate font-display text-xl">{String(r.name)}{kind === 'appointments' && <span className="font-sans text-sm text-charcoal-muted"> · {String(r.service)} · {fmtDate(r.eventDate)}</span>}</p>
           <p className="truncate text-sm text-charcoal-muted">{kind === 'inquiries' ? String(r.message) : String(r.location || r.message || phone)}</p>
         </button>
-        <Badge tone={tone(String(r.status))}>{String(r.status)}</Badge>
+        <Badge tone={STATUS_TONE[status]}>{cap(status)}</Badge>
         <span className="text-xs text-charcoal-muted">{fmtDateTime(r.createdAt)}</span>
       </div>
       {open && (
@@ -47,50 +42,78 @@ function Item({ kind, r, onChanged }: { kind: Kind; r: Row; onChanged: (m: strin
           <div className="space-y-3">
             <div>
               <label className="label" htmlFor={`st-${r._id}`}>Status</label>
-              <select id={`st-${r._id}`} className="field" value={String(r.status)} onChange={(e) => update.mutate({ status: e.target.value })}>
-                {STATUSES[kind].map((s) => <option key={s} value={s}>{s}</option>)}
+              <select id={`st-${r._id}`} className="field" value={status} disabled={update.isPending} onChange={(e) => (e.target.value === 'cancelled' ? setConfirmCancel(true) : update.mutate({ status: e.target.value }))}>
+                {STATUSES[kind].map((s) => <option key={s} value={s}>{cap(s)}</option>)}
               </select>
             </div>
+            {kind === 'appointments' && (
+              <div>
+                <label className="label" htmlFor={`dt-${r._id}`}>Event date</label>
+                <div className="flex gap-2">
+                  <input id={`dt-${r._id}`} type="date" className="field" value={date} onChange={(e) => setDate(e.target.value)} />
+                  <button className="btn-outline !px-4 !py-2" disabled={update.isPending || !date || date === isoDay(r.eventDate)} onClick={() => update.mutate({ eventDate: date })}>Reschedule</button>
+                </div>
+              </div>
+            )}
             <div>
               <label className="label" htmlFor={`nt-${r._id}`}>Private notes</label>
               <textarea id={`nt-${r._id}`} rows={2} className="field resize-none" value={notes} onChange={(e) => setNotes(e.target.value)} />
             </div>
             <div className="flex items-center gap-5">
               <button className="btn-outline !px-4 !py-2" disabled={update.isPending || notes === String(r.adminNotes ?? '')} onClick={() => update.mutate({ adminNotes: notes })}>Save notes</button>
-              <DeleteButton disabled={del.isPending} onConfirm={() => del.mutate()} />
+              <DeleteButton what={`${kind === 'appointments' ? 'the booking' : 'the message'} from ${String(r.name)}`} disabled={del.isPending} onConfirm={() => del.mutate()} />
             </div>
           </div>
         </div>
+      )}
+      {confirmCancel && (
+        <ConfirmDialog
+          danger title="Cancel this booking?" confirmLabel="Yes, cancel booking"
+          message={<>Mark the booking for <strong>{String(r.name)}</strong> as cancelled? You can change the status again later.</>}
+          onCancel={() => setConfirmCancel(false)} onConfirm={() => { setConfirmCancel(false); update.mutate({ status: 'cancelled' }); }}
+        />
       )}
     </li>
   );
 }
 
-export function Inbox({ kind }: { kind: Kind }) {
+export function Inbox({ kind, initialStatus = '' }: { kind: Kind; initialStatus?: string }) {
   const [page, setPage] = useState(1);
-  const [status, setStatus] = useState('');
+  const [status, setStatus] = useState(initialStatus);
   const [q, setQ] = useState('');
-  const [msg, setMsg] = useState('');
+  const [from, setFrom] = useState('');
+  const [to, setTo] = useState('');
   const list = useQuery({
-    queryKey: ['admin', kind, page, status, q],
-    queryFn: () => adminCall<Row[]>(`/${kind}${qs({ page, limit: 10, status, q })}`),
+    queryKey: ['admin', kind, page, status, q, from, to],
+    queryFn: () => adminCall<Row[]>(`/${kind}${qs({ page, limit: 10, status, q, ...(kind === 'appointments' ? { from, to } : {}) })}`),
     placeholderData: (p) => p,
   });
+  const reset = () => { setStatus(''); setQ(''); setFrom(''); setTo(''); setPage(1); };
+  const filtered = !!(status || q || from || to);
+
   return (
     <div>
-      <div className="mb-6 flex flex-wrap items-center gap-3">
+      <div className="mb-4 flex flex-wrap items-center gap-3" role="group" aria-label="Filter by status">
         {['', ...STATUSES[kind]].map((s) => (
-          <button key={s || 'all'} onClick={() => { setStatus(s); setPage(1); }} className={`border px-4 py-2 text-xs uppercase tracking-luxe ${status === s ? 'border-charcoal bg-charcoal text-ivory' : 'border-champagne/40'}`}>{s || 'All'}</button>
+          <button key={s || 'all'} aria-pressed={status === s} onClick={() => { setStatus(s); setPage(1); }} className={`border px-4 py-2 text-xs uppercase tracking-luxe ${status === s ? 'border-charcoal bg-charcoal text-ivory' : 'border-champagne/40'}`}>{s ? cap(s) : 'All'}</button>
         ))}
-        <input aria-label="Search" className="field ml-auto max-w-xs" placeholder="Search…" value={q} onChange={(e) => { setQ(e.target.value); setPage(1); }} />
       </div>
-      {msg && <Notice kind={msg === 'Saved.' || msg === 'Deleted.' ? 'ok' : 'error'}>{msg}</Notice>}
+      <div className="mb-6 flex flex-wrap items-end gap-3">
+        <input aria-label="Search" className="field max-w-xs" placeholder={kind === 'appointments' ? 'Search name, phone, service…' : 'Search name, email, message…'} value={q} onChange={(e) => { setQ(e.target.value); setPage(1); }} />
+        {kind === 'appointments' && (
+          <>
+            <div><label className="label" htmlFor="f-from">Event from</label><input id="f-from" type="date" className="field" value={from} onChange={(e) => { setFrom(e.target.value); setPage(1); }} /></div>
+            <div><label className="label" htmlFor="f-to">to</label><input id="f-to" type="date" className="field" value={to} onChange={(e) => { setTo(e.target.value); setPage(1); }} /></div>
+          </>
+        )}
+        {filtered && <button className="btn-ghost" onClick={reset}>Clear filters</button>}
+      </div>
       {list.isLoading ? <Loading /> : list.isError ? <Notice kind="error">{errMessage(list.error)}</Notice> : (
         <>
           <ul className="divide-y divide-champagne/30 border-y border-champagne/30">
-            {list.data!.data.map((r) => <Item key={r._id} kind={kind} r={r} onChanged={setMsg} />)}
+            {list.data!.data.map((r) => <Item key={r._id} kind={kind} r={r} />)}
           </ul>
-          {list.data!.data.length === 0 && <p className="py-10 text-center text-charcoal-muted">No {kind} {status ? `marked “${status}”` : 'yet'}.</p>}
+          {list.data!.data.length === 0 && <p className="py-10 text-center text-charcoal-muted">{filtered ? 'Nothing matches these filters.' : `No ${kind === 'appointments' ? 'bookings' : 'messages'} yet.`}</p>}
           <Pager meta={list.data!.meta} onPage={setPage} />
         </>
       )}

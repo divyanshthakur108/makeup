@@ -16,7 +16,7 @@ describe('appointment requests', () => {
   it('accepts a valid request from anyone', async () => {
     const res = await api().post('/api/appointments').send(valid());
     expect(res.status).toBe(201);
-    expect(res.body.data.status).toBe('new');
+    expect(res.body.data.status).toBe('pending');
   });
 
   it('accepts "other" and rejects unknown / unpublished services', async () => {
@@ -38,7 +38,7 @@ describe('appointment requests', () => {
     expect(res.status).toBe(201);
     const list = await api().get('/api/admin/appointments?q=Priya').set(editor.auth);
     for (const a of list.body.data) {
-      expect(a.status).toBe('new');
+      expect(a.status).toBe('pending');
       expect(a.adminNotes).toBe('');
     }
   });

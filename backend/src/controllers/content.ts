@@ -89,7 +89,17 @@ export const appointments = crud({
   label: 'Appointment',
   searchFields: ['name', 'phone', 'email', 'service', 'location'],
   sort: { createdAt: -1 },
-  filter: (f) => (f.status ? { status: f.status } : {}),
+  filter: (f) => {
+    const out: Record<string, unknown> = {};
+    if (f.status) out.status = f.status;
+    if (f.from || f.to) {
+      out.eventDate = {
+        ...(f.from ? { $gte: new Date(`${f.from}T00:00:00.000Z`) } : {}),
+        ...(f.to ? { $lte: new Date(`${f.to}T23:59:59.999Z`) } : {}),
+      };
+    }
+    return out;
+  },
 });
 
 export const inquiries = crud({
@@ -103,14 +113,14 @@ export const inquiries = crud({
 // ---------- Public reads (published only) ----------
 export async function publicServices(_req: Request, res: Response) {
   const data = await Service.find({ published: true }).sort({ order: 1, createdAt: 1 }).populate(MEDIA_POPULATE);
-  res.set('Cache-Control', 'public, max-age=60').json({ success: true, data });
+  res.set('Cache-Control', 'public, max-age=10, stale-while-revalidate=30').json({ success: true, data });
 }
 
 export async function publicCategories(_req: Request, res: Response) {
   // Only categories that actually contain published images.
   const used = await PortfolioItem.distinct('category', { published: true });
   const data = await GalleryCategory.find({ _id: { $in: used } }).sort({ order: 1, name: 1 });
-  res.set('Cache-Control', 'public, max-age=60').json({ success: true, data });
+  res.set('Cache-Control', 'public, max-age=10, stale-while-revalidate=30').json({ success: true, data });
 }
 
 export async function publicPortfolio(_req: Request, res: Response) {
@@ -126,19 +136,19 @@ export async function publicPortfolio(_req: Request, res: Response) {
       .populate([{ path: 'category', select: 'name slug' }, MEDIA_POPULATE]),
     PortfolioItem.countDocuments(filter),
   ]);
-  res.set('Cache-Control', 'public, max-age=60').json({ success: true, data, meta: pageMeta(query.page, query.limit, total) });
+  res.set('Cache-Control', 'public, max-age=10, stale-while-revalidate=30').json({ success: true, data, meta: pageMeta(query.page, query.limit, total) });
 }
 
 export async function publicTestimonials(_req: Request, res: Response) {
   const data = await Testimonial.find({ published: true }).sort({ order: 1, createdAt: -1 }).select('name occasion quote rating');
-  res.set('Cache-Control', 'public, max-age=60').json({ success: true, data });
+  res.set('Cache-Control', 'public, max-age=10, stale-while-revalidate=30').json({ success: true, data });
 }
 
 // ---------- Settings (single document) ----------
 const getSettings = async () => (await Setting.findOne({ key: 'site' })) ?? (await Setting.create({ key: 'site' }));
 
 export async function publicSettings(_req: Request, res: Response) {
-  res.set('Cache-Control', 'public, max-age=60').json({ success: true, data: await getSettings() });
+  res.set('Cache-Control', 'public, max-age=10, stale-while-revalidate=30').json({ success: true, data: await getSettings() });
 }
 
 export async function updateSettings(req: Request, res: Response) {
@@ -160,4 +170,40 @@ export async function createAppointment(req: Request, res: Response) {
 export async function createInquiry(req: Request, res: Response) {
   const doc = await Inquiry.create(req.body);
   res.status(201).json({ success: true, data: { id: doc.id }, message: 'Message received' });
+}
+
+// ---------- Dashboard overview ----------
+export async function stats(_req: Request, res: Response) {
+  const today = new Date();
+  today.setUTCHours(0, 0, 0, 0);
+  const [byStatus, upcoming, newInquiries, recentInquiries, services, portfolioCount, testimonialsPending, mediaCount] = await Promise.all([
+    Appointment.aggregate([{ $group: { _id: '$status', count: { $sum: 1 } } }]),
+    Appointment.find({ eventDate: { $gte: today }, status: { $in: ['pending', 'confirmed'] } }).sort({ eventDate: 1 }).limit(6),
+    Inquiry.countDocuments({ status: 'new' }),
+    Inquiry.find().sort({ createdAt: -1 }).limit(4),
+    Service.countDocuments({ published: true }),
+    PortfolioItem.countDocuments({ published: true }),
+    Testimonial.countDocuments({ published: false }),
+    Media.countDocuments(),
+  ]);
+  const counts = Object.fromEntries(byStatus.map((s: { _id: string; count: number }) => [s._id, s.count]));
+  res.json({
+    success: true,
+    data: {
+      appointments: { pending: 0, confirmed: 0, completed: 0, cancelled: 0, ...counts },
+      upcoming,
+      inquiries: { new: newInquiries, recent: recentInquiries },
+      content: { services, portfolio: portfolioCount, testimonialsAwaitingApproval: testimonialsPending, media: mediaCount },
+    },
+  });
+}
+
+/** All appointments whose event date falls in a month (YYYY-MM), for the booking calendar. */
+export async function calendar(_req: Request, res: Response) {
+  const { month } = q<{ month: string }>(res);
+  const [y, m] = month.split('-').map(Number) as [number, number];
+  const start = new Date(Date.UTC(y, m - 1, 1));
+  const end = new Date(Date.UTC(y, m, 1));
+  const data = await Appointment.find({ eventDate: { $gte: start, $lt: end } }).sort({ eventDate: 1, createdAt: 1 }).limit(500);
+  res.json({ success: true, data });
 }

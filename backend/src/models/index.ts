@@ -108,7 +108,7 @@ const portfolioSchema = new Schema(
 export const PortfolioItem = model('PortfolioItem', portfolioSchema);
 
 // ---------- Appointment requests ----------
-export const APPOINTMENT_STATUSES = ['new', 'contacted', 'confirmed', 'completed', 'cancelled'] as const;
+export const APPOINTMENT_STATUSES = ['pending', 'confirmed', 'completed', 'cancelled'] as const;
 const appointmentSchema = new Schema(
   {
     name: { type: String, required: true, trim: true, maxlength: 80 },
@@ -118,7 +118,7 @@ const appointmentSchema = new Schema(
     eventDate: { type: Date, required: true, index: true },
     location: { type: String, trim: true, maxlength: 120 },
     message: { type: String, trim: true, maxlength: 1000 },
-    status: { type: String, enum: APPOINTMENT_STATUSES, default: 'new', index: true },
+    status: { type: String, enum: APPOINTMENT_STATUSES, default: 'pending', index: true },
     adminNotes: { type: String, trim: true, maxlength: 1000, default: '' },
   },
   opts,
@@ -171,6 +171,13 @@ const settingSchema = new Schema(
     instagramHandle: { type: String, trim: true, maxlength: 60, default: '@monia_makeupartist' },
     instagramUrl: { type: String, trim: true, maxlength: 200, default: 'https://www.instagram.com/monia_makeupartist/' },
     heroHeadline: { type: String, trim: true, maxlength: 80, default: 'Beauty, composed.' },
+    heroEyebrow: { type: String, trim: true, maxlength: 60, default: 'Monia Makeup Artist' },
+    bandHeading: { type: String, trim: true, maxlength: 120, default: 'Makeup that looks like you, only more luminous.' },
+    aboutHeading: { type: String, trim: true, maxlength: 80, default: 'Meet Monia' },
+    aboutIntro: { type: String, trim: true, maxlength: 400, default: 'Monia is a makeup artist who believes the most beautiful makeup looks like you, only more luminous.' },
+    aboutBody: { type: String, trim: true, maxlength: 1500, default: 'Every face, outfit and occasion is different, so every look begins with listening. Monia works to enhance your natural features rather than mask them, so you feel confident and recognisably yourself.' },
+    ctaHeading: { type: String, trim: true, maxlength: 80, default: 'Let’s create your look' },
+    pricingNote: { type: String, trim: true, maxlength: 240, default: 'Every look is tailored to you. Pricing is personal, so share your plans and receive a quote.' },
     heroSubheadline: { type: String, trim: true, maxlength: 240, default: 'Bridal and occasion makeup, crafted around your features, your outfit and your story.' },
     /** While true, stock photos are labelled as demonstration content. Turn off once real photos are uploaded. */
     demoContent: { type: Boolean, default: true },

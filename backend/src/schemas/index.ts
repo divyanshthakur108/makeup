@@ -89,6 +89,13 @@ export const settingsSchema = z
     instagramUrl: z.union([z.literal(''), z.url({ protocol: /^https$/ }).max(200)]),
     heroHeadline: z.string().trim().min(1).max(80),
     heroSubheadline: z.string().trim().max(240),
+    heroEyebrow: z.string().trim().max(60),
+    bandHeading: z.string().trim().max(120),
+    aboutHeading: z.string().trim().min(1).max(80),
+    aboutIntro: z.string().trim().max(400),
+    aboutBody: z.string().trim().max(1500),
+    ctaHeading: z.string().trim().min(1).max(80),
+    pricingNote: z.string().trim().max(240),
     demoContent: z.boolean(),
   })
   .partial();
@@ -116,7 +123,13 @@ export const inquirySchema = z
   })
   .refine((v) => v.email || v.phone, { message: 'Provide an email or phone number so Monia can reply', path: ['email'] });
 
-export const appointmentUpdateSchema = z.object({ status: z.enum(APPOINTMENT_STATUSES), adminNotes: z.string().trim().max(1000) }).partial();
+export const appointmentUpdateSchema = z
+  .object({ status: z.enum(APPOINTMENT_STATUSES), adminNotes: z.string().trim().max(1000), eventDate: z.coerce.date(), location: z.string().trim().max(120) })
+  .partial();
+
+export const profileSchema = z.object({ name: z.string().trim().min(1).max(80), email: z.email().max(120) }).partial();
+export const mediaUpdateSchema = z.object({ alt: z.string().trim().max(200) });
+export const calendarQuery = z.object({ month: z.string().regex(/^\d{4}-(0[1-9]|1[0-2])$/, 'Use YYYY-MM') });
 export const inquiryUpdateSchema = z.object({ status: z.enum(INQUIRY_STATUSES), adminNotes: z.string().trim().max(1000) }).partial();
 
 // ---------- Queries ----------
@@ -124,7 +137,8 @@ const search = z.string().trim().max(60).optional();
 const flag = z.enum(['true', 'false']).transform((v) => v === 'true').optional();
 export const listQuery = paginationSchema.extend({ q: search, published: flag, featured: flag });
 export const portfolioListQuery = listQuery.extend({ category: z.union([objectId, slug]).optional() });
-export const appointmentListQuery = paginationSchema.extend({ q: search, status: z.enum(APPOINTMENT_STATUSES).optional() });
+const day = z.string().regex(/^\d{4}-\d{2}-\d{2}$/, 'Use YYYY-MM-DD').optional();
+export const appointmentListQuery = paginationSchema.extend({ q: search, status: z.enum(APPOINTMENT_STATUSES).optional(), from: day, to: day });
 export const inquiryListQuery = paginationSchema.extend({ q: search, status: z.enum(INQUIRY_STATUSES).optional() });
 export const publicPortfolioQuery = paginationSchema.extend({
   limit: z.coerce.number().int().min(1).max(100).default(60),

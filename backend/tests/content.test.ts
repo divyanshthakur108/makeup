@@ -124,6 +124,9 @@ describe('website settings', () => {
     expect(after.body.data).toMatchObject({ tagline: 'New tagline', demoContent: false, email: 'hello@example.test', businessName: 'Monia Makeup Artist' });
     expect((await api().put('/api/admin/settings').set(admin.auth).send({ whatsappNumber: '+91 abc' })).status).toBe(400);
     expect((await api().put('/api/admin/settings').set(admin.auth).send({ instagramUrl: 'javascript:alert(1)' })).status).toBe(400);
+    const home = await api().put('/api/admin/settings').set(admin.auth).send({ heroEyebrow: 'Eyebrow', aboutHeading: 'About us', pricingNote: 'Call for a quote', ctaHeading: 'Book now' });
+    expect(home.status).toBe(200);
+    expect((await api().get('/api/settings')).body.data).toMatchObject({ heroEyebrow: 'Eyebrow', aboutHeading: 'About us', pricingNote: 'Call for a quote', ctaHeading: 'Book now' });
     expect((await api().put('/api/admin/settings').set(admin.auth).send({ unknownField: 'x', tagline: 'Kept' })).body.data.unknownField).toBeUndefined();
   });
 });

@@ -1,7 +1,9 @@
 import { useState, type FormEvent } from 'react';
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
+import { useEffect } from 'react';
 import { ApiError, api } from '@/lib/api';
 import { adminCall, errMessage, fmtDateTime, getToken, setToken, type Row } from './adminApi';
+import { toast } from './toast';
 import { Badge, DeleteButton, Loading, Notice } from './ui';
 
 export function Users({ meId }: { meId: string }) {
@@ -46,7 +48,7 @@ export function Users({ meId }: { meId: string }) {
               <div className="flex items-center gap-4 text-sm">
                 <button className="underline" disabled={patch.isPending} onClick={() => patch.mutate({ id: u._id, body: { role: u.role === 'admin' ? 'editor' : 'admin' } })}>Make {u.role === 'admin' ? 'editor' : 'admin'}</button>
                 {u._id !== meId && <button className="underline" disabled={patch.isPending} onClick={() => patch.mutate({ id: u._id, body: { active: !u.active } })}>{u.active ? 'Disable' : 'Enable'}</button>}
-                {u._id !== meId && <DeleteButton disabled={del.isPending} onConfirm={() => del.mutate(u._id)} />}
+                {u._id !== meId && <DeleteButton what={String(u.email)} disabled={del.isPending} onConfirm={() => del.mutate(u._id)} />}
               </div>
             </li>
           ))}
@@ -74,6 +76,28 @@ export function Users({ meId }: { meId: string }) {
   );
 }
 
+function Profile() {
+  const qc = useQueryClient();
+  const me = useQuery({ queryKey: ['admin', 'me'], queryFn: () => api<Row>('/auth/me', { token: getToken() }) });
+  const [f, setF] = useState({ name: '', email: '' });
+  const [errors, setErrors] = useState<Record<string, string>>({});
+  useEffect(() => { if (me.data) setF({ name: String(me.data.name ?? ''), email: String(me.data.email ?? '') }); }, [me.data]);
+  const save = useMutation({
+    mutationFn: () => api('/auth/profile', { method: 'PUT', json: f, token: getToken() }),
+    onSuccess: () => { toast('ok', 'Profile saved'); return qc.invalidateQueries({ queryKey: ['admin', 'me'] }); },
+    onError: (e) => { setErrors(e instanceof ApiError ? e.fields : {}); toast('error', errMessage(e)); },
+  });
+  const changed = !!me.data && (f.name !== String(me.data.name ?? '') || f.email !== String(me.data.email));
+  return (
+    <form onSubmit={(e) => { e.preventDefault(); setErrors({}); save.mutate(); }} className="card max-w-md space-y-5">
+      <h3 className="display-md !text-2xl">Your profile</h3>
+      <div><label className="label" htmlFor="pf-name">Name</label><input id="pf-name" className="field" value={f.name} onChange={(e) => setF({ ...f, name: e.target.value })} />{errors.name && <p className="error-text">{errors.name}</p>}</div>
+      <div><label className="label" htmlFor="pf-email">Sign-in email</label><input id="pf-email" type="email" className="field" value={f.email} onChange={(e) => setF({ ...f, email: e.target.value })} />{errors.email && <p className="error-text">{errors.email}</p>}</div>
+      <button className="btn-primary" disabled={save.isPending || !changed}>{save.isPending ? 'Saving…' : 'Save profile'}</button>
+    </form>
+  );
+}
+
 export function Account() {
   const [f, setF] = useState({ currentPassword: '', newPassword: '' });
   const [msg, setMsg] = useState<{ kind: 'ok' | 'error'; text: string } | null>(null);
@@ -84,6 +108,8 @@ export function Account() {
     onError: (e) => { setErrors(e instanceof ApiError ? e.fields : {}); setMsg({ kind: 'error', text: errMessage(e) }); },
   });
   return (
+    <div className="space-y-8">
+    <Profile />
     <form onSubmit={(e) => { e.preventDefault(); setMsg(null); change.mutate(); }} className="card max-w-md space-y-5">
       <h3 className="display-md !text-2xl">Change password</h3>
       {msg && <Notice kind={msg.kind}>{msg.text}</Notice>}
@@ -92,5 +118,6 @@ export function Account() {
         <p className="help-text">At least 10 characters with a letter and a number.</p>{errors.newPassword && <p className="error-text">{errors.newPassword}</p>}</div>
       <button className="btn-primary" disabled={change.isPending}>{change.isPending ? 'Saving…' : 'Change password'}</button>
     </form>
+    </div>
   );
 }

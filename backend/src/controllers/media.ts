@@ -52,7 +52,7 @@ export async function deleteMedia(req: Request, res: Response) {
 // ---------- Built-in demo image slots (replace / restore) ----------
 export async function listSlotOverrides(_req: Request, res: Response) {
   const rows = await SiteImage.find().lean();
-  res.set('Cache-Control', 'public, max-age=30').json({
+  res.set('Cache-Control', 'public, max-age=10, stale-while-revalidate=30').json({
     success: true,
     data: Object.fromEntries(rows.map((r) => [r.slot, { url: r.url, alt: r.alt || undefined }])),
   });
@@ -74,4 +74,10 @@ export async function resetSlot(req: Request, res: Response) {
   const prev = await SiteImage.findOneAndDelete({ slot });
   if (prev) await getStorage().remove(prev.key || keyOf(prev.url)).catch(() => undefined);
   res.json({ success: true, data: { slot } });
+}
+
+export async function updateMedia(req: Request, res: Response) {
+  const doc = await Media.findByIdAndUpdate(String(req.params.id), { alt: req.body.alt }, { returnDocument: 'after', runValidators: true });
+  if (!doc) throw new AppError(404, 'Media not found');
+  res.json({ success: true, data: doc });
 }

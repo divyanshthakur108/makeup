@@ -10,9 +10,10 @@ import { BookingCta } from '@/components/common/Sections';
 export default function About() {
   usePageTitle('About');
   const site = useSite();
+  const copy = site.about;
   return (
     <>
-      <PageHero eyebrow="About" title={about.heading} text={about.intro} image="studio-getting-ready" />
+      <PageHero eyebrow="About" title={copy.heading} text={copy.intro} image="studio-getting-ready" />
       <section className="section container-luxe">
         <div className="grid items-center gap-12 md:grid-cols-2 md:gap-20">
           <div className="relative mx-auto w-full max-w-md">
@@ -24,7 +25,7 @@ export default function About() {
             <p className="eyebrow">The artist</p>
             <h2 className="display-md mt-3">Makeup that looks like you</h2>
             <div className="gold-rule mt-6" />
-            {about.body.map((p) => (<p key={p} className="mt-5 text-charcoal-soft">{p}</p>))}
+            {copy.body.map((p) => (<p key={p} className="mt-5 text-charcoal-soft">{p}</p>))}
           </Reveal>
         </div>
       </section>

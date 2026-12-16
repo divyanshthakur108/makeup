@@ -4,11 +4,14 @@ import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
 import { api } from '@/lib/api';
 import { usePageTitle } from '@/hooks/usePageTitle';
 import { clearToken, errMessage, getToken, setToken, type Row } from './adminApi';
-import { Badge, Loading, Notice } from './ui';
+import { Badge, ConfirmDialog, Loading, Toaster } from './ui';
 import { ResourceManager, type ResourceDef } from './Resource';
 import { Inbox } from './Inbox';
+import { Overview } from './Overview';
+import { BookingCalendar } from './Calendar';
+import { Pricing } from './Pricing';
 import { MediaLibrary, SiteImages } from './MediaLibrary';
-import { SettingsForm } from './Settings';
+import { CONTACT_FIELDS, HOMEPAGE_FIELDS, INSTAGRAM_FIELDS, SettingsGroup } from './Settings';
 import { Account, Users } from './Users';
 
 const imageOf = (r: Row) => {
@@ -30,7 +33,7 @@ const SERVICES: ResourceDef = {
     { name: 'featured', label: 'Feature on the homepage', type: 'checkbox' },
     { name: 'published', label: 'Show on the website', type: 'checkbox' },
   ],
-  summary: (r) => ({ title: String(r.title), subtitle: String(r.short || ''), thumb: imageOf(r), badges: r.featured ? <Badge tone="gold">Featured</Badge> : null }),
+  summary: (r) => ({ title: String(r.title), subtitle: String(r.startingPrice ? `From ${String(r.startingPrice)} · ${String(r.short || '')}` : r.short || ''), thumb: imageOf(r), badges: r.featured ? <Badge tone="gold">Featured</Badge> : null }),
 };
 
 const CATEGORIES: ResourceDef = {
@@ -74,17 +77,22 @@ const TESTIMONIALS: ResourceDef = {
 
 interface Tab { id: string; label: string; group: string; adminOnly?: boolean }
 const TABS: Tab[] = [
-  { id: 'appointments', label: 'Appointments', group: 'Inbox' },
-  { id: 'inquiries', label: 'Messages', group: 'Inbox' },
+  { id: 'overview', label: 'Overview', group: 'Dashboard' },
+  { id: 'appointments', label: 'Appointments', group: 'Bookings' },
+  { id: 'calendar', label: 'Booking calendar', group: 'Bookings' },
+  { id: 'inquiries', label: 'Messages', group: 'Bookings' },
   { id: 'services', label: 'Services', group: 'Content' },
+  { id: 'pricing', label: 'Pricing', group: 'Content' },
   { id: 'portfolio', label: 'Portfolio', group: 'Content' },
   { id: 'categories', label: 'Categories', group: 'Content' },
   { id: 'testimonials', label: 'Testimonials', group: 'Content' },
-  { id: 'media', label: 'Media library', group: 'Images' },
-  { id: 'site-images', label: 'Demo photos', group: 'Images' },
-  { id: 'settings', label: 'Site settings', group: 'Manage', adminOnly: true },
-  { id: 'users', label: 'Team', group: 'Manage', adminOnly: true },
-  { id: 'account', label: 'My account', group: 'Manage' },
+  { id: 'media', label: 'Photo library', group: 'Photos' },
+  { id: 'site-images', label: 'Demo photos', group: 'Photos' },
+  { id: 'homepage', label: 'Homepage text', group: 'Website', adminOnly: true },
+  { id: 'contact', label: 'Contact details', group: 'Website', adminOnly: true },
+  { id: 'instagram', label: 'Instagram', group: 'Website', adminOnly: true },
+  { id: 'users', label: 'Team', group: 'Account', adminOnly: true },
+  { id: 'account', label: 'My profile', group: 'Account' },
 ];
 
 function Login({ onDone }: { onDone: () => void }) {
@@ -107,18 +115,21 @@ function Login({ onDone }: { onDone: () => void }) {
       <div><label className="label" htmlFor="password">Password</label><input id="password" name="password" type="password" required autoComplete="current-password" className="field" /></div>
       {err && <p role="alert" className="text-sm text-red-700">{err}</p>}
       <button className="btn-primary w-full" disabled={login.isPending}>{login.isPending ? 'Signing in…' : 'Sign in'}</button>
+      <p className="text-center text-xs text-charcoal-muted">Admin area. Authorised staff only.</p>
     </form>
   );
 }
 
 function Dashboard({ onSignOut }: { onSignOut: () => void }) {
   const [params, setParams] = useSearchParams();
+  const [confirmOut, setConfirmOut] = useState(false);
   const me = useQuery({ queryKey: ['admin', 'me'], queryFn: () => api<Row & { role: string }>('/auth/me', { token: getToken() }), retry: false });
   useEffect(() => { if (me.isError) onSignOut(); }, [me.isError, onSignOut]);
   if (me.isLoading || !me.data) return <Loading />;
   const isAdmin = me.data.role === 'admin';
   const tabs = TABS.filter((t) => !t.adminOnly || isAdmin);
   const tab = tabs.find((t) => t.id === params.get('tab')) ?? tabs[0]!;
+  const go = (id: string) => { setParams({ tab: id }); window.scrollTo({ top: 0 }); };
   const groups = [...new Set(tabs.map((t) => t.group))];
 
   return (
@@ -132,25 +143,33 @@ function Dashboard({ onSignOut }: { onSignOut: () => void }) {
               <p className="eyebrow mb-2 !text-[10px]">{g}</p>
               <ul className="flex flex-wrap gap-x-4 gap-y-1 lg:block lg:space-y-1">
                 {tabs.filter((t) => t.group === g).map((t) => (
-                  <li key={t.id}><button onClick={() => setParams({ tab: t.id })} aria-current={t.id === tab.id ? 'page' : undefined} className={`py-1 text-left text-sm ${t.id === tab.id ? 'font-medium text-champagne-dark underline underline-offset-4' : 'text-charcoal-soft hover:text-charcoal'}`}>{t.label}</button></li>
+                  <li key={t.id}><button onClick={() => go(t.id)} aria-current={t.id === tab.id ? 'page' : undefined} className={`py-1 text-left text-sm ${t.id === tab.id ? 'font-medium text-champagne-dark underline underline-offset-4' : 'text-charcoal-soft hover:text-charcoal'}`}>{t.label}</button></li>
                 ))}
               </ul>
             </div>
           ))}
         </nav>
-        <button onClick={onSignOut} className="btn-ghost mt-6 !px-0">Sign out</button>
+        <button onClick={() => setConfirmOut(true)} className="btn-ghost mt-6 !px-0">Sign out</button>
+        {confirmOut && <ConfirmDialog title="Sign out?" message="You will need to sign in again to manage the website." confirmLabel="Sign out" onCancel={() => setConfirmOut(false)} onConfirm={onSignOut} />}
       </aside>
       <div className="min-w-0">
         <h2 className="display-md mb-6 !text-4xl">{tab.label}</h2>
+        {tab.id === 'overview' && <Overview go={go} />}
         {tab.id === 'appointments' && <Inbox kind="appointments" />}
+        {tab.id === 'calendar' && <BookingCalendar openAppointments={() => go('appointments')} />}
         {tab.id === 'inquiries' && <Inbox kind="inquiries" />}
         {tab.id === 'services' && <ResourceManager def={SERVICES} />}
+        {tab.id === 'pricing' && <Pricing isAdmin={isAdmin} />}
         {tab.id === 'portfolio' && <ResourceManager def={PORTFOLIO} />}
         {tab.id === 'categories' && <ResourceManager def={CATEGORIES} />}
         {tab.id === 'testimonials' && <ResourceManager def={TESTIMONIALS} />}
         {tab.id === 'media' && <MediaLibrary />}
         {tab.id === 'site-images' && <SiteImages />}
-        {tab.id === 'settings' && <SettingsForm />}
+        {tab.id === 'homepage' && (
+          <SettingsGroup fields={HOMEPAGE_FIELDS} intro={<p className="text-charcoal-soft">These texts appear on the homepage and About page. To change the main photo, go to <button type="button" className="underline" onClick={() => go('site-images')}>Demo photos</button> and replace “hero-bridal-red”.</p>} />
+        )}
+        {tab.id === 'contact' && <SettingsGroup fields={CONTACT_FIELDS} />}
+        {tab.id === 'instagram' && <SettingsGroup fields={INSTAGRAM_FIELDS} />}
         {tab.id === 'users' && <Users meId={me.data._id} />}
         {tab.id === 'account' && <Account />}
       </div>
@@ -171,9 +190,9 @@ export default function AdminApp() {
   return (
     <section className="section container-luxe">
       <meta name="robots" content="noindex" />
+      <Toaster />
       <h1 className="display-lg mb-10 text-center">Dashboard</h1>
       {signedIn ? <Dashboard onSignOut={signOut} /> : <Login onDone={() => setSignedIn(true)} />}
-      {!signedIn && <Notice>Admin area. Authorised staff only.</Notice>}
     </section>
   );
 }

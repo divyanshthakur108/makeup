@@ -171,7 +171,7 @@ export function ResourceManager({ def }: { def: ResourceDef }) {
                       <button className="underline" disabled={quick.isPending} onClick={() => quick.mutate({ id: r._id, patch: { published: !published } })}>{published ? 'Hide' : 'Publish'}</button>
                     )}
                     <button className="underline" onClick={() => { setMsg(null); setEditing(r); }}>Edit</button>
-                    <DeleteButton disabled={del.isPending} onConfirm={() => del.mutate(r._id)} />
+                    <DeleteButton what={`“${def.summary(r).title}”`} disabled={del.isPending} onConfirm={() => del.mutate(r._id)} />
                   </div>
                 </li>
               );

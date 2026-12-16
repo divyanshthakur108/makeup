@@ -27,6 +27,12 @@ export function MediaLibrary({ onPick }: { onPick?: (m: Row) => void }) {
   const [msg, setMsg] = useState<{ kind: 'ok' | 'error'; text: string } | null>(null);
   const fileRef = useRef<HTMLInputElement>(null);
   const list = useQuery({ queryKey: ['admin', 'media', page], queryFn: () => adminCall<Row[]>(`/media${qs({ page, limit: 12 })}`), placeholderData: (p) => p });
+  const [editing, setEditing] = useState<Row | null>(null);
+  const [editAlt, setEditAlt] = useState('');
+  const saveAlt = useMutation({
+    mutationFn: () => adminCall(`/media/${editing!._id}`, { method: 'PUT', json: { alt: editAlt } }),
+    onSuccess: async () => { await qc.invalidateQueries({ queryKey: ['admin', 'media'] }); setEditing(null); },
+  });
   const upload = useUpload();
   const del = useMutation({
     mutationFn: (id: string) => adminCall(`/media/${id}`, { method: 'DELETE' }),
@@ -66,8 +72,8 @@ export function MediaLibrary({ onPick }: { onPick?: (m: Row) => void }) {
                 <p className="mt-2 truncate text-sm" title={String(m.originalName)}>{String(m.originalName) || 'Image'}</p>
                 <p className="text-xs text-charcoal-muted">{String(m.width)}×{String(m.height)} · {Math.round(Number(m.size) / 1024)} KB</p>
                 <div className="mt-2 flex items-center justify-between">
-                  {onPick ? <button className="text-sm underline" onClick={() => onPick(m)}>Use this</button> : <span />}
-                  <DeleteButton disabled={del.isPending} onConfirm={() => del.mutate(m._id)} />
+                  {onPick ? <button className="text-sm underline" onClick={() => onPick(m)}>Use this</button> : <button className="text-sm underline" onClick={() => { setEditing(m); setEditAlt(String(m.alt ?? '')); }}>Edit</button>}
+                  <DeleteButton what={String(m.originalName) || 'this image'} disabled={del.isPending} onConfirm={() => del.mutate(m._id)} />
                 </div>
               </li>
             ))}
@@ -75,6 +81,15 @@ export function MediaLibrary({ onPick }: { onPick?: (m: Row) => void }) {
           {list.data?.data.length === 0 && <p className="py-10 text-center text-charcoal-muted">No uploads yet. Upload your first photo above.</p>}
           <Pager meta={list.data?.meta} onPage={setPage} />
         </>
+      )}
+      {editing && (
+        <Modal title="Edit image" onClose={() => setEditing(null)} z={130}>
+          <img src={String(editing.url)} alt="" className="mb-4 max-h-64 w-auto" />
+          <label className="label" htmlFor="edit-alt">Description (alt text)</label>
+          <input id="edit-alt" className="field" maxLength={200} value={editAlt} onChange={(e) => setEditAlt(e.target.value)} />
+          <p className="help-text">Read aloud by screen readers and used by search engines.</p>
+          <div className="mt-6 flex gap-3"><button className="btn-primary" disabled={saveAlt.isPending} onClick={() => saveAlt.mutate()}>{saveAlt.isPending ? 'Saving…' : 'Save'}</button><button className="btn-ghost" onClick={() => setEditing(null)}>Cancel</button></div>
+        </Modal>
       )}
     </div>
   );
@@ -108,7 +123,7 @@ export function ImagePicker({ value, slot, onChange }: { value: string; slot: st
 /** Replace / restore the built-in demo photos (slots) used across the site. */
 export function SiteImages() {
   const qc = useQueryClient();
-  const overrides = useQuery({ queryKey: ['site-images'], queryFn: async () => (await (await fetch('/api/images')).json()).data as Record<string, { url: string }> });
+  const overrides = useQuery({ queryKey: ['site-images'], queryFn: async () => (await (await fetch('/api/images', { cache: 'no-store' })).json()).data as Record<string, { url: string }> });
   const [busy, setBusy] = useState('');
   const [msg, setMsg] = useState<{ kind: 'ok' | 'error'; text: string } | null>(null);
   const run = async (slot: string, fn: () => Promise<unknown>, ok: string) => {

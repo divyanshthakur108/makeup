@@ -20,7 +20,7 @@ export default function Home() {
       <section className="relative isolate overflow-hidden bg-gradient-to-br from-blush-light via-ivory to-ivory">
         <div className="container-luxe grid min-h-[calc(100svh-5rem)] items-center gap-8 py-10 lg:grid-cols-12 lg:gap-6 lg:py-14">
           <div className="order-2 text-center lg:order-1 lg:col-span-6 lg:text-left">
-            <motion.p initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ duration: 1, ease }} className="eyebrow">{hero.eyebrow}</motion.p>
+            <motion.p initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ duration: 1, ease }} className="eyebrow">{site.hero.eyebrow}</motion.p>
             <SplitText as="h1" onMount delay={0.15} accent={['composed.']} className="display-xl mt-5">{site.hero.headline}</SplitText>
             <motion.p initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 1, delay: 0.7, ease }} className="lead mx-auto mt-6 max-w-lg lg:mx-0">
               {site.hero.subheadline}

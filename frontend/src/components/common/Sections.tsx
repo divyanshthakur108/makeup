@@ -70,11 +70,12 @@ export function PortfolioPreview() {
 }
 
 export function ExperienceBand() {
+  const site = useSite();
   return (
     <ParallaxBand slot="studio-getting-ready" className="py-28 md:py-44">
       <div className="container-luxe text-center">
         <Reveal><p className="eyebrow !text-champagne-light">The Monia approach</p></Reveal>
-        <SplitText className="display-lg mx-auto mt-4 max-w-3xl !text-ivory" accent={['you,', 'luminous.']}>Makeup that looks like you, only more luminous.</SplitText>
+        <SplitText className="display-lg mx-auto mt-4 max-w-3xl !text-ivory" accent={['you,', 'luminous.']}>{site.home.bandHeading}</SplitText>
         <Reveal delay={0.2}><Link to="/about" className="btn-outline mt-10 !border-ivory !text-ivory hover:!bg-ivory hover:!text-charcoal">Our philosophy</Link></Reveal>
       </div>
     </ParallaxBand>
@@ -82,6 +83,7 @@ export function ExperienceBand() {
 }
 
 export function AboutTeaser() {
+  const { about: copy } = useSite();
   return (
     <div className="grid items-center gap-12 md:grid-cols-2 md:gap-20">
       <div className="relative mx-auto w-full max-w-md">
@@ -90,10 +92,10 @@ export function AboutTeaser() {
       </div>
       <Reveal delay={0.1}>
         <p className="eyebrow">About Monia</p>
-        <h2 className="display-lg mt-3">{about.heading}</h2>
+        <h2 className="display-lg mt-3">{copy.heading}</h2>
         <div className="gold-rule mt-6" />
-        <p className="lead mt-6">{about.intro}</p>
-        <p className="mt-4 text-charcoal-soft">{about.body[0]}</p>
+        <p className="lead mt-6">{copy.intro}</p>
+        <p className="mt-4 text-charcoal-soft">{copy.body[0]}</p>
         <Link to="/about" className="btn-outline mt-8">Read more</Link>
       </Reveal>
     </div>
@@ -154,11 +156,12 @@ export function InstagramSection() {
 }
 
 export function BookingCta({ dark = true }: { dark?: boolean }) {
+  const site = useSite();
   const inner = (
     <div className="container-luxe py-24 text-center md:py-36">
       <Reveal>
         <p className={`eyebrow ${dark ? '!text-champagne-light' : ''}`}>Reserve your date</p>
-        <SplitText className={`display-lg mx-auto mt-3 max-w-2xl ${dark ? '!text-ivory' : ''}`}>Let’s create your look</SplitText>
+        <SplitText className={`display-lg mx-auto mt-3 max-w-2xl ${dark ? '!text-ivory' : ''}`}>{site.home.ctaHeading}</SplitText>
         <Link to="/booking" className="btn-gold mt-10">Book Appointment</Link>
       </Reveal>
     </div>

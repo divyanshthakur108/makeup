@@ -41,7 +41,7 @@ All responses are JSON:
 { "name": "Priya Sharma", "phone": "+91 98765 43210", "email": "optional@example.com",
   "service": "bridal", "eventDate": "2027-02-14", "location": "Jalandhar", "message": "optional" }
 ```
-`service` must be the slug of a published service or `"other"`. `eventDate` must be in the future (within 5 years). Returns `201 { data: { id, status: "new" } }`.
+`service` must be the slug of a published service or `"other"`. `eventDate` must be in the future (within 5 years). Returns `201 { data: { id, status: "pending" } }`.
 
 ### POST /inquiries
 ```json
@@ -55,6 +55,7 @@ At least one of `email` / `phone` is required. Returns `201`.
 |---|---|---|
 | POST | `/auth/login` | `{ email, password }` → `{ token, user }`. 5 failed attempts lock the account for 15 minutes (423). |
 | GET | `/auth/me` | Current user |
+| PUT | `/auth/profile` | `{ name, email }` update own profile (409 if the email is taken) |
 | POST | `/auth/change-password` | `{ currentPassword, newPassword }` → new `token`; all other sessions are signed out. Passwords need ≥ 10 chars, a letter and a number. |
 
 ## Admin endpoints (`/admin/...`, admin or editor)
@@ -67,16 +68,23 @@ Generic CRUD for each resource: `GET /admin/<r>` (list), `GET /admin/<r>/:id`, `
 | `categories` | `name*, slug, order` | Cannot delete while portfolio images use it (409). |
 | `portfolio` | `title*, category* (id), alt, imageSlot, media, featured, published, order` | Filters: `category` (id or slug), `published`, `featured`. |
 | `testimonials` | `name*, quote*, occasion, rating (1-5), published (default false), order` | Hidden until published. |
-| `appointments` | list/get/delete + `PUT { status, adminNotes }` | `status`: new, contacted, confirmed, completed, cancelled. Filter: `status`, `q`. |
+| `appointments` | list/get/delete + `PUT { status, adminNotes, eventDate, location }` | `status`: pending, confirmed, completed, cancelled. Filters: `status`, `q`, `from` / `to` (YYYY-MM-DD, event date). |
 | `inquiries` | list/get/delete + `PUT { status, adminNotes }` | `status`: new, read, replied, archived. |
 
 `media` is the id of an uploaded file; `imageSlot` names a built-in demo photo. An uploaded `media` wins over `imageSlot`.
+
+### Dashboard overview and calendar
+| Method | Path | Description |
+|---|---|---|
+| GET | `/admin/stats` | Booking counts by status, next upcoming bookings, new/recent messages and content counts |
+| GET | `/admin/calendar?month=YYYY-MM` | Every booking whose event date falls in that month (max 500) |
 
 ### Media
 | Method | Path | Description |
 |---|---|---|
 | POST | `/admin/media` | multipart: `image` (file) + optional `alt`. Returns the stored file `{ _id, url, width, height, size, ... }` |
 | GET | `/admin/media?page&limit&q` | Library |
+| PUT | `/admin/media/:id` | `{ alt }` edit the description |
 | DELETE | `/admin/media/:id` | 409 if still used by a service or portfolio image |
 | PUT | `/admin/images/:slot` | Replace a built-in demo photo (multipart `image`) |
 | DELETE | `/admin/images/:slot` | Restore the original demo photo |
