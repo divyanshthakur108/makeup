@@ -20,7 +20,8 @@ export interface PortfolioItem {
   category: PortfolioCategory;
   title: string;
   alt: string;
-  src?: string; // real photo path; if empty a tasteful placeholder is shown
+  slot?: string; // image key (see imageManifest.json / admin dashboard)
+  src?: string; // or a raw photo path; if both are empty a tasteful placeholder is shown
 }
 
 export type PortfolioCategory = 'Bridal' | 'Engagement' | 'Party' | 'Reception' | 'HD & Airbrush' | 'Hair';
@@ -57,6 +58,8 @@ export const site = {
   instagram: { handle: '@monia_makeupartist', url: 'https://www.instagram.com/monia_makeupartist/' },
   whatsappMessage: "Hello Monia, I'd like to enquire about makeup services.",
   privacyUpdated: 'December 2026',
+  /** While true, stock photography is labelled as demonstration content. Set to false once Monia's own photos replace it. */
+  demoContent: true,
 };
 
 export const nav = [
@@ -72,33 +75,44 @@ export const hero = {
   eyebrow: 'Monia Makeup Artist',
   headline: 'Beauty, composed.',
   subheadline: 'Bridal and occasion makeup, crafted around your features, your outfit and your story.',
-  image: '', // full-width hero photograph, e.g. '/images/hero.jpg'
+  image: 'hero-bridal-red', // image slot (stock demo photo; replace via the admin dashboard)
 };
 
 export const services: Service[] = [
-  { slug: 'bridal', title: 'Bridal Makeup', featured: true, short: 'Your wedding look, perfected.', description: 'Makeup designed for your wedding day, tailored to your outfit, your skin and the way you want to feel walking in.' },
-  { slug: 'engagement', title: 'Engagement Makeup', featured: true, short: 'Radiant for the moment you say yes.', description: 'A polished, photograph-ready look for your engagement ceremony and the celebrations around it.' },
-  { slug: 'party', title: 'Party Makeup', featured: true, short: 'Glamour for every occasion.', description: 'Makeup for parties, cocktail evenings, festive gatherings and special nights out.' },
-  { slug: 'reception', title: 'Reception Makeup', featured: true, short: 'An evening look with presence.', description: 'A refined evening look for your reception, built to shine in event lighting and photographs.' },
-  { slug: 'hd', title: 'HD Makeup', short: 'Seamless on camera and in person.', description: 'A smooth, high-definition finish designed to look natural in close-up photography and video.' },
-  { slug: 'airbrush', title: 'Airbrush Makeup', short: 'A weightless, even finish.', description: 'An airbrushed application for a light, even, skin-like finish.' },
-  { slug: 'hairstyling', title: 'Hairstyling', short: 'Hair to complete the look.', description: 'Hairstyling to complement your makeup and outfit, from soft waves to elegant updos.' },
+  { slug: 'bridal', title: 'Bridal Makeup', featured: true, short: 'Your wedding look, perfected.', description: 'Makeup designed for your wedding day, tailored to your outfit, your skin and the way you want to feel walking in.', image: 'bridal-smile' },
+  { slug: 'engagement', title: 'Engagement Makeup', featured: true, short: 'Radiant for the moment you say yes.', description: 'A polished, photograph-ready look for your engagement ceremony and the celebrations around it.', image: 'engagement-glow' },
+  { slug: 'party', title: 'Party Makeup', featured: true, short: 'Glamour for every occasion.', description: 'Makeup for parties, cocktail evenings, festive gatherings and special nights out.', image: 'party-colour' },
+  { slug: 'reception', title: 'Reception Makeup', featured: true, short: 'An evening look with presence.', description: 'A refined evening look for your reception, built to shine in event lighting and photographs.', image: 'reception-gold' },
+  { slug: 'hd', title: 'HD Makeup', short: 'Seamless on camera and in person.', description: 'A smooth, high-definition finish designed to look natural in close-up photography and video.', image: 'hd-portrait' },
+  { slug: 'airbrush', title: 'Airbrush Makeup', short: 'A weightless, even finish.', description: 'An airbrushed application for a light, even, skin-like finish.', image: 'airbrush-natural' },
+  { slug: 'hairstyling', title: 'Hairstyling', short: 'Hair to complete the look.', description: 'Hairstyling to complement your makeup and outfit, from soft waves to elegant updos.', image: 'hair-braid' },
 ];
 
 export const portfolioCategories: ('All' | PortfolioCategory)[] = ['All', 'Bridal', 'Engagement', 'Party', 'Reception', 'HD & Airbrush', 'Hair'];
 
-// Placeholders until real photographs are supplied. Add `src` to any item to show the photo.
+// Stock demonstration photos (see IMAGE_CREDITS.md). Replace with Monia's own work via the admin dashboard.
 export const portfolio: PortfolioItem[] = [
-  { id: 'p1', category: 'Bridal', title: 'Bridal look', alt: 'Bridal makeup look' },
-  { id: 'p2', category: 'Engagement', title: 'Engagement look', alt: 'Engagement makeup look' },
-  { id: 'p3', category: 'Party', title: 'Party look', alt: 'Party makeup look' },
-  { id: 'p4', category: 'Reception', title: 'Reception look', alt: 'Reception makeup look' },
-  { id: 'p5', category: 'HD & Airbrush', title: 'HD finish', alt: 'HD makeup finish' },
-  { id: 'p6', category: 'Hair', title: 'Hairstyling', alt: 'Bridal hairstyling' },
-  { id: 'p7', category: 'Bridal', title: 'Bridal detail', alt: 'Bridal makeup detail' },
-  { id: 'p8', category: 'Party', title: 'Evening glam', alt: 'Evening party makeup' },
-  { id: 'p9', category: 'Engagement', title: 'Soft glow', alt: 'Soft engagement makeup' },
+  { id: 'bridal-pink-lehenga', slot: 'bridal-pink-lehenga', category: 'Bridal', title: 'Bridal look in pink', alt: 'Bridal look in pink' },
+  { id: 'party-colour', slot: 'party-colour', category: 'Party', title: 'Colour-pop party look', alt: 'Colour-pop party look' },
+  { id: 'bridal-gold-jewellery', slot: 'bridal-gold-jewellery', category: 'Bridal', title: 'Bridal gold and red', alt: 'Bridal gold and red' },
+  { id: 'hair-bridal', slot: 'hair-bridal', category: 'Hair', title: 'Bridal hairstyle', alt: 'Bridal hairstyle' },
+  { id: 'engagement-glow', slot: 'engagement-glow', category: 'Engagement', title: 'Soft engagement glow', alt: 'Soft engagement glow' },
+  { id: 'bridal-full-length', slot: 'bridal-full-length', category: 'Bridal', title: 'Full bridal look', alt: 'Full bridal look' },
+  { id: 'reception-gold', slot: 'reception-gold', category: 'Reception', title: 'Reception in gold', alt: 'Reception in gold' },
+  { id: 'hd-portrait', slot: 'hd-portrait', category: 'HD & Airbrush', title: 'HD finish', alt: 'HD finish' },
+  { id: 'bridal-smile', slot: 'bridal-smile', category: 'Bridal', title: 'Radiant bridal smile', alt: 'Radiant bridal smile' },
+  { id: 'party-pink', slot: 'party-pink', category: 'Party', title: 'Pink-toned party look', alt: 'Pink-toned party look' },
+  { id: 'engagement-garden', slot: 'engagement-garden', category: 'Engagement', title: 'Garden engagement look', alt: 'Garden engagement look' },
+  { id: 'hair-braid', slot: 'hair-braid', category: 'Hair', title: 'Floral braid', alt: 'Floral braid' },
+  { id: 'airbrush-natural', slot: 'airbrush-natural', category: 'HD & Airbrush', title: 'Natural airbrush finish', alt: 'Natural airbrush finish' },
+  { id: 'bridal-detail', slot: 'bridal-detail', category: 'Bridal', title: 'Bridal eye detail', alt: 'Bridal eye detail' },
+  { id: 'party-magenta', slot: 'party-magenta', category: 'Party', title: 'Magenta evening look', alt: 'Magenta evening look' },
+  { id: 'bridal-side', slot: 'bridal-side', category: 'Bridal', title: 'Bridal in red', alt: 'Bridal in red' },
+  { id: 'hero-bridal-red', slot: 'hero-bridal-red', category: 'Bridal', title: 'Bridal with red florals', alt: 'Bridal with red florals' },
 ];
+
+/** Image slots shown in the homepage preview strip */
+export const featuredPortfolio = ['bridal-smile', 'party-colour', 'hair-bridal', 'engagement-glow', 'reception-gold', 'hd-portrait'];
 
 /** Add only genuine, paired photographs of the same client (with permission). Section is hidden while empty. */
 export const beforeAfter: BeforeAfterPair[] = [];
@@ -110,7 +124,7 @@ export const about = {
     'Every face, outfit and occasion is different, so every look begins with listening. Monia works to enhance your natural features rather than mask them, so you feel confident and recognisably yourself.',
     'From intimate celebrations to grand weddings, the goal is always the same: a finish that feels effortless, photographs beautifully and lasts through your day.',
   ],
-  image: '', // artist portrait, e.g. '/images/monia.jpg'
+  image: 'studio-kit', // demo image of a makeup kit. Add Monia's own portrait when available
   /** Add genuine qualifications / experience here. Section is hidden while empty. */
   background: [] as { title: string; detail: string }[],
   philosophy: [

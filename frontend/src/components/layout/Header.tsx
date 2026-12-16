@@ -3,6 +3,7 @@ import { Link, NavLink, useLocation } from 'react-router-dom';
 import { AnimatePresence, motion } from 'framer-motion';
 import { nav, site } from '@/content/site';
 import { telLink } from '@/lib/contact';
+import { startScroll, stopScroll } from '@/lib/smoothScroll';
 
 export function Logo({ className = '', light = false }: { className?: string; light?: boolean }) {
   return (
@@ -26,7 +27,14 @@ export function Header() {
     on(); window.addEventListener('scroll', on, { passive: true });
     return () => window.removeEventListener('scroll', on);
   }, []);
-  useEffect(() => { document.body.style.overflow = open ? 'hidden' : ''; return () => { document.body.style.overflow = ''; }; }, [open]);
+  useEffect(() => {
+    document.body.style.overflow = open ? 'hidden' : '';
+    if (open) stopScroll();
+    return () => {
+      document.body.style.overflow = '';
+      startScroll();
+    };
+  }, [open]);
 
   return (
     <>
@@ -54,7 +62,7 @@ export function Header() {
 
       <AnimatePresence>
         {open && (
-          <motion.div id="mobile-menu" initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} transition={{ duration: 0.3 }}
+          <motion.div id="mobile-menu" data-lenis-prevent initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} transition={{ duration: 0.3 }}
             className="fixed inset-x-0 bottom-0 top-20 z-30 overflow-y-auto bg-ivory lg:hidden">
             <nav aria-label="Mobile" className="container-luxe flex min-h-full flex-col justify-center gap-1 py-10">
               {nav.map((n, i) => (

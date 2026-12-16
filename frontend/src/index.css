@@ -1,15 +1,17 @@
-@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&family=Jost:wght@300;400;500&display=swap');
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
 @layer base {
-  html { scroll-behavior: smooth; }
+  html.lenis, html.lenis body { height: auto; }
+  .lenis.lenis-smooth { scroll-behavior: auto !important; }
+  .lenis.lenis-stopped { overflow: hidden; }
+  img { @apply max-w-full; }
   body { @apply bg-ivory font-sans font-light text-charcoal antialiased; }
   h1, h2, h3, h4 { @apply font-display font-medium text-charcoal; }
   :focus-visible { @apply outline outline-2 outline-offset-2 outline-champagne-dark; }
   @media (prefers-reduced-motion: reduce) {
-    *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
+    *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
   }
 }
 
@@ -45,4 +47,11 @@
   .field-error { @apply border-red-700 focus:border-red-700; }
   .help-text { @apply mt-2 text-xs text-charcoal-muted; }
   .error-text { @apply mt-2 text-xs text-red-700; }
+}
+
+@layer utilities {
+  .arch { border-top-left-radius: 9999px; border-top-right-radius: 9999px; }
+  .marquee { animation: marquee 48s linear infinite; }
+  @keyframes marquee { to { transform: translateX(-50%); } }
+  .tap { @apply transition-transform duration-300 ease-luxe active:scale-[0.98]; }
 }

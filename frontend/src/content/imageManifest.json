@@ -1,0 +1,382 @@
+{
+ "hero-bridal-red": {
+  "width": 1800,
+  "height": 2250,
+  "widths": [
+   480,
+   960,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRhYBAABXRUJQVlA4IAoBAABwBgCdASoUABkAPu1qrFEppaQiqAqpMB2JbADBFUBfORdASrPuxIoMNY8ZYSWtdIesb6/52E5W8CNkR5gA/ueslYFggSLzkIfo060DJPRjIPbOI1ksLzxAZBAe5uPvoG3UwlgL1CsNpbOdGkGtqngNi99YNRP5/29JQ9S1mOVbrDCO+2X7VAjG7MtDFMbJdFPx67ZuXG1u822hMIh7xU9Hckqq3vgQKKZXNm4NBFFdlKQfA+Beiow6Ms9up6kY6vVPv9xXxtyrjgvEltylG6VF6Ptm1dz62EnUG08cnICnFoXsi+3t7zP5HkISuvruA8Aof3pIaazOKXkpSXufZ9HzLf8OUbDHH7dAAA==",
+  "color": "rgb(248,248,248)",
+  "alt": "Bride in a red and gold outfit with red flowers in her hair",
+  "category": "Bridal",
+  "credit": {
+   "photographer": "The Artist Studio",
+   "url": "https://unsplash.com/photos/oeKiBmplBtU",
+   "source": "Unsplash",
+   "license": "Unsplash License"
+  }
+ },
+ "bridal-smile": {
+  "width": 1800,
+  "height": 2700,
+  "widths": [
+   480,
+   960,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRtAAAABXRUJQVlA4IMQAAABQBQCdASoUAB4APu1oqU+ppiOiKA1RMB2JbACsAEXhliJnoJh/D7JjBlCmZiqf9qfCMAAA/lmJKYFlEsR5Yrw+v824Ps1aIJLnfMM45LLS4kXk/Z8KAwv7nrcuqqeZ+oMtVVPeZ0L0jaaU0PDS9VhgCRjhuHe66F/1MpkteiLnRa9A30PwI8H+HAI5/ePmwsa1POP2ND4/+rpfIJf67JdGl41pr5OiiGhIKZWX1/UsHrhDOjujiqZq8YuBgAc/hruHYAAA",
+  "color": "rgb(200,184,152)",
+  "alt": "Smiling bride in a red and pink bridal outfit with kundan jewellery",
+  "category": "Bridal",
+  "credit": {
+   "photographer": "Alok Verma",
+   "url": "https://unsplash.com/photos/ohENjR9w0bk",
+   "source": "Unsplash",
+   "license": "Unsplash License"
+  }
+ },
+ "bridal-pink-lehenga": {
+  "width": 1800,
+  "height": 2705,
+  "widths": [
+   480,
+   960,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRr4AAABXRUJQVlA4ILIAAABQBgCdASoUAB4APu1kqU2ppaOiMAgBMB2JbACdMzQ7WN2CX6WwoD4Q67N+99icj4p0+yfBkZYUafEmCAD+4xTG2vXI7kNHcuOiosjcuarhpyjQ0DbuyweIanHAMNc+X2pVDTrUrbZ1PKRxujJFbpzPz5vKW21UH0d2XBsiibqUbrZYUfcbDgwdwvZo4IX4e8iVZgGhrtKoMj7zoY8u1XLBaTHNi2jnfmnk6EBubX2bAAAA",
+  "color": "rgb(136,24,8)",
+  "alt": "Bride in a pink outfit with a nose ring and maang tikka",
+  "category": "Bridal",
+  "credit": {
+   "photographer": "gurpreet singh",
+   "url": "https://unsplash.com/photos/4raRmmjLD80",
+   "source": "Unsplash",
+   "license": "Unsplash License"
+  }
+ },
+ "bridal-gold-jewellery": {
+  "width": 1800,
+  "height": 2700,
+  "widths": [
+   480,
+   960,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRvwAAABXRUJQVlA4IPAAAADQBgCdASoUAB4APu1iqE2ppaOiMAgBMB2JbACsMoPLByAO6WOXOe4/hVm1rWrLwyfhNB3yVmb9W/ss1fWl+AAA8k5QO63jRhDy/HcCFnCC6URyh64DMYAnYyhmJckHPofbtznrl7C1iN0AarNRBqbXnBLDNBtj3EOiVjkLjPYcAzfDBgedWBfOyz6zLDpA2yBUfsXTVpP+4iGP9SIcxZNojv+SyxrvjyOxmCAOvwyro7h1QR1JW1aN/EyRnHljXCKfgsM+4rCRtFXWKgx1FwtmPfXNVbIzq3QsbYUMrBIw9OUX+HDsqY3TUoPQmeagAAA=",
+  "color": "rgb(120,136,152)",
+  "alt": "Bride in red and gold with layered gold jewellery",
+  "category": "Bridal",
+  "credit": {
+   "photographer": "SKG Photography",
+   "url": "https://unsplash.com/photos/zW7hVlt6Oa0",
+   "source": "Unsplash",
+   "license": "Unsplash License"
+  }
+ },
+ "bridal-full-length": {
+  "width": 1800,
+  "height": 2700,
+  "widths": [
+   480,
+   960,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRtoAAABXRUJQVlA4IM4AAACQBQCdASoUAB4APu1mqk2ppaQiMAgBMB2JaAASAANR9uhbbEWJB+pbc0dUxJHlwiPyMNDTcAD+5pBo1ngd1urJMs8SGFtaxH5NWALmkzHDzO7i6pNhDBGGJ6mv2eMzUc9wF+v4Pj2rCYxyLWSXumktXhJHXYz2djnJCYse/V8m0rKxUn99n+i9Ts/cehDmLsKkeQGDsg7de0LCo9e0ZAF4BmLuLfNDaxP30mxEqgHLdySinPsGHdn2ZrSmIe+JmaGRw8JxBDD7DMbB9gAAAA==",
+  "color": "rgb(24,24,24)",
+  "alt": "Full-length portrait of a bride in a red and gold lehenga",
+  "category": "Bridal",
+  "credit": {
+   "photographer": "Harsh Gupta",
+   "url": "https://unsplash.com/photos/2DZmm6QKFQE",
+   "source": "Unsplash",
+   "license": "Unsplash License"
+  }
+ },
+ "bridal-detail": {
+  "width": 1800,
+  "height": 2705,
+  "widths": [
+   480,
+   960,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRvQAAABXRUJQVlA4IOgAAAAwBgCdASoUAB4APu1mqk2ppaQiMAgBMB2JbACsL7EdmN9oR/WDznTGE6IfhTrYsJvB6YVQBqan/0cAAP7cvpiWeRzXzSQv7O65wt3+j2tsxau4pxt424SCXPhezL0HRQKivZus0mSjdLDpa2DAzREbZ4onw/5UbdLNLACRb6BT3vIinGOThZKxmANJMuU37m6yZvv283HPyiWay234OaXBBxQ3TYiDAJVeet7hi0s4GWrwG76l1kGeDOn8YjMpkD1RgWeB7KiBwRoY1i9Ml1DABdDV78vO7545TqZr/LivErry+CkoeyAA",
+  "color": "rgb(8,8,8)",
+  "alt": "Close-up of a bride with shimmer eye makeup and a nose ring",
+  "category": "Bridal",
+  "credit": {
+   "photographer": "gurpreet singh",
+   "url": "https://unsplash.com/photos/N9hRh86R4T0",
+   "source": "Unsplash",
+   "license": "Unsplash License"
+  }
+ },
+ "bridal-side": {
+  "width": 1800,
+  "height": 2118,
+  "widths": [
+   480,
+   960,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRvAAAABXRUJQVlA4IOQAAABQBQCdASoUABcAPu1urlIppiQiqAgBMB2JbACzoP8BnB/lPl3VCArcd6VXXy/NXqZdQEAA/lv+8tIN22XW5BWVyfxXY3hcAtZv+hcuHOxGHXR7GlQKmtjFaIispzWT52cznShBHtdN+qHlnwg6E97fUbqgfU3T7Ge4NZkwE/CNYgHBY6FpE4N4QvMik1LTpZQn+Lsv2xU9MnHB1Dn2lg4JTcbj/qI8Z5KNiFXeI7zdqegjGrQUXZm7T1Y/9m81jbbOT9fy/Fs4dILU+MteADCvM+SlIrkJtqMRpIXRdT0b+vHioAA=",
+  "color": "rgb(232,232,248)",
+  "alt": "Bride in a red dupatta with a red rose in her hair",
+  "category": "Bridal",
+  "credit": {
+   "photographer": "The Artist Studio",
+   "url": "https://unsplash.com/photos/fKZSH1fQIw8",
+   "source": "Unsplash",
+   "license": "Unsplash License"
+  }
+ },
+ "reception-gold": {
+  "width": 1800,
+  "height": 2700,
+  "widths": [
+   480,
+   960,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRtoAAABXRUJQVlA4IM4AAACwBQCdASoUAB4APu1mq0+ppaOiMBgIATAdiWoAnTKAAaM3Vgc9OHDw6SpBDXkFJ7FicZC5GAAA/u9P6UlhexQHFUtWj3SQtcmNnjN3H7WhD2qagB3X0/rBVUv7OGUmPyTdDmO9DTgjLZk4mZ6uE973ICfHdUZXXAsGIcqHnFk1BiofEORb4u3q5hOCqv6iGXIHAwK6c2cwUSHU9+93TZUptji5SBr/zA4Wp+MdExoIr0wu7+bUw9PfFZ4LIClBYwwKCPKu81koTFqZ8igAAA==",
+  "color": "rgb(40,24,24)",
+  "alt": "Woman in red and gold bridal wear seated against a gold backdrop",
+  "category": "Reception",
+  "credit": {
+   "photographer": "Bulbul Ahmed",
+   "url": "https://unsplash.com/photos/Uv0BoKKdxos",
+   "source": "Unsplash",
+   "license": "Unsplash License"
+  }
+ },
+ "engagement-glow": {
+  "width": 1800,
+  "height": 2699,
+  "widths": [
+   480,
+   960,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRvIAAABXRUJQVlA4IOYAAAAwBgCdASoUAB4APu1qqk8ppiOiMBgIATAdiWwAnTKDMLdJPrT5I8jZOfi0VseOrSOyFu0Fa/10+PAgAP70ibE8k2CEOp3lkSEYwa6DLlf+wL+5wbZXS6C8VJ9QvEPlQnXmRLFGDX6udvrdNUHBkjhkfUBOJfhprBdgoWUA2uKfkZu5esEaLL88aqlntm+KYDFcHsZhHNzdzI0E3z3rMJAGRwErt4EWq8YyN+cth1nmJt13iuSij3fZ1m9AocU2/t8C4Mcr/V94x3Qk0DhL6pLepluWB/f7G2XyV+xm/6Ihgke89MsAAA==",
+  "color": "rgb(8,24,40)",
+  "alt": "Smiling woman with soft glowing makeup and a polki necklace",
+  "category": "Engagement",
+  "credit": {
+   "photographer": "iKshana Productions",
+   "url": "https://unsplash.com/photos/KxHcyNOIO_M",
+   "source": "Unsplash",
+   "license": "Unsplash License"
+  }
+ },
+ "engagement-garden": {
+  "width": 1800,
+  "height": 2700,
+  "widths": [
+   480,
+   960,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRroAAABXRUJQVlA4IK4AAAAQBQCdASoUAB4APuleok2pJSMiMAwBIB0JagC7ABgCxswtMg2G4gVUJ+tlwUFa/VewAP7ceDkeYsr9t0PHmDupIlP/fYjylpgdXRQXzY2kCG7Cbo0MkCJP7D9mSo41/UY3pJUubxafK0bJuMZK6yztsktaUaC9mcHTYSrD+xUbRUs216DmBh8JwvW14RZKggBguMihC8LIht1HcdodBYIGmFkeogQaU7Y8G26AAAA=",
+  "color": "rgb(72,72,72)",
+  "alt": "Woman in a pink and orange sari with gold jewellery outdoors",
+  "category": "Engagement",
+  "credit": {
+   "photographer": "Sabesh Photography LTD",
+   "url": "https://unsplash.com/photos/Xqa_NWl4xEY",
+   "source": "Unsplash",
+   "license": "Unsplash License"
+  }
+ },
+ "party-colour": {
+  "width": 1800,
+  "height": 2250,
+  "widths": [
+   480,
+   960,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRsoAAABXRUJQVlA4IL4AAAAQBgCdASoUABkAPu1urlKppiQiqAgBMB2JQBOmZJeVaS8a+h6AKxOskZpoBgVg/yFqI1qrsebelMAA/oOECgpBErOvZEoKpR+iBnBUVOYcOTxfyqDyQkj0AklFm9Ye/qY7KK9wo0MwjL3xADDRMjfYDssDzvrIWB4jXD/LoDkN3tpsbT48BvBy+gXLNvR33l38/rGI5PcKXMjjEzFSBbXumLqjcxa9vT5Uvj/EdMMFePNgWc2wr5uwIikIwAAA",
+  "color": "rgb(8,8,8)",
+  "alt": "Woman with bold blue and violet eye makeup and a bronzed glow",
+  "category": "Party",
+  "credit": {
+   "photographer": "Amir Seilsepour",
+   "url": "https://unsplash.com/photos/VLJV46hPLSM",
+   "source": "Unsplash",
+   "license": "Unsplash License"
+  }
+ },
+ "party-pink": {
+  "width": 1800,
+  "height": 1671,
+  "widths": [
+   480,
+   960,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRo4AAABXRUJQVlA4IIIAAACwBACdASoUABIAPu1wsFKppiSiqAgBMB2JZQDM0A6y9CKoI4gKyzlxfmVEnKIAAPsFme6/HY05QZZN2kiBl4iyy7dAp01Y6CfTp2qzojHJzveRZbPk4qkmRTmGEpgNp/Vqiiu0DGQehCYm7nfQvaGnoQZ+Uav3RlgXCQWkylYUBAAA",
+  "color": "rgb(168,136,136)",
+  "alt": "Woman with pink and red eye makeup against a blush backdrop",
+  "category": "Party",
+  "credit": {
+   "photographer": "Shane Devlin",
+   "url": "https://unsplash.com/photos/NNScqi_QYYU",
+   "source": "Unsplash",
+   "license": "Unsplash License"
+  }
+ },
+ "party-magenta": {
+  "width": 1800,
+  "height": 2700,
+  "widths": [
+   480,
+   960,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRsgAAABXRUJQVlA4ILwAAAAwBgCdASoUAB4APu1sqk8ppiOiMBgIATAdiUAQAYgEB1Of4dDvcxpoA3ApDMC/EOuYWLHc1bSn9CzwAPvRZaTKf08oFvjx1WKhbMoABHAiv5jmEAoI3EqWgXcqDXBlVLoL4GqHYE2mQXfsHN7XtUlN3NFOBle+aWPrpSe24QHHkkbZkHowoM/W35b4mpFB+wdp52FMJ11SR2A0Wmj6mCee9Bom6fLz4gbpPzin1pfbLxk+RjRwNhUQlodgAA==",
+  "color": "rgb(136,136,152)",
+  "alt": "Woman with purple eyeshadow and magenta lips",
+  "category": "Party",
+  "credit": {
+   "photographer": "Apostolos Vamvouras",
+   "url": "https://unsplash.com/photos/mYgdvfL9uDo",
+   "source": "Unsplash",
+   "license": "Unsplash License"
+  }
+ },
+ "hd-portrait": {
+  "width": 1800,
+  "height": 2700,
+  "widths": [
+   480,
+   960,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRgYBAABXRUJQVlA4IPoAAACQBgCdASoUAB4APu1sq08ppqOiMBgIATAdiWYAsQyUHAFgsb5B3RZuU8r3jcJxcvhXmZu4cRrF5zJB7KcAAP2ZXgXYSJDZNWS47hZOcD23v0k+8xMb23t3tb82DzBbJ827O2MC/Yv+dikijJk7hMPuD3Vid3YikJ+aN4UxIxedCQ19KScdxA/PCv4ENurwOl8S6v77ch4JgCwn8VNsaaVnqp1kXjej9x3OByYUjyfH5uht4Q8A0q6L8ZcVkPZlReRUF8IsrO6QMC3Zp5JtmsXOUIsX+MiBDWA+iwPOg7vLt9Jj/yR3sLULhFv71ahZuKW4pdTS6d9rmcAA",
+  "color": "rgb(168,168,184)",
+  "alt": "Portrait of a woman with sculpted, flawless HD makeup",
+  "category": "HD & Airbrush",
+  "credit": {
+   "photographer": "hosein zanbori",
+   "url": "https://unsplash.com/photos/zAs25s0ve6E",
+   "source": "Unsplash",
+   "license": "Unsplash License"
+  }
+ },
+ "airbrush-natural": {
+  "width": 1800,
+  "height": 2700,
+  "widths": [
+   480,
+   960,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRrQAAABXRUJQVlA4IKgAAAAQBQCdASoUAB4APu1kqlAppSOisBgIATAdiWIAtsgMHsOL2Qi0YXeoD4Wb6H+nCBDQAP7SMbn7no9+gQKlu2TD/71gw7GFeqIXWVgDAshSyCnYU+7wzxyUTo7HTh7PIoPMBT2DzOShz5gdqSDao+O6yGSuDHgxiuJCQF2RDQvOxXfhACSRWCSIfo+v0hjrx4cQ9MEuNKi4YJ1F4JwpAr9JbGKeOjuAAAA=",
+  "color": "rgb(120,104,104)",
+  "alt": "Smiling bride with natural radiant makeup during application",
+  "category": "HD & Airbrush",
+  "credit": {
+   "photographer": "Rodrigo Rodrigues | WOLF ART",
+   "url": "https://unsplash.com/photos/24x4t3pFvUk",
+   "source": "Unsplash",
+   "license": "Unsplash License"
+  }
+ },
+ "hair-braid": {
+  "width": 1800,
+  "height": 2700,
+  "widths": [
+   480,
+   960,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRvgAAABXRUJQVlA4IOwAAAAwBgCdASoUAB4APu1qqk8ppiOiMBgIATAdiWQAsR8bOgPoGtGFawbTyaCsBft7n/0mqmAGcnyfYU6AAP7oKjsSO6aOL+Gk5o7G+3is6EFlbcYlGoYuODyTc+2WDud0HfWa+PWq6+4Lgpnamj44D+HlTZN5DCZM80CSuuR0R4dqjuzSbG3QMFJl6AVDRRs9LThTZEbONgxXdIfhu+IGI41wekyBdwgDx1IbiUMClLlqmXYOgsQFRR7u3bfsEfWAiRbYOXXDjJ4ohvSDoezvCtjbRMneXOqXicFJa9Mw/mQg30SR3wt/91W20VwAAA==",
+  "color": "rgb(216,232,232)",
+  "alt": "Bridal braid decorated with baby's breath flowers",
+  "category": "Hair",
+  "credit": {
+   "photographer": "Alvin Mahmudov",
+   "url": "https://unsplash.com/photos/sYIqGW3hufI",
+   "source": "Unsplash",
+   "license": "Unsplash License"
+  }
+ },
+ "hair-bridal": {
+  "width": 1800,
+  "height": 2705,
+  "widths": [
+   480,
+   960,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRvYAAABXRUJQVlA4IOoAAAAQBgCdASoUAB4APu1iqE2ppaOiMAgBMB2JagDKIDZqdreGhGTvy0SRKJw0gpmQCKGXkjN2JhQUeuQA/vEXGmGi+8axmTdIH1A58j2kdw/7Og8yQj8dZadTlFO++xPJdVYSAgzMLqwtTXcyALUsW68MxoB8G5lrepU+TjtbjY3ybWVsEV6WF5GPjlsYVxoXhMtDt1MoBPElDXEWGi853aPOwVB0gy9mU/S1npBHHFKZmUBzlgh8anRELGk/z3KfeSRjtxT17yxo6Fi8t3hmIwhqBZYZLsTs5shrQksz7iC8L3+RG7DI1ImCAAA=",
+  "color": "rgb(8,8,8)",
+  "alt": "Bridal hairstyle with jasmine flowers and a gold maang tikka",
+  "category": "Hair",
+  "credit": {
+   "photographer": "gurpreet singh",
+   "url": "https://unsplash.com/photos/YL4xphQzZrw",
+   "source": "Unsplash",
+   "license": "Unsplash License"
+  }
+ },
+ "studio-kit": {
+  "width": 1800,
+  "height": 1202,
+  "widths": [
+   480,
+   960,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRpAAAABXRUJQVlA4IIQAAADwAwCdASoUAA0APu1iqU2ppaOiMAgBMB2JQBOmUABJsskeXST3P0iAAP61G8CybvToLEvr7QK9YgGmptNf3biGR9uExLFDzdy3zGVkPBI9DisQ4znVzaNkhMAM9xaeUgqFwph562bXEQPBgoNjNY6ejaaUir1tXDH8EC24kUyhmtFe4AA=",
+  "color": "rgb(248,248,248)",
+  "alt": "Professional makeup kit laid out on a wooden vanity by a window",
+  "category": "Studio",
+  "credit": {
+   "photographer": "Fotografo Samuel Cruz",
+   "url": "https://unsplash.com/photos/GCACVlOo2g8",
+   "source": "Unsplash",
+   "license": "Unsplash License"
+  }
+ },
+ "studio-bridal-application": {
+  "width": 1800,
+  "height": 1013,
+  "widths": [
+   480,
+   960,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRngAAABXRUJQVlA4IGwAAACQAwCdASoUAAsAPu1iqU2ppaOiMAgBMB2JQBOgAnmh805lln/AAP7luUXto6G0vQ28ZVdpJMBvm5FXz1gv+yE07Mf4B2AghN7lCezGCAYHr4NQ72bacQeNagkwNnxUwQAsDV0e0i2QQ2fTAAA=",
+  "color": "rgb(24,24,24)",
+  "alt": "Makeup artist applying eye makeup to a bride",
+  "category": "Studio",
+  "credit": {
+   "photographer": "Ashim Das",
+   "url": "https://unsplash.com/photos/n42VxNU5288",
+   "source": "Unsplash",
+   "license": "Unsplash License"
+  }
+ },
+ "studio-getting-ready": {
+  "width": 1800,
+  "height": 2700,
+  "widths": [
+   480,
+   960,
+   1600
+  ],
+  "blur": "data:image/webp;base64,UklGRtAAAABXRUJQVlA4IMQAAABQBQCdASoUAB4APu1qrlCppaQiqAqpMB2JQBfJBeqWdkC61dLO7wdTPRZl0eb10aYkWOAA/vYV0YIOEUnOXBzOs7hp7WGRmUBLRu6eb20qoiCRuuGCcV2v0nI4s0RnDHn2Izg8MMVAr3lqwWYNZtoPqpb3tQscnsVw3234T/dDk5pLB6xkFQsM131FcUU5MuBqhtYDKFUcpD1DK0D1Mudmt4IL0f+cwRhgD1G/Q3RZ+eRa0vhndBuoAhR8iezOJhZ6TjAA",
+  "color": "rgb(168,152,152)",
+  "alt": "Bride having makeup applied in a bright room before the wedding",
+  "category": "Studio",
+  "credit": {
+   "photographer": "Rodrigo Rodrigues | WOLF ART",
+   "url": "https://unsplash.com/photos/S08VfhoKhQI",
+   "source": "Unsplash",
+   "license": "Unsplash License"
+  }
+ }
+}

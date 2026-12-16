@@ -1,57 +1,68 @@
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
-import { hero } from '@/content/site';
+import { hero, site } from '@/content/site';
 import { ease } from '@/lib/motion';
 import { usePageTitle } from '@/hooks/usePageTitle';
-import { Bloom } from '@/components/common/Bloom';
+import { Photo } from '@/components/common/Photo';
+import { SplitText } from '@/components/common/SplitText';
 import { SectionHeading } from '@/components/common/SectionHeading';
-import { AboutTeaser, BookingCta, InstagramSection, PortfolioPreview, ServicesGrid, Testimonials } from '@/components/common/Sections';
+import { Reveal } from '@/components/common/Reveal';
+import {
+  AboutTeaser, BookingCta, ExperienceBand, InstagramSection, Marquee, PortfolioPreview, ServicesGrid, Testimonials,
+} from '@/components/common/Sections';
 
 export default function Home() {
   usePageTitle();
   return (
     <>
-      <section className="relative isolate flex min-h-[calc(100svh-5rem)] items-center overflow-hidden">
-        {hero.image ? (
-          <>
-            <img src={hero.image} alt="" className="absolute inset-0 -z-10 h-full w-full object-cover" />
-            <div className="absolute inset-0 -z-10 bg-gradient-to-r from-ivory/90 via-ivory/50 to-transparent" />
-          </>
-        ) : (
-          <div className="absolute inset-0 -z-10 bg-gradient-to-br from-blush-light via-ivory to-blush">
-            <Bloom className="absolute -right-32 top-1/2 w-[30rem] -translate-y-1/2 text-champagne opacity-40 md:-right-40 md:w-[40rem] lg:right-[6%] lg:w-[44rem] lg:opacity-100" opacity={0.3} />
-          </div>
-        )}
-        <div className="container-luxe py-20">
-          <motion.div initial={{ opacity: 0, y: 28 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 1.1, ease }} className="max-w-2xl">
-            <p className="eyebrow">{hero.eyebrow}</p>
-            <h1 className="display-xl mt-5">
-              {hero.headline.replace('.', '')}
-              <span className="gold-text italic">.</span>
-            </h1>
-            <p className="lead mt-6 max-w-lg">{hero.subheadline}</p>
-            <div className="mt-10 flex flex-wrap gap-4">
+      <section className="relative isolate overflow-hidden bg-gradient-to-br from-blush-light via-ivory to-ivory">
+        <div className="container-luxe grid min-h-[calc(100svh-5rem)] items-center gap-8 py-10 lg:grid-cols-12 lg:gap-6 lg:py-14">
+          <div className="order-2 text-center lg:order-1 lg:col-span-6 lg:text-left">
+            <motion.p initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ duration: 1, ease }} className="eyebrow">{hero.eyebrow}</motion.p>
+            <SplitText as="h1" onMount delay={0.15} accent={['composed.']} className="display-xl mt-5">{hero.headline}</SplitText>
+            <motion.p initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 1, delay: 0.7, ease }} className="lead mx-auto mt-6 max-w-lg lg:mx-0">
+              {hero.subheadline}
+            </motion.p>
+            <motion.div initial={{ opacity: 0, y: 16 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 1, delay: 0.9, ease }} className="mt-9 flex flex-wrap justify-center gap-4 lg:justify-start">
               <Link to="/booking" className="btn-primary">Book Appointment</Link>
               <Link to="/portfolio" className="btn-outline">View Portfolio</Link>
+            </motion.div>
+            {site.demoContent && (
+              <motion.p initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 1.4, duration: 1 }} className="mt-8 text-[11px] uppercase tracking-[0.2em] text-charcoal-muted">
+                Demonstration photography · <Link to="/credits" className="underline decoration-champagne underline-offset-4">image credits</Link>
+              </motion.p>
+            )}
+          </div>
+
+          <div className="order-1 lg:order-2 lg:col-span-6">
+            <div className="relative mx-auto w-[min(88%,calc(50svh*0.8))] lg:w-[min(100%,calc(72svh*0.8))]">
+              <Photo slot={hero.image} alt="Bride in red with floral hair detail" priority parallax={3} className="arch shadow-soft" sizes="(min-width:1024px) 520px, 90vw" position="50% 25%" />
+              <motion.div initial={{ opacity: 0, scale: 0.8 }} animate={{ opacity: 1, scale: 1 }} transition={{ duration: 1.1, delay: 0.6, ease }} className="pointer-events-none absolute -right-3 -top-3 -z-10 h-full w-full arch border border-champagne/60 lg:-right-6 lg:-top-5" />
+              <motion.div initial={{ opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 1.1, delay: 1, ease }} className="absolute -bottom-4 -left-3 hidden w-28 sm:block lg:-left-12 lg:w-36">
+                <Photo slot="bridal-detail" ratio="1/1" priority reveal="none" zoom={false} className="rounded-full border-4 border-ivory shadow-soft" sizes="150px" />
+              </motion.div>
             </div>
-          </motion.div>
+          </div>
         </div>
       </section>
+
+      <Marquee />
 
       <section className="section container-luxe">
         <SectionHeading eyebrow="Services" title="Featured makeup services" text="Thoughtfully tailored looks for the moments that matter most." />
         <ServicesGrid />
-        <div className="mt-14 text-center"><Link to="/services" className="btn-ghost">All services</Link></div>
+        <Reveal><div className="mt-16 text-center"><Link to="/services" className="btn-ghost">All services</Link></div></Reveal>
       </section>
 
       <section className="section bg-ivory-deep">
         <div className="container-luxe">
-          <SectionHeading eyebrow="Portfolio" title="A glimpse of the work" />
+          <SectionHeading eyebrow="Portfolio" title="A glimpse of the work" text={site.demoContent ? 'Showing licensed stock photography as demonstration content.' : undefined} />
           <PortfolioPreview />
-          <div className="mt-14 text-center"><Link to="/portfolio" className="btn-outline">Explore portfolio</Link></div>
+          <Reveal><div className="mt-16 text-center"><Link to="/portfolio" className="btn-outline">Explore portfolio</Link></div></Reveal>
         </div>
       </section>
 
+      <ExperienceBand />
       <section className="section container-luxe"><AboutTeaser /></section>
       <Testimonials />
       <InstagramSection />

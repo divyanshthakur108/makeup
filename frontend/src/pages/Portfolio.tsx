@@ -1,6 +1,7 @@
 import { useState } from 'react';
+import { Link } from 'react-router-dom';
 import { AnimatePresence, motion } from 'framer-motion';
-import { beforeAfter, portfolio, portfolioCategories } from '@/content/site';
+import { beforeAfter, portfolio, portfolioCategories, site } from '@/content/site';
 import { usePageTitle } from '@/hooks/usePageTitle';
 import { PageHero } from '@/components/common/PageHero';
 import { Photo } from '@/components/common/Photo';
@@ -8,8 +9,7 @@ import { Lightbox } from '@/components/common/Lightbox';
 import { BeforeAfter } from '@/components/common/BeforeAfter';
 import { SectionHeading } from '@/components/common/SectionHeading';
 import { BookingCta } from '@/components/common/Sections';
-
-const ratios = ['4/5', '1/1', '3/4', '4/5', '5/4', '3/4'];
+import { ease } from '@/lib/motion';
 
 export default function Portfolio() {
   usePageTitle('Portfolio');
@@ -21,14 +21,16 @@ export default function Portfolio() {
     <>
       <PageHero eyebrow="Portfolio" title="Selected work" text="Browse looks by category and tap any image to view it full screen." />
       <section className="section container-luxe">
+        {site.demoContent && (
+          <p className="mx-auto mb-10 max-w-2xl border border-champagne/40 bg-blush-light px-5 py-3 text-center text-sm text-charcoal-soft">
+            Demonstration content: these are licensed stock photographs, not Monia’s own work. <Link to="/credits" className="underline decoration-champagne underline-offset-4">Image credits</Link>
+          </p>
+        )}
         <div role="tablist" aria-label="Portfolio categories" className="mb-12 flex flex-wrap justify-center gap-2 md:gap-3">
           {portfolioCategories.map((c) => (
             <button
-              key={c}
-              role="tab"
-              aria-selected={cat === c}
-              onClick={() => setCat(c)}
-              className={`border px-5 py-2.5 text-xs font-medium uppercase tracking-luxe transition duration-500 ease-luxe ${cat === c ? 'border-charcoal bg-charcoal text-ivory' : 'border-champagne/40 hover:border-champagne-dark'}`}
+              key={c} role="tab" aria-selected={cat === c} onClick={() => setCat(c)}
+              className={`tap border px-5 py-2.5 text-xs font-medium uppercase tracking-luxe transition duration-500 ease-luxe ${cat === c ? 'border-charcoal bg-charcoal text-ivory' : 'border-champagne/40 hover:border-champagne-dark'}`}
             >
               {c}
             </button>
@@ -38,17 +40,15 @@ export default function Portfolio() {
           <AnimatePresence mode="popLayout">
             {items.map((p, i) => (
               <motion.button
-                key={p.id}
-                type="button"
-                onClick={() => setIdx(i)}
-                aria-label={`View ${p.title} full screen`}
-                initial={{ opacity: 0, scale: 0.97 }}
-                animate={{ opacity: 1, scale: 1 }}
-                exit={{ opacity: 0, scale: 0.97 }}
-                transition={{ duration: 0.5 }}
-                className="mb-3 block w-full break-inside-avoid md:mb-5 lg:mb-6"
+                key={p.id} type="button" onClick={() => setIdx(i)} aria-label={`View ${p.title} full screen`}
+                initial={{ opacity: 0, y: 24 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, scale: 0.97 }}
+                transition={{ duration: 0.7, ease, delay: (i % 3) * 0.08 }}
+                className="tap group relative mb-3 block w-full break-inside-avoid md:mb-5 lg:mb-6"
               >
-                <Photo src={p.src} alt={p.alt} ratio={ratios[i % ratios.length]} tone={i} label={p.category} />
+                <Photo slot={p.slot} src={p.src} alt={p.alt} label={p.category} tone={i} demo sizes="(min-width:1024px) 30vw, (min-width:768px) 33vw, 50vw" />
+                <span className="pointer-events-none absolute inset-0 flex items-end bg-gradient-to-t from-charcoal/60 via-transparent to-transparent p-4 opacity-0 transition duration-500 ease-luxe group-hover:opacity-100">
+                  <span className="text-left text-xs uppercase tracking-luxe text-ivory">{p.category}<span className="mt-1 block font-display text-xl normal-case tracking-normal">{p.title}</span></span>
+                </span>
               </motion.button>
             ))}
           </AnimatePresence>
@@ -60,11 +60,7 @@ export default function Portfolio() {
         <section className="section bg-blush-light">
           <div className="container-luxe">
             <SectionHeading eyebrow="Transformations" title="Before & after" text="Genuine photographs, shared with client permission." />
-            <div className="grid gap-10 md:grid-cols-2">
-              {beforeAfter.map((p) => (
-                <BeforeAfter key={p.id} pair={p} />
-              ))}
-            </div>
+            <div className="grid gap-10 md:grid-cols-2">{beforeAfter.map((p) => (<BeforeAfter key={p.id} pair={p} />))}</div>
           </div>
         </section>
       )}

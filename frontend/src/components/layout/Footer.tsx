@@ -38,7 +38,7 @@ export function Footer() {
       <div className="border-t border-ivory/10">
         <div className="container-luxe flex flex-col items-center justify-between gap-3 py-6 text-xs md:flex-row">
           <p>© {new Date().getFullYear()} {site.name}. All rights reserved.</p>
-          <Link to="/privacy" className="hover:text-champagne-light">Privacy Policy</Link>
+          <div className="flex gap-6"><Link to="/credits" className="hover:text-champagne-light">Image credits</Link><Link to="/privacy" className="hover:text-champagne-light">Privacy Policy</Link></div>
         </div>
       </div>
     </footer>

@@ -15,7 +15,7 @@ export default function Contact() {
   ];
   return (
     <>
-      <PageHero eyebrow="Contact" title="Get in touch" text="The quickest way to reach Monia is by phone or WhatsApp." />
+      <PageHero eyebrow="Contact" title="Get in touch" text="The quickest way to reach Monia is by phone or WhatsApp." image="studio-kit" />
       <section className="section container-luxe">
         <div className={`mx-auto grid max-w-5xl gap-6 sm:grid-cols-2 ${cards.length > 3 ? 'lg:grid-cols-4' : 'lg:grid-cols-3'}`}>
           {cards.map((c, i) => (

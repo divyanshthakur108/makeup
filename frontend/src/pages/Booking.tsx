@@ -55,7 +55,7 @@ export default function Booking() {
 
   return (
     <>
-      <PageHero eyebrow="Booking" title="Book your appointment" text="Share a few details and Monia will get back to you to confirm availability." />
+      <PageHero eyebrow="Booking" title="Book your appointment" text="Share a few details and Monia will get back to you to confirm availability." image="studio-bridal-application" />
       <section className="section container-luxe">
         <div className="mx-auto max-w-3xl">
           {mutation.isSuccess ? (

@@ -1,4 +1,4 @@
-import { about } from '@/content/site';
+import { about, site } from '@/content/site';
 import { usePageTitle } from '@/hooks/usePageTitle';
 import { PageHero } from '@/components/common/PageHero';
 import { Photo } from '@/components/common/Photo';
@@ -10,19 +10,19 @@ export default function About() {
   usePageTitle('About');
   return (
     <>
-      <PageHero eyebrow="About" title={about.heading} text={about.intro} />
+      <PageHero eyebrow="About" title={about.heading} text={about.intro} image="studio-getting-ready" />
       <section className="section container-luxe">
         <div className="grid items-center gap-12 md:grid-cols-2 md:gap-20">
-          <Reveal>
-            <Photo src={about.image} alt="Portrait of Monia" ratio="4/5" label="Portrait of Monia" className="mx-auto w-full max-w-md" tone={2} />
-          </Reveal>
-          <Reveal delay={0.15}>
+          <div className="relative mx-auto w-full max-w-md">
+            <Photo slot={about.image} alt="A professional makeup kit laid out on a vanity" ratio="4/5" demo parallax={4} className="arch" sizes="(min-width:768px) 40vw, 90vw" />
+            <div className="pointer-events-none absolute -bottom-4 -right-4 -z-10 h-full w-full arch border border-champagne/50" />
+            {site.demoContent && <p className="mt-6 text-center text-xs text-charcoal-muted">Demonstration photograph. A portrait of Monia will appear here.</p>}
+          </div>
+          <Reveal delay={0.1}>
             <p className="eyebrow">The artist</p>
             <h2 className="display-md mt-3">Makeup that looks like you</h2>
             <div className="gold-rule mt-6" />
-            {about.body.map((p) => (
-              <p key={p} className="mt-5 text-charcoal-soft">{p}</p>
-            ))}
+            {about.body.map((p) => (<p key={p} className="mt-5 text-charcoal-soft">{p}</p>))}
           </Reveal>
         </div>
       </section>
@@ -48,7 +48,7 @@ export default function About() {
           <SectionHeading eyebrow="Philosophy" title="How Monia works" />
           <div className="grid gap-6 md:grid-cols-3">
             {about.philosophy.map((p, i) => (
-              <Reveal key={p.title} delay={i * 0.1}>
+              <Reveal key={p.title} delay={i * 0.12}>
                 <div className="card h-full bg-ivory text-center">
                   <span className="font-display text-5xl text-champagne">{String(i + 1).padStart(2, '0')}</span>
                   <h3 className="display-md mt-3 !text-2xl">{p.title}</h3>

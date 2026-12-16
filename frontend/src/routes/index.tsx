@@ -8,6 +8,8 @@ import Booking from '@/pages/Booking';
 import Contact from '@/pages/Contact';
 import Faq from '@/pages/Faq';
 import Privacy from '@/pages/Privacy';
+import Credits from '@/pages/Credits';
+import Admin from '@/pages/Admin';
 import NotFound from '@/pages/NotFound';
 
 export const router = createBrowserRouter([
@@ -22,6 +24,8 @@ export const router = createBrowserRouter([
       { path: '/contact', element: <Contact /> },
       { path: '/faq', element: <Faq /> },
       { path: '/privacy', element: <Privacy /> },
+      { path: '/credits', element: <Credits /> },
+      { path: '/admin', element: <Admin /> },
       { path: '*', element: <NotFound /> },
     ],
   },

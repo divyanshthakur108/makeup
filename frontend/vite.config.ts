@@ -10,7 +10,10 @@ export default defineConfig(({ mode }) => {
     server: {
       port: 5180,
       strictPort: true,
-      proxy: { '/api': { target: env.VITE_PROXY_TARGET || 'http://localhost:5050', changeOrigin: true } },
+      proxy: {
+        '/api': { target: env.VITE_PROXY_TARGET || 'http://localhost:5050', changeOrigin: true },
+        '/uploads': { target: env.VITE_PROXY_TARGET || 'http://localhost:5050', changeOrigin: true },
+      },
     },
   };
 });
