@@ -1,6 +1,5 @@
 import { useState, type FormEvent } from 'react';
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
-import { useEffect } from 'react';
 import { ApiError, api } from '@/lib/api';
 import { adminCall, errMessage, fmtDateTime, getToken, setToken, type Row } from './adminApi';
 import { toast } from './toast';
@@ -79,12 +78,12 @@ export function Users({ meId }: { meId: string }) {
 function Profile() {
   const qc = useQueryClient();
   const me = useQuery({ queryKey: ['admin', 'me'], queryFn: () => api<Row>('/auth/me', { token: getToken() }) });
-  const [f, setF] = useState({ name: '', email: '' });
+  const [draft, setF] = useState<{ name: string; email: string } | null>(null);
+  const f = draft ?? { name: String(me.data?.name ?? ''), email: String(me.data?.email ?? '') };
   const [errors, setErrors] = useState<Record<string, string>>({});
-  useEffect(() => { if (me.data) setF({ name: String(me.data.name ?? ''), email: String(me.data.email ?? '') }); }, [me.data]);
   const save = useMutation({
     mutationFn: () => api('/auth/profile', { method: 'PUT', json: f, token: getToken() }),
-    onSuccess: () => { toast('ok', 'Profile saved'); return qc.invalidateQueries({ queryKey: ['admin', 'me'] }); },
+    onSuccess: () => { toast('ok', 'Profile saved'); setF(null); return qc.invalidateQueries({ queryKey: ['admin', 'me'] }); },
     onError: (e) => { setErrors(e instanceof ApiError ? e.fields : {}); toast('error', errMessage(e)); },
   });
   const changed = !!me.data && (f.name !== String(me.data.name ?? '') || f.email !== String(me.data.email));

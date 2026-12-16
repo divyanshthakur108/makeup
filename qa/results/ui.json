@@ -1,0 +1,307 @@
+[
+  {
+    "name": "375px: hamburger visible, desktop nav hidden",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "375px: hamburger touch target ≥ 44px",
+    "pass": true,
+    "detail": "44x44"
+  },
+  {
+    "name": "375px: menu opens, aria-expanded=true",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "375px: menu lists all pages + call + book",
+    "pass": true,
+    "detail": "8 links"
+  },
+  {
+    "name": "375px: page scroll is locked while the menu is open",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "375px: menu fits the viewport width",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "375px: Escape closes the menu",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "375px: choosing a link navigates and closes the menu",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "390px: hamburger visible, desktop nav hidden",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "390px: hamburger touch target ≥ 44px",
+    "pass": true,
+    "detail": "44x44"
+  },
+  {
+    "name": "390px: menu opens, aria-expanded=true",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "390px: menu lists all pages + call + book",
+    "pass": true,
+    "detail": "8 links"
+  },
+  {
+    "name": "390px: page scroll is locked while the menu is open",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "390px: menu fits the viewport width",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "390px: Escape closes the menu",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "390px: choosing a link navigates and closes the menu",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "768px: hamburger visible, desktop nav hidden",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "768px: hamburger touch target ≥ 44px",
+    "pass": true,
+    "detail": "44x44"
+  },
+  {
+    "name": "768px: menu opens, aria-expanded=true",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "768px: menu lists all pages + call + book",
+    "pass": true,
+    "detail": "8 links"
+  },
+  {
+    "name": "768px: page scroll is locked while the menu is open",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "768px: menu fits the viewport width",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "768px: Escape closes the menu",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "768px: choosing a link navigates and closes the menu",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "1024px: desktop navigation visible, hamburger hidden",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "1024px: desktop nav has all 6 links",
+    "pass": true,
+    "detail": "6 links"
+  },
+  {
+    "name": "1440px: desktop navigation visible, hamburger hidden",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "1440px: desktop nav has all 6 links",
+    "pass": true,
+    "detail": "6 links"
+  },
+  {
+    "name": "1920px: desktop navigation visible, hamburger hidden",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "1920px: desktop nav has all 6 links",
+    "pass": true,
+    "detail": "6 links"
+  },
+  {
+    "name": "Keyboard: first Tab stop is the \"Skip to content\" link",
+    "pass": true,
+    "detail": "Skip to content"
+  },
+  {
+    "name": "Keyboard: skip link moves focus/scroll to main content",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "Keyboard: focused elements show a visible focus indicator",
+    "pass": true,
+    "detail": "14/14 tab stops"
+  },
+  {
+    "name": "Lightbox opens as an accessible dialog",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "Lightbox: Escape closes it and returns focus to the opener",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "Booking form: empty submit shows field errors (name, phone, date, service)",
+    "pass": true,
+    "detail": "Please enter your name | Enter a valid phone number | Please choose a service | Please choose your event date"
+  },
+  {
+    "name": "Booking form: invalid fields are marked aria-invalid",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "Booking form: bad phone and 1-letter name rejected",
+    "pass": true,
+    "detail": "Please enter your name | Enter a valid phone number | Please choose a service | Please choose your event date"
+  },
+  {
+    "name": "Booking form: date picker blocks past dates (min attribute)",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "Booking form: states that a request is not a confirmation",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "Booking form: shows a loading state and disables the button while sending",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "Booking form: server error (500) shows a friendly message, keeps the data",
+    "pass": true,
+    "detail": "We could not send your enquiry right now. Please use WhatsApp or call instead."
+  },
+  {
+    "name": "Booking form: rate-limit (429) message is shown",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "Booking form: offline / network failure shows a friendly message (no crash)",
+    "pass": true,
+    "detail": "We could not send your enquiry right now. Please use WhatsApp or call instead."
+  },
+  {
+    "name": "Booking form: no uncaught JS errors during failure scenarios",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "Contact form: empty submit shows errors",
+    "pass": true,
+    "detail": "Please enter your name | Add an email or phone number so Monia can reply | Please write a short message"
+  },
+  {
+    "name": "Public pages still render with fallback content when: API completely unreachable",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "Public pages still render with fallback content when: API returns 500",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "Public pages still render with fallback content when: API returns malformed JSON",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "Public pages still render with fallback content when: API returns HTML (proxy error page)",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "Slow API (2.5 s) does not block the page: content is visible within 2 s",
+    "pass": true,
+    "detail": "609 ms"
+  },
+  {
+    "name": "Reduced motion: smooth-scroll library is disabled",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "Reduced motion: no infinitely looping animations",
+    "pass": true,
+    "detail": "0 running"
+  },
+  {
+    "name": "Reduced motion: headline is visible without animation",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "All 9 internal links resolve to real pages",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "All external links opening a new tab use rel=\"noopener\"",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "Every Instagram link points to the configured profile",
+    "pass": true,
+    "detail": "https://www.instagram.com/monia_makeupartist/"
+  },
+  {
+    "name": "Every WhatsApp link uses the business number",
+    "pass": true,
+    "detail": "https://wa.me/919780176249"
+  },
+  {
+    "name": "Click-to-call links use the business number",
+    "pass": true,
+    "detail": "tel:+919780176249"
+  },
+  {
+    "name": "External destination reachable: https://wa.me/919780176249",
+    "pass": true,
+    "detail": "HTTP 200"
+  },
+  {
+    "name": "External destination reachable: https://www.instagram.com/monia_makeupartist/",
+    "pass": true,
+    "detail": "HTTP 200"
+  }
+]

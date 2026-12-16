@@ -1,0 +1,14 @@
+import { BASE, launch } from './lib.mjs';
+const route = '/' + (process.argv[2] || 'contact');
+const browser = await launch();
+const page = await (await browser.newContext({ viewport: { width: 1440, height: 900 } })).newPage();
+const t0 = Date.now();
+const log = [];
+page.on('request', (r) => log.push(`${((Date.now() - t0) / 1000).toFixed(1)}s ${r.method()} ${r.url().replace(BASE, '').slice(0, 90)}`));
+page.on('requestfinished', (r) => { r.response().then((s) => log.push(`${((Date.now() - t0) / 1000).toFixed(1)}s   done ${s?.status()} ${r.url().replace(BASE, '').slice(0, 70)}`)).catch(() => {}); });
+page.on('requestfailed', (r) => log.push(`${((Date.now() - t0) / 1000).toFixed(1)}s   FAILED ${r.failure()?.errorText} ${r.url().replace(BASE, '').slice(0, 70)}`));
+await page.goto(BASE + route, { waitUntil: 'load' });
+await page.waitForTimeout(12000);
+console.log(log.slice(0, 60).join('\n'));
+console.log('total requests', log.filter((l) => !l.includes('  done') && !l.includes('FAILED')).length);
+await browser.close();

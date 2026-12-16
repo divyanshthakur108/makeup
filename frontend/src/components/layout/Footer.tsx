@@ -14,20 +14,20 @@ export function Footer() {
           <p className="mt-5 max-w-xs text-sm leading-relaxed">{site.description}</p>
         </div>
         <div>
-          <h3 className="eyebrow !text-champagne-light">Explore</h3>
+          <h2 className="eyebrow !text-champagne-light">Explore</h2>
           <ul className="mt-5 space-y-3 text-sm">
             {nav.map((n) => <li key={n.to}><Link className="hover:text-champagne-light" to={n.to}>{n.label}</Link></li>)}
             <li><Link className="hover:text-champagne-light" to="/booking">Book Appointment</Link></li>
           </ul>
         </div>
         <div>
-          <h3 className="eyebrow !text-champagne-light">Services</h3>
+          <h2 className="eyebrow !text-champagne-light">Services</h2>
           <ul className="mt-5 space-y-3 text-sm">
             {services.map((s) => <li key={s.slug}><Link className="hover:text-champagne-light" to={`/booking?service=${s.slug}`}>{s.title}</Link></li>)}
           </ul>
         </div>
         <div>
-          <h3 className="eyebrow !text-champagne-light">Get in touch</h3>
+          <h2 className="eyebrow !text-champagne-light">Get in touch</h2>
           <ul className="mt-5 space-y-3 text-sm">
             <li><a className="hover:text-champagne-light" href={telLink}>{site.phone.display}</a></li>
             <li><a className="hover:text-champagne-light" href={waLink()} target="_blank" rel="noopener noreferrer">WhatsApp</a></li>
@@ -40,7 +40,7 @@ export function Footer() {
       <div className="border-t border-ivory/10">
         <div className="container-luxe flex flex-col items-center justify-between gap-3 py-6 text-xs md:flex-row">
           <p>© {new Date().getFullYear()} {site.name}. All rights reserved.</p>
-          <div className="flex gap-6"><Link to="/credits" className="hover:text-champagne-light">Image credits</Link><Link to="/privacy" className="hover:text-champagne-light">Privacy Policy</Link></div>
+          <div className="flex gap-2"><Link to="/credits" className="inline-block px-2 py-3 hover:text-champagne-light">Image credits</Link><Link to="/privacy" className="inline-block px-2 py-3 hover:text-champagne-light">Privacy Policy</Link></div>
         </div>
       </div>
     </footer>

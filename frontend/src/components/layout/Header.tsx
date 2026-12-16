@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { Link, NavLink, useLocation } from 'react-router-dom';
 import { AnimatePresence, motion } from 'framer-motion';
 import { nav } from '@/content/site';
@@ -8,27 +8,36 @@ import { startScroll, stopScroll } from '@/lib/smoothScroll';
 export function Logo({ className = '', light = false }: { className?: string; light?: boolean }) {
   const { site } = useContact();
   return (
-    <Link to="/" aria-label={`${site.name} - home`} className={`inline-flex flex-col leading-none ${className}`}>
+    <Link to="/" className={`inline-flex flex-col leading-none ${className}`}>
       <span className={`font-display text-[2rem] italic ${light ? 'text-ivory' : 'text-charcoal'}`}>{site.shortName}</span>
       <span className={`mt-0.5 text-[8px] font-medium uppercase tracking-[0.42em] ${light ? 'text-champagne-light' : 'text-champagne-dark'}`}>Makeup Artist</span>
+      <span className="sr-only">, home</span>
     </Link>
   );
 }
 
 export function Header() {
-  const [open, setOpen] = useState(false);
+  const [openAt, setOpenAt] = useState<string | null>(null);
   const [scrolled, setScrolled] = useState(false);
+  const burgerRef = useRef<HTMLButtonElement>(null);
   const { pathname } = useLocation();
   const { site, telLink } = useContact();
+  const open = openAt === pathname; // the menu is tied to the page it was opened on, so navigating closes it
+  const setOpen = (v: boolean) => setOpenAt(v ? pathname : null);
 
-  useEffect(() => {
-    setOpen(false);
-  }, [pathname]);
   useEffect(() => {
     const on = () => setScrolled(window.scrollY > 24);
     on(); window.addEventListener('scroll', on, { passive: true });
     return () => window.removeEventListener('scroll', on);
   }, []);
+  useEffect(() => {
+    if (!open) return;
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') { setOpenAt(null); burgerRef.current?.focus(); }
+    };
+    document.addEventListener('keydown', onKey);
+    return () => document.removeEventListener('keydown', onKey);
+  }, [open]);
   useEffect(() => {
     document.body.style.overflow = open ? 'hidden' : '';
     if (open) stopScroll();
@@ -54,7 +63,7 @@ export function Header() {
           <a href={telLink} className="text-sm tracking-wide text-charcoal-soft hover:text-champagne-dark">{site.phone.display}</a>
           <Link to="/booking" className="btn-primary !px-6 !py-3">Book Appointment</Link>
         </div>
-        <button className="flex h-11 w-11 flex-col items-center justify-center gap-[6px] lg:hidden" aria-label={open ? 'Close menu' : 'Open menu'} aria-expanded={open} onClick={() => setOpen(!open)}>
+        <button ref={burgerRef} className="flex h-11 w-11 flex-col items-center justify-center gap-[6px] lg:hidden" aria-label={open ? 'Close menu' : 'Open menu'} aria-expanded={open} onClick={() => setOpen(!open)}>
           <span className={`h-px w-6 bg-charcoal transition duration-500 ease-luxe ${open ? 'translate-y-[7px] rotate-45' : ''}`} />
           <span className={`h-px w-6 bg-charcoal transition duration-300 ${open ? 'opacity-0' : ''}`} />
           <span className={`h-px w-6 bg-charcoal transition duration-500 ease-luxe ${open ? '-translate-y-[7px] -rotate-45' : ''}`} />

@@ -44,11 +44,12 @@ export default function Portfolio() {
           <AnimatePresence mode="popLayout">
             {items.map((p, i) => (
               <motion.button
-                key={p.id} type="button" onClick={() => setIdx(i)} aria-label={`View ${p.title} full screen`}
+                key={p.id} type="button" onClick={() => setIdx(i)}
                 initial={{ opacity: 0, y: 24 }} animate={{ opacity: 1, y: 0 }} exit={{ opacity: 0, scale: 0.97 }}
                 transition={{ duration: 0.7, ease, delay: (i % 3) * 0.08 }}
                 className="tap group relative mb-3 block w-full break-inside-avoid md:mb-5 lg:mb-6"
               >
+                <span className="sr-only">View full screen: </span>
                 <Photo slot={p.slot} src={p.src} alt={p.alt} label={p.category} tone={i} demo sizes="(min-width:1024px) 30vw, (min-width:768px) 33vw, 50vw" />
                 <span className="pointer-events-none absolute inset-0 flex items-end bg-gradient-to-t from-charcoal/60 via-transparent to-transparent p-4 opacity-0 transition duration-500 ease-luxe group-hover:opacity-100">
                   <span className="text-left text-xs uppercase tracking-luxe text-ivory">{p.category}<span className="mt-1 block font-display text-xl normal-case tracking-normal">{p.title}</span></span>

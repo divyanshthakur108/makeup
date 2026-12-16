@@ -1,5 +1,7 @@
 import { useEffect, useRef, useState, type ReactNode } from 'react';
+import { createPortal } from 'react-dom';
 import type { PageMeta } from '@/lib/api';
+import { useFocusTrap } from '@/hooks/useFocusTrap';
 import { subscribeToasts, type ToastMsg } from './toast';
 
 export function Pager({ meta, onPage }: { meta?: PageMeta; onPage: (p: number) => void }) {
@@ -37,13 +39,15 @@ export const cap = (s: string) => s.charAt(0).toUpperCase() + s.slice(1);
 
 export function Modal({ title, onClose, children, z = 120, narrow = false }: { title: string; onClose: () => void; children: ReactNode; z?: number; narrow?: boolean }) {
   const ref = useRef<HTMLDivElement>(null);
+  useFocusTrap(true, ref);
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => e.key === 'Escape' && onClose();
     document.addEventListener('keydown', onKey);
     ref.current?.focus();
     return () => document.removeEventListener('keydown', onKey);
   }, [onClose]);
-  return (
+  // Portal: a transformed ancestor (animated cards) would otherwise become the containing block of `fixed` and trap the dialog inside it.
+  return createPortal(
     <div style={{ zIndex: z }} className="fixed inset-0 flex items-start justify-center overflow-y-auto bg-charcoal/70 p-4 md:p-10" data-lenis-prevent onMouseDown={(e) => e.target === e.currentTarget && onClose()}>
       <div ref={ref} tabIndex={-1} role="dialog" aria-modal="true" aria-label={title} className={`w-full bg-ivory p-6 shadow-soft outline-none md:p-8 ${narrow ? 'mt-[15vh] max-w-md' : 'max-w-2xl'}`}>
         <div className="mb-5 flex items-center justify-between gap-4">
@@ -52,7 +56,8 @@ export function Modal({ title, onClose, children, z = 120, narrow = false }: { t
         </div>
         {children}
       </div>
-    </div>
+    </div>,
+    document.body,
   );
 }
 

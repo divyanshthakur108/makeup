@@ -1,0 +1,117 @@
+[
+  {
+    "name": "Admin: unauthenticated visit shows the sign-in form, not data",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "Admin: page is noindex",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "Admin: password field is masked + has autocomplete",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "Admin: wrong password shows a generic error",
+    "pass": true,
+    "detail": "Invalid email or password"
+  },
+  {
+    "name": "Admin: token not stored after failed login",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "Admin: correct credentials open the dashboard",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "Admin: session token kept in sessionStorage only (not persisted in localStorage)",
+    "pass": true,
+    "detail": "{\"local\":0,\"sess\":1}"
+  },
+  {
+    "name": "Admin: all 16 sections load",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "Upload: file accepted, success message shown, record created in the database",
+    "pass": true,
+    "detail": "800x1000, undefined"
+  },
+  {
+    "name": "Upload: file re-encoded to WebP and served with correct type",
+    "pass": true,
+    "detail": "200 image/webp"
+  },
+  {
+    "name": "Upload: image appears in the library grid",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "Upload: invalid file shows an error and creates nothing",
+    "pass": true,
+    "detail": "That file is not a valid image | That file is not a valid image | Delete"
+  },
+  {
+    "name": "Portfolio: item created that uses the uploaded image (API)",
+    "pass": true,
+    "detail": "status 201 "
+  },
+  {
+    "name": "Delete: asks for confirmation naming the item",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "Delete: \"Keep it\" keeps the image",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "Delete: image used by a portfolio item is protected (not deleted) with an explanation",
+    "pass": true,
+    "detail": "kept=true; msg=This image is used by 0 service(s) and 1 portfolio item(s). Replace it there first. | This image is used by 0 service(s) and 1 portfolio ite"
+  },
+  {
+    "name": "Delete: unused image is deleted from the database",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "Delete: the file is removed from storage (URL now 404)",
+    "pass": true,
+    "detail": "status 404"
+  },
+  {
+    "name": "Session: invalid/expired token returns to sign-in (no stale data shown)",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "Sign out: asks for confirmation",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "Sign out: returns to sign-in and clears the token",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "Admin flows: no uncaught JS errors",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "Database restored: media / portfolio / users counts equal the starting state",
+    "pass": true,
+    "detail": "{\"before\":{\"media\":0,\"portfolio\":17,\"users\":1},\"post\":{\"media\":0,\"portfolio\":17,\"users\":1}}"
+  }
+]

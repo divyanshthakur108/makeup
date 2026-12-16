@@ -1,0 +1,277 @@
+[
+  {
+    "name": "All 27 admin/auth routes reject requests with no token (401)",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "Forged token rejected: tampered signature",
+    "pass": true,
+    "detail": "status 401"
+  },
+  {
+    "name": "Forged token rejected: alg=none",
+    "pass": true,
+    "detail": "status 401"
+  },
+  {
+    "name": "Forged token rejected: signed with wrong secret",
+    "pass": true,
+    "detail": "status 401"
+  },
+  {
+    "name": "Forged token rejected: expired",
+    "pass": true,
+    "detail": "status 401"
+  },
+  {
+    "name": "Forged token rejected: garbage",
+    "pass": true,
+    "detail": "status 401"
+  },
+  {
+    "name": "Token in query string / cookie is not accepted",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "Editor blocked from GET /admin/users (403)",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "Editor blocked from PUT /admin/settings (403)",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "Editor cannot create an admin",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "Editor cannot promote themselves via profile update",
+    "pass": true,
+    "detail": "role=editor, status 200"
+  },
+  {
+    "name": "Login error is identical for unknown email and wrong password (no user enumeration)",
+    "pass": true,
+    "detail": "401/401 \"Invalid email or password\""
+  },
+  {
+    "name": "Repeated wrong passwords lock the account or rate-limit",
+    "pass": true,
+    "detail": "after 5 further attempts"
+  },
+  {
+    "name": "Locked account rejects even the correct password",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "/auth/me never returns password hash or lockout internals",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "Security header x-content-type-options present",
+    "pass": true,
+    "detail": "nosniff"
+  },
+  {
+    "name": "Security header strict-transport-security present",
+    "pass": true,
+    "detail": "max-age=31536000; includeSubDomains"
+  },
+  {
+    "name": "Security header x-frame-options present",
+    "pass": true,
+    "detail": "SAMEORIGIN"
+  },
+  {
+    "name": "Security header content-security-policy present",
+    "pass": true,
+    "detail": "default-src 'self';base-uri 'self';font-src 'self' https: data:;form-action 'self';frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests"
+  },
+  {
+    "name": "Security header referrer-policy present",
+    "pass": true,
+    "detail": "no-referrer"
+  },
+  {
+    "name": "X-Powered-By header is hidden",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "CORS preflight from a foreign origin is not granted",
+    "pass": true,
+    "detail": "no ACAO header"
+  },
+  {
+    "name": "Malformed JSON → 400 JSON error without stack trace",
+    "pass": true,
+    "detail": "400 {\"success\":false,\"message\":\"Malformed JSON body\"}"
+  },
+  {
+    "name": "Oversized JSON body rejected (413)",
+    "pass": true,
+    "detail": "status 413"
+  },
+  {
+    "name": "Unknown API route → JSON 404",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "Server errors/404s do not leak stack traces",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "NoSQL operator in login body rejected",
+    "pass": true,
+    "detail": "status 400"
+  },
+  {
+    "name": "NoSQL operator in query string rejected",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "NoSQL operator in admin search rejected",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "Regex-special search input is escaped (no ReDoS / error)",
+    "pass": true,
+    "detail": "12 ms"
+  },
+  {
+    "name": "Mass assignment (status/adminNotes/_id) ignored on public form",
+    "pass": true,
+    "detail": "status pending"
+  },
+  {
+    "name": "Public inquiry accepts HTML-looking text (stored as plain text, escaped on render)",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "Text file renamed to .png rejected",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "SVG with script rejected (4xx, never stored)",
+    "pass": true,
+    "detail": "status 415 {\"success\":false,\"message\":\"Use a JPG, PNG, WebP or AVIF image\"}"
+  },
+  {
+    "name": "HTML disguised as image/jpeg rejected",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "Executable disguised as image rejected",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "Too-small image rejected (min 200×200)",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "Decompression-bomb image (20000×20000) rejected cleanly, no 500",
+    "pass": true,
+    "detail": "status 400, 1183 KB file"
+  },
+  {
+    "name": "File over the 8 MB limit rejected (413/400)",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "Path-traversal filename cannot choose where the file is stored",
+    "pass": true,
+    "detail": "key=6e8bd5c3-a79f-4e91-a950-3a5113d0c86f.webp url=/uploads/6e8bd5c3-a79f-4e91-a950-3a5113d0c86f.webp"
+  },
+  {
+    "name": "Uploaded file is served as an image with nosniff",
+    "pass": true,
+    "detail": "200 image/webp"
+  },
+  {
+    "name": "Cannot read outside uploads / list directory: /uploads/../.env",
+    "pass": true,
+    "detail": "status 404"
+  },
+  {
+    "name": "Cannot read outside uploads / list directory: /uploads/%2e%2e/.env",
+    "pass": true,
+    "detail": "status 404"
+  },
+  {
+    "name": "Cannot read outside uploads / list directory: /uploads/..%2f..%2fpackage.json",
+    "pass": true,
+    "detail": "status 404"
+  },
+  {
+    "name": "Cannot read outside uploads / list directory: /uploads/",
+    "pass": true,
+    "detail": "status 404"
+  },
+  {
+    "name": "Cannot read outside uploads / list directory: /uploads/%00",
+    "pass": true,
+    "detail": "status 404"
+  },
+  {
+    "name": "Weak new password rejected",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "Password without a number rejected",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "Changing password revokes the old token",
+    "pass": true,
+    "detail": "change 200, old token then 401"
+  },
+  {
+    "name": "Appointment: past date rejected",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "Appointment: invalid phone rejected",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "Appointment: invalid email rejected",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "Appointment: unknown service rejected",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "Appointment: 1MB message rejected",
+    "pass": true,
+    "detail": ""
+  },
+  {
+    "name": "Cleanup: only the real admin account remains",
+    "pass": true,
+    "detail": "moniathaur285@gmail.com"
+  }
+]

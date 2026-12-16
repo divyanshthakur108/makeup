@@ -1,4 +1,4 @@
-import { useEffect, useState, type FormEvent, type ReactNode } from 'react';
+import { useState, type FormEvent, type ReactNode } from 'react';
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
 import { api, ApiError } from '@/lib/api';
 import { adminCall } from './adminApi';
@@ -10,14 +10,15 @@ export interface SettingField { name: string; label: string; help?: string; area
 export function SettingsGroup({ fields, children, intro }: { fields: SettingField[]; children?: ReactNode; intro?: ReactNode }) {
   const qc = useQueryClient();
   const cur = useQuery({ queryKey: ['admin', 'settings'], queryFn: () => api<Record<string, unknown>>('/settings', { cache: 'no-store' }) });
-  const [v, setV] = useState<Record<string, unknown>>({});
+  const [draft, setDraft] = useState<Record<string, unknown> | null>(null);
+  const v: Record<string, unknown> = draft ?? cur.data ?? {};
+  const setV = setDraft;
   const [errors, setErrors] = useState<Record<string, string>>({});
-  useEffect(() => { if (cur.data) setV(cur.data); }, [cur.data]);
   const changed = !!cur.data && fields.some((f) => v[f.name] !== cur.data![f.name]);
 
   const save = useMutation({
     mutationFn: () => adminCall('/settings', { method: 'PUT', json: Object.fromEntries(fields.map((f) => [f.name, v[f.name]])) }),
-    onSuccess: async () => { setErrors({}); await qc.invalidateQueries({ queryKey: ['admin', 'settings'] }); await qc.invalidateQueries({ queryKey: ['settings'] }); },
+    onSuccess: async () => { setErrors({}); setDraft(null); await qc.invalidateQueries({ queryKey: ['admin', 'settings'] }); await qc.invalidateQueries({ queryKey: ['settings'] }); },
     onError: (e) => setErrors(e instanceof ApiError ? e.fields : {}),
   });
   if (cur.isLoading) return <Loading />;

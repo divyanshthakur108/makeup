@@ -6,9 +6,9 @@ export default {
     extend: {
       colors: {
         ivory: { DEFAULT: '#FBF7F2', deep: '#F3ECE2' },
-        champagne: { DEFAULT: '#C6A15B', light: '#E6D3A3', dark: '#8F7230' },
+        champagne: { DEFAULT: '#C6A15B', light: '#E6D3A3', dark: '#745C24' },
         blush: { DEFAULT: '#F2D7D5', light: '#F9ECEA', deep: '#E4B8B4' },
-        charcoal: { DEFAULT: '#2B2B2D', soft: '#4A4A4E', muted: '#76767B' },
+        charcoal: { DEFAULT: '#2B2B2D', soft: '#4A4A4E', muted: '#5E5E63' },
       },
       fontFamily: {
         display: ['"Cormorant Garamond"', 'Georgia', 'serif'],

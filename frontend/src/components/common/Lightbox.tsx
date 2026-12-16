@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useRef } from 'react';
+import { useFocusTrap } from '@/hooks/useFocusTrap';
 import { AnimatePresence, motion, type PanInfo } from 'framer-motion';
 import type { PortfolioItem } from '@/content/site';
 import { useSite } from '@/hooks/useContent';
@@ -10,9 +11,12 @@ export function Lightbox({ items, index, onClose, onChange }: {
   items: PortfolioItem[]; index: number | null; onClose: () => void; onChange: (i: number) => void;
 }) {
   const closeRef = useRef<HTMLButtonElement>(null);
+  const dialogRef = useRef<HTMLDivElement>(null);
   const site = useSite();
   const open = index !== null;
   const go = useCallback((d: number) => { if (index !== null) onChange((index + d + items.length) % items.length); }, [index, items.length, onChange]);
+
+  useFocusTrap(open, dialogRef);
 
   useEffect(() => {
     if (!open) return;
@@ -40,7 +44,7 @@ export function Lightbox({ items, index, onClose, onChange }: {
     <AnimatePresence>
       {item && (
         <motion.div
-          role="dialog" aria-modal="true" aria-label={`${item.title} - full screen view`} data-lenis-prevent
+          ref={dialogRef} role="dialog" aria-modal="true" aria-label={`${item.title} - full screen view`} data-lenis-prevent
           className="fixed inset-0 z-[100] flex items-center justify-center bg-charcoal/95 p-3 backdrop-blur-sm md:p-10"
           initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} transition={{ duration: 0.4 }} onClick={onClose}
         >

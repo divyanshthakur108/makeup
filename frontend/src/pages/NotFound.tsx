@@ -3,7 +3,7 @@ import { usePageTitle } from '@/hooks/usePageTitle';
 import { Bloom } from '@/components/common/Bloom';
 
 export default function NotFound() {
-  usePageTitle('Page not found');
+  usePageTitle('Page not found', { noindex: true });
   return (
     <section className="container-luxe py-28 text-center">
       <Bloom className="mx-auto w-20 text-champagne" />

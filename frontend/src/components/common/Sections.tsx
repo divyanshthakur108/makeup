@@ -58,7 +58,8 @@ export function PortfolioPreview() {
     <motion.div variants={stagger(0.1)} initial="hidden" whileInView="show" viewport={{ once: true, margin: '-60px' }} className="grid grid-cols-2 items-start gap-3 md:grid-cols-3 md:gap-5">
       {items.map((p, i) => (
         <motion.div key={p.id} variants={fadeUp} className={i === 1 || i === 4 ? 'md:mt-10' : ''}>
-          <Link to="/portfolio" aria-label={`${p.title} - view portfolio`} className="tap group relative block">
+          <Link to="/portfolio" className="tap group relative block">
+            <span className="sr-only">View portfolio: </span>
             <Photo slot={p.slot} src={p.src} alt={p.alt} ratio={ratios[i]} reveal="none" demo sizes="(min-width:768px) 33vw, 50vw" />
             <span className="pointer-events-none absolute inset-x-0 bottom-0 translate-y-2 bg-gradient-to-t from-charcoal/70 to-transparent p-4 text-xs uppercase tracking-luxe text-ivory opacity-0 transition duration-500 ease-luxe group-hover:translate-y-0 group-hover:opacity-100">
               {p.category}
@@ -150,7 +151,8 @@ export function InstagramSection() {
         <div className="grid grid-cols-3 gap-2 md:grid-cols-6 md:gap-3">
           {tiles.map((t, i) => (
             <Reveal key={t.id} delay={i * 0.05}>
-              <a href={site.instagram.url} target="_blank" rel="noopener noreferrer" aria-label={`${t.title}. Open ${site.instagram.handle} on Instagram`} className="tap block">
+              <a href={site.instagram.url} target="_blank" rel="noopener noreferrer" className="tap block">
+                <span className="sr-only">Open {site.instagram.handle} on Instagram: </span>
                 <Photo slot={t.slot} src={t.src} alt={t.alt} ratio="1/1" tone={i + 1} reveal="none" demo={site.demoContent} sizes="(min-width:768px) 16vw, 33vw" />
               </a>
             </Reveal>

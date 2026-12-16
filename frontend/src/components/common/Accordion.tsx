@@ -3,7 +3,8 @@ import { AnimatePresence, motion } from 'framer-motion';
 import type { Faq } from '@/content/site';
 import { ease } from '@/lib/motion';
 
-export function Accordion({ items }: { items: Faq[] }) {
+export function Accordion({ items, level = 3 }: { items: Faq[]; level?: 2 | 3 }) {
+  const Heading = level === 2 ? 'h2' : 'h3';
   const [open, setOpen] = useState<number | null>(0);
   return (
     <div className="divide-y divide-champagne/30 border-y border-champagne/30">
@@ -11,7 +12,7 @@ export function Accordion({ items }: { items: Faq[] }) {
         const isOpen = open === i;
         return (
           <div key={it.q}>
-            <h3>
+            <Heading>
               <button
                 type="button" aria-expanded={isOpen} aria-controls={`faq-${i}`}
                 onClick={() => setOpen(isOpen ? null : i)}
@@ -20,7 +21,7 @@ export function Accordion({ items }: { items: Faq[] }) {
                 {it.q}
                 <span aria-hidden className={`text-2xl text-champagne-dark transition-transform duration-500 ease-luxe ${isOpen ? 'rotate-45' : ''}`}>+</span>
               </button>
-            </h3>
+            </Heading>
             <AnimatePresence initial={false}>
               {isOpen && (
                 <motion.div

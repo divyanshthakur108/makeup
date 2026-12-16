@@ -178,7 +178,7 @@ function Dashboard({ onSignOut }: { onSignOut: () => void }) {
 }
 
 export default function AdminApp() {
-  usePageTitle('Admin');
+  usePageTitle('Admin', { noindex: true });
   const qc = useQueryClient();
   const [signedIn, setSignedIn] = useState(!!getToken());
   const signOut = () => { clearToken(); qc.removeQueries({ queryKey: ['admin'] }); setSignedIn(false); };
@@ -189,7 +189,6 @@ export default function AdminApp() {
   }, []);
   return (
     <section className="section container-luxe">
-      <meta name="robots" content="noindex" />
       <Toaster />
       <h1 className="display-lg mb-10 text-center">Dashboard</h1>
       {signedIn ? <Dashboard onSignOut={signOut} /> : <Login onDone={() => setSignedIn(true)} />}

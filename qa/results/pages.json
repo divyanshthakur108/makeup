@@ -1,0 +1,5916 @@
+[
+  {
+    "width": 375,
+    "route": "/",
+    "status": 200,
+    "title": "Monia Makeup Artist | Beauty, composed.",
+    "h1": [
+      "Beauty, composed."
+    ],
+    "horizontalOverflow": false,
+    "overflowing": [
+      "div.h-full w-full -24→399",
+      "picture. -24→399",
+      "img.h-full w-full object-cover transition-op -24→399"
+    ],
+    "images": 21,
+    "brokenImages": [],
+    "missingAlt": 0,
+    "blurry": [],
+    "smallTargets": [],
+    "links": [
+      "#main",
+      "/",
+      "/",
+      "/about",
+      "/services",
+      "/portfolio",
+      "/faq",
+      "/contact",
+      "tel:+919780176249",
+      "/booking",
+      "/booking",
+      "/portfolio",
+      "/credits",
+      "/booking?service=bridal",
+      "/booking?service=engagement",
+      "/booking?service=party",
+      "/booking?service=reception",
+      "/services",
+      "/portfolio",
+      "/portfolio",
+      "/portfolio",
+      "/portfolio",
+      "/portfolio",
+      "/portfolio",
+      "/portfolio",
+      "/about",
+      "/about",
+      "https://www.instagram.com/monia_makeupartist/",
+      "https://www.instagram.com/monia_makeupartist/",
+      "https://www.instagram.com/monia_makeupartist/",
+      "https://www.instagram.com/monia_makeupartist/",
+      "https://www.instagram.com/monia_makeupartist/",
+      "https://www.instagram.com/monia_makeupartist/",
+      "https://www.instagram.com/monia_makeupartist/",
+      "https://www.instagram.com/monia_makeupartist/",
+      "/booking",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "https://www.instagram.com/monia_makeupartist/",
+      "/",
+      "/",
+      "/about",
+      "/services",
+      "/portfolio",
+      "/faq",
+      "/contact",
+      "/booking",
+      "/booking?service=bridal",
+      "/booking?service=engagement",
+      "/booking?service=party",
+      "/booking?service=reception",
+      "/booking?service=hd",
+      "/booking?service=airbrush",
+      "/booking?service=hairstyling",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "https://www.instagram.com/monia_makeupartist/",
+      "mailto:moniathaur285@gmail.com",
+      "/credits",
+      "/privacy",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "/booking"
+    ],
+    "emptyLinks": 0,
+    "unnamedButtons": 0,
+    "seo": {
+      "description": "Bridal and occasion makeup artistry by Monia.",
+      "ogTitle": "Monia Makeup Artist | Beauty, composed.",
+      "ogImage": "http://localhost:4180/og-cover.jpg",
+      "canonical": "http://localhost:4180/",
+      "lang": "en",
+      "jsonld": 1,
+      "robots": "index, follow"
+    },
+    "landmarks": {
+      "main": 1,
+      "nav": 2,
+      "header": 1,
+      "footer": 1
+    },
+    "headingSkips": 0,
+    "axe": {
+      "violations": [],
+      "needsReview": [
+        {
+          "id": "color-contrast",
+          "nodes": 41
+        }
+      ]
+    },
+    "watch": {
+      "console": [],
+      "pageErrors": [],
+      "failed": [],
+      "badResponses": []
+    }
+  },
+  {
+    "width": 375,
+    "route": "/about",
+    "status": 200,
+    "title": "About | Monia Makeup Artist",
+    "h1": [
+      "Meet Monia"
+    ],
+    "horizontalOverflow": false,
+    "overflowing": [
+      "div.absolute inset-0 -22→398",
+      "div.h-full w-full -22→398",
+      "picture. -22→398",
+      "img.h-full w-full object-cover transition-op -22→398",
+      "div.h-full w-full -24→399"
+    ],
+    "images": 3,
+    "brokenImages": [],
+    "missingAlt": 0,
+    "blurry": [],
+    "smallTargets": [],
+    "links": [
+      "#main",
+      "/",
+      "/",
+      "/about",
+      "/services",
+      "/portfolio",
+      "/faq",
+      "/contact",
+      "tel:+919780176249",
+      "/booking",
+      "/booking",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "https://www.instagram.com/monia_makeupartist/",
+      "/",
+      "/",
+      "/about",
+      "/services",
+      "/portfolio",
+      "/faq",
+      "/contact",
+      "/booking",
+      "/booking?service=bridal",
+      "/booking?service=engagement",
+      "/booking?service=party",
+      "/booking?service=reception",
+      "/booking?service=hd",
+      "/booking?service=airbrush",
+      "/booking?service=hairstyling",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "https://www.instagram.com/monia_makeupartist/",
+      "mailto:moniathaur285@gmail.com",
+      "/credits",
+      "/privacy",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "/booking"
+    ],
+    "emptyLinks": 0,
+    "unnamedButtons": 0,
+    "seo": {
+      "description": "Meet Monia, a makeup artist for brides and special occasions.",
+      "ogTitle": "About | Monia Makeup Artist",
+      "ogImage": "http://localhost:4180/og-cover.jpg",
+      "canonical": "http://localhost:4180/about",
+      "lang": "en",
+      "jsonld": 1,
+      "robots": "index, follow"
+    },
+    "landmarks": {
+      "main": 1,
+      "nav": 2,
+      "header": 1,
+      "footer": 1
+    },
+    "headingSkips": 0,
+    "axe": {
+      "violations": [],
+      "needsReview": [
+        {
+          "id": "color-contrast",
+          "nodes": 18
+        }
+      ]
+    },
+    "watch": {
+      "console": [
+        "warning: No `HydrateFallback` element provided to render during initial hydration"
+      ],
+      "pageErrors": [],
+      "failed": [],
+      "badResponses": []
+    }
+  },
+  {
+    "width": 375,
+    "route": "/services",
+    "status": 200,
+    "title": "Services | Monia Makeup Artist",
+    "h1": [
+      "Makeup & hair"
+    ],
+    "horizontalOverflow": false,
+    "overflowing": [
+      "div.h-full w-full -19→394",
+      "picture. -19→394",
+      "img.h-full w-full object-cover transition-op -19→394",
+      "div.h-full w-full -19→394",
+      "picture. -19→394"
+    ],
+    "images": 7,
+    "brokenImages": [],
+    "missingAlt": 0,
+    "blurry": [],
+    "smallTargets": [],
+    "links": [
+      "#main",
+      "/",
+      "/",
+      "/about",
+      "/services",
+      "/portfolio",
+      "/faq",
+      "/contact",
+      "tel:+919780176249",
+      "/booking",
+      "/booking?service=bridal",
+      "/booking?service=engagement",
+      "/booking?service=party",
+      "/booking?service=reception",
+      "/booking?service=hd",
+      "/booking?service=airbrush",
+      "/booking?service=hairstyling",
+      "/booking",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "https://www.instagram.com/monia_makeupartist/",
+      "/",
+      "/",
+      "/about",
+      "/services",
+      "/portfolio",
+      "/faq",
+      "/contact",
+      "/booking",
+      "/booking?service=bridal",
+      "/booking?service=engagement",
+      "/booking?service=party",
+      "/booking?service=reception",
+      "/booking?service=hd",
+      "/booking?service=airbrush",
+      "/booking?service=hairstyling",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "https://www.instagram.com/monia_makeupartist/",
+      "mailto:moniathaur285@gmail.com",
+      "/credits",
+      "/privacy",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "/booking"
+    ],
+    "emptyLinks": 0,
+    "unnamedButtons": 0,
+    "seo": {
+      "description": "Bridal, engagement, party, reception, HD and airbrush makeup and hairstyling. Send a request for a personal quote.",
+      "ogTitle": "Services | Monia Makeup Artist",
+      "ogImage": "http://localhost:4180/og-cover.jpg",
+      "canonical": "http://localhost:4180/services",
+      "lang": "en",
+      "jsonld": 1,
+      "robots": "index, follow"
+    },
+    "landmarks": {
+      "main": 1,
+      "nav": 2,
+      "header": 1,
+      "footer": 1
+    },
+    "headingSkips": 0,
+    "axe": {
+      "violations": [],
+      "needsReview": [
+        {
+          "id": "color-contrast",
+          "nodes": 17
+        }
+      ]
+    },
+    "watch": {
+      "console": [
+        "warning: No `HydrateFallback` element provided to render during initial hydration"
+      ],
+      "pageErrors": [],
+      "failed": [],
+      "badResponses": []
+    }
+  },
+  {
+    "width": 375,
+    "route": "/portfolio",
+    "status": 200,
+    "title": "Portfolio | Monia Makeup Artist",
+    "h1": [
+      "Selected work"
+    ],
+    "horizontalOverflow": false,
+    "overflowing": [],
+    "images": 18,
+    "brokenImages": [],
+    "missingAlt": 0,
+    "blurry": [],
+    "smallTargets": [],
+    "links": [
+      "#main",
+      "/",
+      "/",
+      "/about",
+      "/services",
+      "/portfolio",
+      "/faq",
+      "/contact",
+      "tel:+919780176249",
+      "/booking",
+      "/credits",
+      "/booking",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "https://www.instagram.com/monia_makeupartist/",
+      "/",
+      "/",
+      "/about",
+      "/services",
+      "/portfolio",
+      "/faq",
+      "/contact",
+      "/booking",
+      "/booking?service=bridal",
+      "/booking?service=engagement",
+      "/booking?service=party",
+      "/booking?service=reception",
+      "/booking?service=hd",
+      "/booking?service=airbrush",
+      "/booking?service=hairstyling",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "https://www.instagram.com/monia_makeupartist/",
+      "mailto:moniathaur285@gmail.com",
+      "/credits",
+      "/privacy",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "/booking"
+    ],
+    "emptyLinks": 0,
+    "unnamedButtons": 0,
+    "seo": {
+      "description": "A selection of bridal and occasion makeup looks.",
+      "ogTitle": "Portfolio | Monia Makeup Artist",
+      "ogImage": "http://localhost:4180/og-cover.jpg",
+      "canonical": "http://localhost:4180/portfolio",
+      "lang": "en",
+      "jsonld": 1,
+      "robots": "index, follow"
+    },
+    "landmarks": {
+      "main": 1,
+      "nav": 2,
+      "header": 1,
+      "footer": 1
+    },
+    "headingSkips": 0,
+    "axe": {
+      "violations": [],
+      "needsReview": [
+        {
+          "id": "color-contrast",
+          "nodes": 31
+        }
+      ]
+    },
+    "watch": {
+      "console": [
+        "warning: No `HydrateFallback` element provided to render during initial hydration"
+      ],
+      "pageErrors": [],
+      "failed": [],
+      "badResponses": []
+    }
+  },
+  {
+    "width": 375,
+    "route": "/booking",
+    "status": 200,
+    "title": "Book Appointment | Monia Makeup Artist",
+    "h1": [
+      "Book your appointment"
+    ],
+    "horizontalOverflow": false,
+    "overflowing": [
+      "div.absolute inset-0 -22→398",
+      "div.h-full w-full -22→398",
+      "picture. -22→398",
+      "img.h-full w-full object-cover transition-op -22→398"
+    ],
+    "images": 1,
+    "brokenImages": [],
+    "missingAlt": 0,
+    "blurry": [],
+    "smallTargets": [],
+    "links": [
+      "#main",
+      "/",
+      "/",
+      "/about",
+      "/services",
+      "/portfolio",
+      "/faq",
+      "/contact",
+      "tel:+919780176249",
+      "/booking",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup.%20Is%20that%20date%20available%3F%20My%20name%20is%20%5Bname%5D.",
+      "/privacy",
+      "/",
+      "/",
+      "/about",
+      "/services",
+      "/portfolio",
+      "/faq",
+      "/contact",
+      "/booking",
+      "/booking?service=bridal",
+      "/booking?service=engagement",
+      "/booking?service=party",
+      "/booking?service=reception",
+      "/booking?service=hd",
+      "/booking?service=airbrush",
+      "/booking?service=hairstyling",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "https://www.instagram.com/monia_makeupartist/",
+      "mailto:moniathaur285@gmail.com",
+      "/credits",
+      "/privacy",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "/booking"
+    ],
+    "emptyLinks": 0,
+    "unnamedButtons": 0,
+    "seo": {
+      "description": "Request a makeup appointment. Choose your service, date and time, and Monia confirms availability personally.",
+      "ogTitle": "Book Appointment | Monia Makeup Artist",
+      "ogImage": "http://localhost:4180/og-cover.jpg",
+      "canonical": "http://localhost:4180/booking",
+      "lang": "en",
+      "jsonld": 1,
+      "robots": "index, follow"
+    },
+    "landmarks": {
+      "main": 1,
+      "nav": 2,
+      "header": 1,
+      "footer": 1
+    },
+    "headingSkips": 0,
+    "axe": {
+      "violations": [],
+      "needsReview": [
+        {
+          "id": "color-contrast",
+          "nodes": 8
+        }
+      ]
+    },
+    "watch": {
+      "console": [
+        "warning: No `HydrateFallback` element provided to render during initial hydration"
+      ],
+      "pageErrors": [],
+      "failed": [],
+      "badResponses": []
+    }
+  },
+  {
+    "width": 375,
+    "route": "/contact",
+    "status": 200,
+    "title": "Contact | Monia Makeup Artist",
+    "h1": [
+      "Get in touch"
+    ],
+    "horizontalOverflow": false,
+    "overflowing": [
+      "div.absolute inset-0 -22→398",
+      "div.h-full w-full -22→398",
+      "picture. -22→398",
+      "img.h-full w-full object-cover transition-op -22→398"
+    ],
+    "images": 1,
+    "brokenImages": [],
+    "missingAlt": 0,
+    "blurry": [],
+    "smallTargets": [],
+    "links": [
+      "#main",
+      "/",
+      "/",
+      "/about",
+      "/services",
+      "/portfolio",
+      "/faq",
+      "/contact",
+      "tel:+919780176249",
+      "/booking",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "https://www.instagram.com/monia_makeupartist/",
+      "mailto:moniathaur285@gmail.com",
+      "/booking",
+      "/",
+      "/",
+      "/about",
+      "/services",
+      "/portfolio",
+      "/faq",
+      "/contact",
+      "/booking",
+      "/booking?service=bridal",
+      "/booking?service=engagement",
+      "/booking?service=party",
+      "/booking?service=reception",
+      "/booking?service=hd",
+      "/booking?service=airbrush",
+      "/booking?service=hairstyling",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "https://www.instagram.com/monia_makeupartist/",
+      "mailto:moniathaur285@gmail.com",
+      "/credits",
+      "/privacy",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "/booking"
+    ],
+    "emptyLinks": 0,
+    "unnamedButtons": 0,
+    "seo": {
+      "description": "Call, WhatsApp, email or send a message to enquire about makeup services.",
+      "ogTitle": "Contact | Monia Makeup Artist",
+      "ogImage": "http://localhost:4180/og-cover.jpg",
+      "canonical": "http://localhost:4180/contact",
+      "lang": "en",
+      "jsonld": 1,
+      "robots": "index, follow"
+    },
+    "landmarks": {
+      "main": 1,
+      "nav": 2,
+      "header": 1,
+      "footer": 1
+    },
+    "headingSkips": 0,
+    "axe": {
+      "violations": [],
+      "needsReview": [
+        {
+          "id": "color-contrast",
+          "nodes": 5
+        }
+      ]
+    },
+    "watch": {
+      "console": [
+        "warning: No `HydrateFallback` element provided to render during initial hydration"
+      ],
+      "pageErrors": [],
+      "failed": [],
+      "badResponses": []
+    }
+  },
+  {
+    "width": 375,
+    "route": "/faq",
+    "status": 200,
+    "title": "FAQ | Monia Makeup Artist",
+    "h1": [
+      "Frequently asked questions"
+    ],
+    "horizontalOverflow": false,
+    "overflowing": [],
+    "images": 0,
+    "brokenImages": [],
+    "missingAlt": 0,
+    "blurry": [],
+    "smallTargets": [],
+    "links": [
+      "#main",
+      "/",
+      "/",
+      "/about",
+      "/services",
+      "/portfolio",
+      "/faq",
+      "/contact",
+      "tel:+919780176249",
+      "/booking",
+      "/contact",
+      "/",
+      "/",
+      "/about",
+      "/services",
+      "/portfolio",
+      "/faq",
+      "/contact",
+      "/booking",
+      "/booking?service=bridal",
+      "/booking?service=engagement",
+      "/booking?service=party",
+      "/booking?service=reception",
+      "/booking?service=hd",
+      "/booking?service=airbrush",
+      "/booking?service=hairstyling",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "https://www.instagram.com/monia_makeupartist/",
+      "mailto:moniathaur285@gmail.com",
+      "/credits",
+      "/privacy",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "/booking"
+    ],
+    "emptyLinks": 0,
+    "unnamedButtons": 0,
+    "seo": {
+      "description": "Answers to common questions about booking, pricing and preparing for your makeup appointment.",
+      "ogTitle": "FAQ | Monia Makeup Artist",
+      "ogImage": "http://localhost:4180/og-cover.jpg",
+      "canonical": "http://localhost:4180/faq",
+      "lang": "en",
+      "jsonld": 1,
+      "robots": "index, follow"
+    },
+    "landmarks": {
+      "main": 1,
+      "nav": 2,
+      "header": 1,
+      "footer": 1
+    },
+    "headingSkips": 0,
+    "axe": {
+      "violations": [],
+      "needsReview": [
+        {
+          "id": "color-contrast",
+          "nodes": 3
+        }
+      ]
+    },
+    "watch": {
+      "console": [
+        "warning: No `HydrateFallback` element provided to render during initial hydration"
+      ],
+      "pageErrors": [],
+      "failed": [],
+      "badResponses": []
+    }
+  },
+  {
+    "width": 375,
+    "route": "/privacy",
+    "status": 200,
+    "title": "Privacy Policy | Monia Makeup Artist",
+    "h1": [
+      "Privacy Policy"
+    ],
+    "horizontalOverflow": false,
+    "overflowing": [],
+    "images": 0,
+    "brokenImages": [],
+    "missingAlt": 0,
+    "blurry": [],
+    "smallTargets": [],
+    "links": [
+      "#main",
+      "/",
+      "/",
+      "/about",
+      "/services",
+      "/portfolio",
+      "/faq",
+      "/contact",
+      "tel:+919780176249",
+      "/booking",
+      "/",
+      "/",
+      "/about",
+      "/services",
+      "/portfolio",
+      "/faq",
+      "/contact",
+      "/booking",
+      "/booking?service=bridal",
+      "/booking?service=engagement",
+      "/booking?service=party",
+      "/booking?service=reception",
+      "/booking?service=hd",
+      "/booking?service=airbrush",
+      "/booking?service=hairstyling",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "https://www.instagram.com/monia_makeupartist/",
+      "mailto:moniathaur285@gmail.com",
+      "/credits",
+      "/privacy",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "/booking"
+    ],
+    "emptyLinks": 0,
+    "unnamedButtons": 0,
+    "seo": {
+      "description": "How your details are used when you enquire or request an appointment.",
+      "ogTitle": "Privacy Policy | Monia Makeup Artist",
+      "ogImage": "http://localhost:4180/og-cover.jpg",
+      "canonical": "http://localhost:4180/privacy",
+      "lang": "en",
+      "jsonld": 1,
+      "robots": "index, follow"
+    },
+    "landmarks": {
+      "main": 1,
+      "nav": 2,
+      "header": 1,
+      "footer": 1
+    },
+    "headingSkips": 0,
+    "axe": {
+      "violations": [],
+      "needsReview": [
+        {
+          "id": "color-contrast",
+          "nodes": 2
+        }
+      ]
+    },
+    "watch": {
+      "console": [
+        "warning: No `HydrateFallback` element provided to render during initial hydration"
+      ],
+      "pageErrors": [],
+      "failed": [],
+      "badResponses": []
+    }
+  },
+  {
+    "width": 375,
+    "route": "/credits",
+    "status": 200,
+    "title": "Image credits | Monia Makeup Artist",
+    "h1": [
+      "Image credits"
+    ],
+    "horizontalOverflow": false,
+    "overflowing": [],
+    "images": 20,
+    "brokenImages": [],
+    "missingAlt": 0,
+    "blurry": [],
+    "smallTargets": [
+      "a \"The Artist Studio\" 94x20",
+      "a \"Alok Verma\" 66x20",
+      "a \"gurpreet singh\" 84x20",
+      "a \"SKG Photography\" 101x20",
+      "a \"Harsh Gupta\" 73x20",
+      "a \"gurpreet singh\" 84x20"
+    ],
+    "links": [
+      "#main",
+      "/",
+      "/",
+      "/about",
+      "/services",
+      "/portfolio",
+      "/faq",
+      "/contact",
+      "tel:+919780176249",
+      "/booking",
+      "https://unsplash.com",
+      "https://unsplash.com/license",
+      "https://unsplash.com/photos/oeKiBmplBtU",
+      "https://unsplash.com/photos/ohENjR9w0bk",
+      "https://unsplash.com/photos/4raRmmjLD80",
+      "https://unsplash.com/photos/zW7hVlt6Oa0",
+      "https://unsplash.com/photos/2DZmm6QKFQE",
+      "https://unsplash.com/photos/N9hRh86R4T0",
+      "https://unsplash.com/photos/fKZSH1fQIw8",
+      "https://unsplash.com/photos/Uv0BoKKdxos",
+      "https://unsplash.com/photos/KxHcyNOIO_M",
+      "https://unsplash.com/photos/Xqa_NWl4xEY",
+      "https://unsplash.com/photos/VLJV46hPLSM",
+      "https://unsplash.com/photos/NNScqi_QYYU",
+      "https://unsplash.com/photos/mYgdvfL9uDo",
+      "https://unsplash.com/photos/zAs25s0ve6E",
+      "https://unsplash.com/photos/24x4t3pFvUk",
+      "https://unsplash.com/photos/sYIqGW3hufI",
+      "https://unsplash.com/photos/YL4xphQzZrw",
+      "https://unsplash.com/photos/GCACVlOo2g8",
+      "https://unsplash.com/photos/n42VxNU5288",
+      "https://unsplash.com/photos/S08VfhoKhQI",
+      "/",
+      "/",
+      "/about",
+      "/services",
+      "/portfolio",
+      "/faq",
+      "/contact",
+      "/booking",
+      "/booking?service=bridal",
+      "/booking?service=engagement",
+      "/booking?service=party",
+      "/booking?service=reception",
+      "/booking?service=hd",
+      "/booking?service=airbrush",
+      "/booking?service=hairstyling",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "https://www.instagram.com/monia_makeupartist/",
+      "mailto:moniathaur285@gmail.com",
+      "/credits",
+      "/privacy",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "/booking"
+    ],
+    "emptyLinks": 0,
+    "unnamedButtons": 0,
+    "seo": {
+      "description": "Credits for the demonstration photography used on this website.",
+      "ogTitle": "Image credits | Monia Makeup Artist",
+      "ogImage": "http://localhost:4180/og-cover.jpg",
+      "canonical": "http://localhost:4180/credits",
+      "lang": "en",
+      "jsonld": 1,
+      "robots": "index, follow"
+    },
+    "landmarks": {
+      "main": 1,
+      "nav": 2,
+      "header": 1,
+      "footer": 1
+    },
+    "headingSkips": 0,
+    "axe": {
+      "violations": [],
+      "needsReview": [
+        {
+          "id": "color-contrast",
+          "nodes": 2
+        }
+      ]
+    },
+    "watch": {
+      "console": [
+        "warning: No `HydrateFallback` element provided to render during initial hydration"
+      ],
+      "pageErrors": [],
+      "failed": [],
+      "badResponses": []
+    }
+  },
+  {
+    "width": 375,
+    "route": "/this-page-does-not-exist",
+    "status": 200,
+    "title": "Page not found | Monia Makeup Artist",
+    "h1": [
+      "This page can’t be found"
+    ],
+    "horizontalOverflow": false,
+    "overflowing": [],
+    "images": 0,
+    "brokenImages": [],
+    "missingAlt": 0,
+    "blurry": [],
+    "smallTargets": [],
+    "links": [
+      "#main",
+      "/",
+      "/",
+      "/about",
+      "/services",
+      "/portfolio",
+      "/faq",
+      "/contact",
+      "tel:+919780176249",
+      "/booking",
+      "/",
+      "/",
+      "/",
+      "/about",
+      "/services",
+      "/portfolio",
+      "/faq",
+      "/contact",
+      "/booking",
+      "/booking?service=bridal",
+      "/booking?service=engagement",
+      "/booking?service=party",
+      "/booking?service=reception",
+      "/booking?service=hd",
+      "/booking?service=airbrush",
+      "/booking?service=hairstyling",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "https://www.instagram.com/monia_makeupartist/",
+      "mailto:moniathaur285@gmail.com",
+      "/credits",
+      "/privacy",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "/booking"
+    ],
+    "emptyLinks": 0,
+    "unnamedButtons": 0,
+    "seo": {
+      "description": "Bridal and occasion makeup artistry by Monia.",
+      "ogTitle": "Page not found | Monia Makeup Artist",
+      "ogImage": "http://localhost:4180/og-cover.jpg",
+      "canonical": "http://localhost:4180/this-page-does-not-exist",
+      "lang": "en",
+      "jsonld": 1,
+      "robots": "noindex, nofollow"
+    },
+    "landmarks": {
+      "main": 1,
+      "nav": 2,
+      "header": 1,
+      "footer": 1
+    },
+    "headingSkips": 0,
+    "axe": {
+      "violations": [],
+      "needsReview": []
+    },
+    "watch": {
+      "console": [
+        "warning: No `HydrateFallback` element provided to render during initial hydration"
+      ],
+      "pageErrors": [],
+      "failed": [],
+      "badResponses": []
+    }
+  },
+  {
+    "width": 390,
+    "route": "/",
+    "status": 200,
+    "title": "Monia Makeup Artist | Beauty, composed.",
+    "h1": [
+      "Beauty, composed."
+    ],
+    "horizontalOverflow": false,
+    "overflowing": [
+      "div.h-full w-full -26→416",
+      "picture. -26→416",
+      "img.h-full w-full object-cover transition-op -26→416"
+    ],
+    "images": 21,
+    "brokenImages": [],
+    "missingAlt": 0,
+    "blurry": [],
+    "smallTargets": [],
+    "links": [
+      "#main",
+      "/",
+      "/",
+      "/about",
+      "/services",
+      "/portfolio",
+      "/faq",
+      "/contact",
+      "tel:+919780176249",
+      "/booking",
+      "/booking",
+      "/portfolio",
+      "/credits",
+      "/booking?service=bridal",
+      "/booking?service=engagement",
+      "/booking?service=party",
+      "/booking?service=reception",
+      "/services",
+      "/portfolio",
+      "/portfolio",
+      "/portfolio",
+      "/portfolio",
+      "/portfolio",
+      "/portfolio",
+      "/portfolio",
+      "/about",
+      "/about",
+      "https://www.instagram.com/monia_makeupartist/",
+      "https://www.instagram.com/monia_makeupartist/",
+      "https://www.instagram.com/monia_makeupartist/",
+      "https://www.instagram.com/monia_makeupartist/",
+      "https://www.instagram.com/monia_makeupartist/",
+      "https://www.instagram.com/monia_makeupartist/",
+      "https://www.instagram.com/monia_makeupartist/",
+      "https://www.instagram.com/monia_makeupartist/",
+      "/booking",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "https://www.instagram.com/monia_makeupartist/",
+      "/",
+      "/",
+      "/about",
+      "/services",
+      "/portfolio",
+      "/faq",
+      "/contact",
+      "/booking",
+      "/booking?service=bridal",
+      "/booking?service=engagement",
+      "/booking?service=party",
+      "/booking?service=reception",
+      "/booking?service=hd",
+      "/booking?service=airbrush",
+      "/booking?service=hairstyling",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "https://www.instagram.com/monia_makeupartist/",
+      "mailto:moniathaur285@gmail.com",
+      "/credits",
+      "/privacy",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "/booking"
+    ],
+    "emptyLinks": 0,
+    "unnamedButtons": 0,
+    "seo": {
+      "description": "Bridal and occasion makeup artistry by Monia.",
+      "ogTitle": "Monia Makeup Artist | Beauty, composed.",
+      "ogImage": "http://localhost:4180/og-cover.jpg",
+      "canonical": "http://localhost:4180/",
+      "lang": "en",
+      "jsonld": 1,
+      "robots": "index, follow"
+    },
+    "landmarks": {
+      "main": 1,
+      "nav": 2,
+      "header": 1,
+      "footer": 1
+    },
+    "headingSkips": 0,
+    "axe": {
+      "violations": [],
+      "needsReview": [
+        {
+          "id": "color-contrast",
+          "nodes": 41
+        }
+      ]
+    },
+    "watch": {
+      "console": [],
+      "pageErrors": [],
+      "failed": [],
+      "badResponses": []
+    }
+  },
+  {
+    "width": 390,
+    "route": "/about",
+    "status": 200,
+    "title": "About | Monia Makeup Artist",
+    "h1": [
+      "Meet Monia"
+    ],
+    "horizontalOverflow": false,
+    "overflowing": [
+      "div.absolute inset-0 -23→413",
+      "div.h-full w-full -23→413",
+      "picture. -23→413",
+      "img.h-full w-full object-cover transition-op -23→413",
+      "div.h-full w-full -26→416"
+    ],
+    "images": 3,
+    "brokenImages": [],
+    "missingAlt": 0,
+    "blurry": [],
+    "smallTargets": [],
+    "links": [
+      "#main",
+      "/",
+      "/",
+      "/about",
+      "/services",
+      "/portfolio",
+      "/faq",
+      "/contact",
+      "tel:+919780176249",
+      "/booking",
+      "/booking",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "https://www.instagram.com/monia_makeupartist/",
+      "/",
+      "/",
+      "/about",
+      "/services",
+      "/portfolio",
+      "/faq",
+      "/contact",
+      "/booking",
+      "/booking?service=bridal",
+      "/booking?service=engagement",
+      "/booking?service=party",
+      "/booking?service=reception",
+      "/booking?service=hd",
+      "/booking?service=airbrush",
+      "/booking?service=hairstyling",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "https://www.instagram.com/monia_makeupartist/",
+      "mailto:moniathaur285@gmail.com",
+      "/credits",
+      "/privacy",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "/booking"
+    ],
+    "emptyLinks": 0,
+    "unnamedButtons": 0,
+    "seo": {
+      "description": "Meet Monia, a makeup artist for brides and special occasions.",
+      "ogTitle": "About | Monia Makeup Artist",
+      "ogImage": "http://localhost:4180/og-cover.jpg",
+      "canonical": "http://localhost:4180/about",
+      "lang": "en",
+      "jsonld": 1,
+      "robots": "index, follow"
+    },
+    "landmarks": {
+      "main": 1,
+      "nav": 2,
+      "header": 1,
+      "footer": 1
+    },
+    "headingSkips": 0,
+    "axe": {
+      "violations": [],
+      "needsReview": [
+        {
+          "id": "color-contrast",
+          "nodes": 18
+        }
+      ]
+    },
+    "watch": {
+      "console": [
+        "warning: No `HydrateFallback` element provided to render during initial hydration"
+      ],
+      "pageErrors": [],
+      "failed": [],
+      "badResponses": []
+    }
+  },
+  {
+    "width": 390,
+    "route": "/services",
+    "status": 200,
+    "title": "Services | Monia Makeup Artist",
+    "h1": [
+      "Makeup & hair"
+    ],
+    "horizontalOverflow": false,
+    "overflowing": [
+      "div.h-full w-full -21→411",
+      "picture. -21→411",
+      "img.h-full w-full object-cover transition-op -21→411",
+      "div.h-full w-full -21→411",
+      "picture. -21→411"
+    ],
+    "images": 7,
+    "brokenImages": [],
+    "missingAlt": 0,
+    "blurry": [],
+    "smallTargets": [],
+    "links": [
+      "#main",
+      "/",
+      "/",
+      "/about",
+      "/services",
+      "/portfolio",
+      "/faq",
+      "/contact",
+      "tel:+919780176249",
+      "/booking",
+      "/booking?service=bridal",
+      "/booking?service=engagement",
+      "/booking?service=party",
+      "/booking?service=reception",
+      "/booking?service=hd",
+      "/booking?service=airbrush",
+      "/booking?service=hairstyling",
+      "/booking",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "https://www.instagram.com/monia_makeupartist/",
+      "/",
+      "/",
+      "/about",
+      "/services",
+      "/portfolio",
+      "/faq",
+      "/contact",
+      "/booking",
+      "/booking?service=bridal",
+      "/booking?service=engagement",
+      "/booking?service=party",
+      "/booking?service=reception",
+      "/booking?service=hd",
+      "/booking?service=airbrush",
+      "/booking?service=hairstyling",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "https://www.instagram.com/monia_makeupartist/",
+      "mailto:moniathaur285@gmail.com",
+      "/credits",
+      "/privacy",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "/booking"
+    ],
+    "emptyLinks": 0,
+    "unnamedButtons": 0,
+    "seo": {
+      "description": "Bridal, engagement, party, reception, HD and airbrush makeup and hairstyling. Send a request for a personal quote.",
+      "ogTitle": "Services | Monia Makeup Artist",
+      "ogImage": "http://localhost:4180/og-cover.jpg",
+      "canonical": "http://localhost:4180/services",
+      "lang": "en",
+      "jsonld": 1,
+      "robots": "index, follow"
+    },
+    "landmarks": {
+      "main": 1,
+      "nav": 2,
+      "header": 1,
+      "footer": 1
+    },
+    "headingSkips": 0,
+    "axe": {
+      "violations": [],
+      "needsReview": [
+        {
+          "id": "color-contrast",
+          "nodes": 17
+        }
+      ]
+    },
+    "watch": {
+      "console": [
+        "warning: No `HydrateFallback` element provided to render during initial hydration"
+      ],
+      "pageErrors": [],
+      "failed": [],
+      "badResponses": []
+    }
+  },
+  {
+    "width": 390,
+    "route": "/portfolio",
+    "status": 200,
+    "title": "Portfolio | Monia Makeup Artist",
+    "h1": [
+      "Selected work"
+    ],
+    "horizontalOverflow": false,
+    "overflowing": [],
+    "images": 18,
+    "brokenImages": [],
+    "missingAlt": 0,
+    "blurry": [],
+    "smallTargets": [],
+    "links": [
+      "#main",
+      "/",
+      "/",
+      "/about",
+      "/services",
+      "/portfolio",
+      "/faq",
+      "/contact",
+      "tel:+919780176249",
+      "/booking",
+      "/credits",
+      "/booking",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "https://www.instagram.com/monia_makeupartist/",
+      "/",
+      "/",
+      "/about",
+      "/services",
+      "/portfolio",
+      "/faq",
+      "/contact",
+      "/booking",
+      "/booking?service=bridal",
+      "/booking?service=engagement",
+      "/booking?service=party",
+      "/booking?service=reception",
+      "/booking?service=hd",
+      "/booking?service=airbrush",
+      "/booking?service=hairstyling",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "https://www.instagram.com/monia_makeupartist/",
+      "mailto:moniathaur285@gmail.com",
+      "/credits",
+      "/privacy",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "/booking"
+    ],
+    "emptyLinks": 0,
+    "unnamedButtons": 0,
+    "seo": {
+      "description": "A selection of bridal and occasion makeup looks.",
+      "ogTitle": "Portfolio | Monia Makeup Artist",
+      "ogImage": "http://localhost:4180/og-cover.jpg",
+      "canonical": "http://localhost:4180/portfolio",
+      "lang": "en",
+      "jsonld": 1,
+      "robots": "index, follow"
+    },
+    "landmarks": {
+      "main": 1,
+      "nav": 2,
+      "header": 1,
+      "footer": 1
+    },
+    "headingSkips": 0,
+    "axe": {
+      "violations": [],
+      "needsReview": [
+        {
+          "id": "color-contrast",
+          "nodes": 31
+        }
+      ]
+    },
+    "watch": {
+      "console": [
+        "warning: No `HydrateFallback` element provided to render during initial hydration"
+      ],
+      "pageErrors": [],
+      "failed": [],
+      "badResponses": []
+    }
+  },
+  {
+    "width": 390,
+    "route": "/booking",
+    "status": 200,
+    "title": "Book Appointment | Monia Makeup Artist",
+    "h1": [
+      "Book your appointment"
+    ],
+    "horizontalOverflow": false,
+    "overflowing": [
+      "div.absolute inset-0 -23→413",
+      "div.h-full w-full -23→413",
+      "picture. -23→413",
+      "img.h-full w-full object-cover transition-op -23→413"
+    ],
+    "images": 1,
+    "brokenImages": [],
+    "missingAlt": 0,
+    "blurry": [],
+    "smallTargets": [],
+    "links": [
+      "#main",
+      "/",
+      "/",
+      "/about",
+      "/services",
+      "/portfolio",
+      "/faq",
+      "/contact",
+      "tel:+919780176249",
+      "/booking",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup.%20Is%20that%20date%20available%3F%20My%20name%20is%20%5Bname%5D.",
+      "/privacy",
+      "/",
+      "/",
+      "/about",
+      "/services",
+      "/portfolio",
+      "/faq",
+      "/contact",
+      "/booking",
+      "/booking?service=bridal",
+      "/booking?service=engagement",
+      "/booking?service=party",
+      "/booking?service=reception",
+      "/booking?service=hd",
+      "/booking?service=airbrush",
+      "/booking?service=hairstyling",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "https://www.instagram.com/monia_makeupartist/",
+      "mailto:moniathaur285@gmail.com",
+      "/credits",
+      "/privacy",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "/booking"
+    ],
+    "emptyLinks": 0,
+    "unnamedButtons": 0,
+    "seo": {
+      "description": "Request a makeup appointment. Choose your service, date and time, and Monia confirms availability personally.",
+      "ogTitle": "Book Appointment | Monia Makeup Artist",
+      "ogImage": "http://localhost:4180/og-cover.jpg",
+      "canonical": "http://localhost:4180/booking",
+      "lang": "en",
+      "jsonld": 1,
+      "robots": "index, follow"
+    },
+    "landmarks": {
+      "main": 1,
+      "nav": 2,
+      "header": 1,
+      "footer": 1
+    },
+    "headingSkips": 0,
+    "axe": {
+      "violations": [],
+      "needsReview": [
+        {
+          "id": "color-contrast",
+          "nodes": 7
+        }
+      ]
+    },
+    "watch": {
+      "console": [
+        "warning: No `HydrateFallback` element provided to render during initial hydration"
+      ],
+      "pageErrors": [],
+      "failed": [],
+      "badResponses": []
+    }
+  },
+  {
+    "width": 390,
+    "route": "/contact",
+    "status": 200,
+    "title": "Contact | Monia Makeup Artist",
+    "h1": [
+      "Get in touch"
+    ],
+    "horizontalOverflow": false,
+    "overflowing": [
+      "div.absolute inset-0 -23→413",
+      "div.h-full w-full -23→413",
+      "picture. -23→413",
+      "img.h-full w-full object-cover transition-op -23→413"
+    ],
+    "images": 1,
+    "brokenImages": [],
+    "missingAlt": 0,
+    "blurry": [],
+    "smallTargets": [],
+    "links": [
+      "#main",
+      "/",
+      "/",
+      "/about",
+      "/services",
+      "/portfolio",
+      "/faq",
+      "/contact",
+      "tel:+919780176249",
+      "/booking",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "https://www.instagram.com/monia_makeupartist/",
+      "mailto:moniathaur285@gmail.com",
+      "/booking",
+      "/",
+      "/",
+      "/about",
+      "/services",
+      "/portfolio",
+      "/faq",
+      "/contact",
+      "/booking",
+      "/booking?service=bridal",
+      "/booking?service=engagement",
+      "/booking?service=party",
+      "/booking?service=reception",
+      "/booking?service=hd",
+      "/booking?service=airbrush",
+      "/booking?service=hairstyling",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "https://www.instagram.com/monia_makeupartist/",
+      "mailto:moniathaur285@gmail.com",
+      "/credits",
+      "/privacy",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "/booking"
+    ],
+    "emptyLinks": 0,
+    "unnamedButtons": 0,
+    "seo": {
+      "description": "Call, WhatsApp, email or send a message to enquire about makeup services.",
+      "ogTitle": "Contact | Monia Makeup Artist",
+      "ogImage": "http://localhost:4180/og-cover.jpg",
+      "canonical": "http://localhost:4180/contact",
+      "lang": "en",
+      "jsonld": 1,
+      "robots": "index, follow"
+    },
+    "landmarks": {
+      "main": 1,
+      "nav": 2,
+      "header": 1,
+      "footer": 1
+    },
+    "headingSkips": 0,
+    "axe": {
+      "violations": [],
+      "needsReview": [
+        {
+          "id": "color-contrast",
+          "nodes": 5
+        }
+      ]
+    },
+    "watch": {
+      "console": [
+        "warning: No `HydrateFallback` element provided to render during initial hydration"
+      ],
+      "pageErrors": [],
+      "failed": [],
+      "badResponses": []
+    }
+  },
+  {
+    "width": 390,
+    "route": "/faq",
+    "status": 200,
+    "title": "FAQ | Monia Makeup Artist",
+    "h1": [
+      "Frequently asked questions"
+    ],
+    "horizontalOverflow": false,
+    "overflowing": [],
+    "images": 0,
+    "brokenImages": [],
+    "missingAlt": 0,
+    "blurry": [],
+    "smallTargets": [],
+    "links": [
+      "#main",
+      "/",
+      "/",
+      "/about",
+      "/services",
+      "/portfolio",
+      "/faq",
+      "/contact",
+      "tel:+919780176249",
+      "/booking",
+      "/contact",
+      "/",
+      "/",
+      "/about",
+      "/services",
+      "/portfolio",
+      "/faq",
+      "/contact",
+      "/booking",
+      "/booking?service=bridal",
+      "/booking?service=engagement",
+      "/booking?service=party",
+      "/booking?service=reception",
+      "/booking?service=hd",
+      "/booking?service=airbrush",
+      "/booking?service=hairstyling",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "https://www.instagram.com/monia_makeupartist/",
+      "mailto:moniathaur285@gmail.com",
+      "/credits",
+      "/privacy",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "/booking"
+    ],
+    "emptyLinks": 0,
+    "unnamedButtons": 0,
+    "seo": {
+      "description": "Answers to common questions about booking, pricing and preparing for your makeup appointment.",
+      "ogTitle": "FAQ | Monia Makeup Artist",
+      "ogImage": "http://localhost:4180/og-cover.jpg",
+      "canonical": "http://localhost:4180/faq",
+      "lang": "en",
+      "jsonld": 1,
+      "robots": "index, follow"
+    },
+    "landmarks": {
+      "main": 1,
+      "nav": 2,
+      "header": 1,
+      "footer": 1
+    },
+    "headingSkips": 0,
+    "axe": {
+      "violations": [],
+      "needsReview": [
+        {
+          "id": "color-contrast",
+          "nodes": 3
+        }
+      ]
+    },
+    "watch": {
+      "console": [
+        "warning: No `HydrateFallback` element provided to render during initial hydration"
+      ],
+      "pageErrors": [],
+      "failed": [],
+      "badResponses": []
+    }
+  },
+  {
+    "width": 390,
+    "route": "/privacy",
+    "status": 200,
+    "title": "Privacy Policy | Monia Makeup Artist",
+    "h1": [
+      "Privacy Policy"
+    ],
+    "horizontalOverflow": false,
+    "overflowing": [],
+    "images": 0,
+    "brokenImages": [],
+    "missingAlt": 0,
+    "blurry": [],
+    "smallTargets": [],
+    "links": [
+      "#main",
+      "/",
+      "/",
+      "/about",
+      "/services",
+      "/portfolio",
+      "/faq",
+      "/contact",
+      "tel:+919780176249",
+      "/booking",
+      "/",
+      "/",
+      "/about",
+      "/services",
+      "/portfolio",
+      "/faq",
+      "/contact",
+      "/booking",
+      "/booking?service=bridal",
+      "/booking?service=engagement",
+      "/booking?service=party",
+      "/booking?service=reception",
+      "/booking?service=hd",
+      "/booking?service=airbrush",
+      "/booking?service=hairstyling",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "https://www.instagram.com/monia_makeupartist/",
+      "mailto:moniathaur285@gmail.com",
+      "/credits",
+      "/privacy",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "/booking"
+    ],
+    "emptyLinks": 0,
+    "unnamedButtons": 0,
+    "seo": {
+      "description": "How your details are used when you enquire or request an appointment.",
+      "ogTitle": "Privacy Policy | Monia Makeup Artist",
+      "ogImage": "http://localhost:4180/og-cover.jpg",
+      "canonical": "http://localhost:4180/privacy",
+      "lang": "en",
+      "jsonld": 1,
+      "robots": "index, follow"
+    },
+    "landmarks": {
+      "main": 1,
+      "nav": 2,
+      "header": 1,
+      "footer": 1
+    },
+    "headingSkips": 0,
+    "axe": {
+      "violations": [],
+      "needsReview": [
+        {
+          "id": "color-contrast",
+          "nodes": 2
+        }
+      ]
+    },
+    "watch": {
+      "console": [
+        "warning: No `HydrateFallback` element provided to render during initial hydration"
+      ],
+      "pageErrors": [],
+      "failed": [],
+      "badResponses": []
+    }
+  },
+  {
+    "width": 390,
+    "route": "/credits",
+    "status": 200,
+    "title": "Image credits | Monia Makeup Artist",
+    "h1": [
+      "Image credits"
+    ],
+    "horizontalOverflow": false,
+    "overflowing": [],
+    "images": 20,
+    "brokenImages": [],
+    "missingAlt": 0,
+    "blurry": [],
+    "smallTargets": [
+      "a \"The Artist Studio\" 94x20",
+      "a \"Alok Verma\" 66x20",
+      "a \"gurpreet singh\" 84x20",
+      "a \"SKG Photography\" 101x20",
+      "a \"Harsh Gupta\" 73x20",
+      "a \"gurpreet singh\" 84x20"
+    ],
+    "links": [
+      "#main",
+      "/",
+      "/",
+      "/about",
+      "/services",
+      "/portfolio",
+      "/faq",
+      "/contact",
+      "tel:+919780176249",
+      "/booking",
+      "https://unsplash.com",
+      "https://unsplash.com/license",
+      "https://unsplash.com/photos/oeKiBmplBtU",
+      "https://unsplash.com/photos/ohENjR9w0bk",
+      "https://unsplash.com/photos/4raRmmjLD80",
+      "https://unsplash.com/photos/zW7hVlt6Oa0",
+      "https://unsplash.com/photos/2DZmm6QKFQE",
+      "https://unsplash.com/photos/N9hRh86R4T0",
+      "https://unsplash.com/photos/fKZSH1fQIw8",
+      "https://unsplash.com/photos/Uv0BoKKdxos",
+      "https://unsplash.com/photos/KxHcyNOIO_M",
+      "https://unsplash.com/photos/Xqa_NWl4xEY",
+      "https://unsplash.com/photos/VLJV46hPLSM",
+      "https://unsplash.com/photos/NNScqi_QYYU",
+      "https://unsplash.com/photos/mYgdvfL9uDo",
+      "https://unsplash.com/photos/zAs25s0ve6E",
+      "https://unsplash.com/photos/24x4t3pFvUk",
+      "https://unsplash.com/photos/sYIqGW3hufI",
+      "https://unsplash.com/photos/YL4xphQzZrw",
+      "https://unsplash.com/photos/GCACVlOo2g8",
+      "https://unsplash.com/photos/n42VxNU5288",
+      "https://unsplash.com/photos/S08VfhoKhQI",
+      "/",
+      "/",
+      "/about",
+      "/services",
+      "/portfolio",
+      "/faq",
+      "/contact",
+      "/booking",
+      "/booking?service=bridal",
+      "/booking?service=engagement",
+      "/booking?service=party",
+      "/booking?service=reception",
+      "/booking?service=hd",
+      "/booking?service=airbrush",
+      "/booking?service=hairstyling",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "https://www.instagram.com/monia_makeupartist/",
+      "mailto:moniathaur285@gmail.com",
+      "/credits",
+      "/privacy",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "/booking"
+    ],
+    "emptyLinks": 0,
+    "unnamedButtons": 0,
+    "seo": {
+      "description": "Credits for the demonstration photography used on this website.",
+      "ogTitle": "Image credits | Monia Makeup Artist",
+      "ogImage": "http://localhost:4180/og-cover.jpg",
+      "canonical": "http://localhost:4180/credits",
+      "lang": "en",
+      "jsonld": 1,
+      "robots": "index, follow"
+    },
+    "landmarks": {
+      "main": 1,
+      "nav": 2,
+      "header": 1,
+      "footer": 1
+    },
+    "headingSkips": 0,
+    "axe": {
+      "violations": [],
+      "needsReview": [
+        {
+          "id": "color-contrast",
+          "nodes": 2
+        }
+      ]
+    },
+    "watch": {
+      "console": [
+        "warning: No `HydrateFallback` element provided to render during initial hydration"
+      ],
+      "pageErrors": [],
+      "failed": [],
+      "badResponses": []
+    }
+  },
+  {
+    "width": 390,
+    "route": "/this-page-does-not-exist",
+    "status": 200,
+    "title": "Page not found | Monia Makeup Artist",
+    "h1": [
+      "This page can’t be found"
+    ],
+    "horizontalOverflow": false,
+    "overflowing": [],
+    "images": 0,
+    "brokenImages": [],
+    "missingAlt": 0,
+    "blurry": [],
+    "smallTargets": [],
+    "links": [
+      "#main",
+      "/",
+      "/",
+      "/about",
+      "/services",
+      "/portfolio",
+      "/faq",
+      "/contact",
+      "tel:+919780176249",
+      "/booking",
+      "/",
+      "/",
+      "/",
+      "/about",
+      "/services",
+      "/portfolio",
+      "/faq",
+      "/contact",
+      "/booking",
+      "/booking?service=bridal",
+      "/booking?service=engagement",
+      "/booking?service=party",
+      "/booking?service=reception",
+      "/booking?service=hd",
+      "/booking?service=airbrush",
+      "/booking?service=hairstyling",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "https://www.instagram.com/monia_makeupartist/",
+      "mailto:moniathaur285@gmail.com",
+      "/credits",
+      "/privacy",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "/booking"
+    ],
+    "emptyLinks": 0,
+    "unnamedButtons": 0,
+    "seo": {
+      "description": "Bridal and occasion makeup artistry by Monia.",
+      "ogTitle": "Page not found | Monia Makeup Artist",
+      "ogImage": "http://localhost:4180/og-cover.jpg",
+      "canonical": "http://localhost:4180/this-page-does-not-exist",
+      "lang": "en",
+      "jsonld": 1,
+      "robots": "noindex, nofollow"
+    },
+    "landmarks": {
+      "main": 1,
+      "nav": 2,
+      "header": 1,
+      "footer": 1
+    },
+    "headingSkips": 0,
+    "axe": {
+      "violations": [],
+      "needsReview": []
+    },
+    "watch": {
+      "console": [
+        "warning: No `HydrateFallback` element provided to render during initial hydration"
+      ],
+      "pageErrors": [],
+      "failed": [],
+      "badResponses": []
+    }
+  },
+  {
+    "width": 768,
+    "route": "/",
+    "status": 200,
+    "title": "Monia Makeup Artist | Beauty, composed.",
+    "h1": [
+      "Beauty, composed."
+    ],
+    "horizontalOverflow": false,
+    "overflowing": [],
+    "images": 21,
+    "brokenImages": [],
+    "missingAlt": 0,
+    "blurry": [],
+    "smallTargets": [],
+    "links": [
+      "#main",
+      "/",
+      "/",
+      "/about",
+      "/services",
+      "/portfolio",
+      "/faq",
+      "/contact",
+      "tel:+919780176249",
+      "/booking",
+      "/booking",
+      "/portfolio",
+      "/credits",
+      "/booking?service=bridal",
+      "/booking?service=engagement",
+      "/booking?service=party",
+      "/booking?service=reception",
+      "/services",
+      "/portfolio",
+      "/portfolio",
+      "/portfolio",
+      "/portfolio",
+      "/portfolio",
+      "/portfolio",
+      "/portfolio",
+      "/about",
+      "/about",
+      "https://www.instagram.com/monia_makeupartist/",
+      "https://www.instagram.com/monia_makeupartist/",
+      "https://www.instagram.com/monia_makeupartist/",
+      "https://www.instagram.com/monia_makeupartist/",
+      "https://www.instagram.com/monia_makeupartist/",
+      "https://www.instagram.com/monia_makeupartist/",
+      "https://www.instagram.com/monia_makeupartist/",
+      "https://www.instagram.com/monia_makeupartist/",
+      "/booking",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "https://www.instagram.com/monia_makeupartist/",
+      "/",
+      "/",
+      "/about",
+      "/services",
+      "/portfolio",
+      "/faq",
+      "/contact",
+      "/booking",
+      "/booking?service=bridal",
+      "/booking?service=engagement",
+      "/booking?service=party",
+      "/booking?service=reception",
+      "/booking?service=hd",
+      "/booking?service=airbrush",
+      "/booking?service=hairstyling",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "https://www.instagram.com/monia_makeupartist/",
+      "mailto:moniathaur285@gmail.com",
+      "/credits",
+      "/privacy",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "/booking"
+    ],
+    "emptyLinks": 0,
+    "unnamedButtons": 0,
+    "seo": {
+      "description": "Bridal and occasion makeup artistry by Monia.",
+      "ogTitle": "Monia Makeup Artist | Beauty, composed.",
+      "ogImage": "http://localhost:4180/og-cover.jpg",
+      "canonical": "http://localhost:4180/",
+      "lang": "en",
+      "jsonld": 1,
+      "robots": "index, follow"
+    },
+    "landmarks": {
+      "main": 1,
+      "nav": 2,
+      "header": 1,
+      "footer": 1
+    },
+    "headingSkips": 0,
+    "axe": {
+      "violations": [],
+      "needsReview": [
+        {
+          "id": "color-contrast",
+          "nodes": 40
+        }
+      ]
+    },
+    "watch": {
+      "console": [],
+      "pageErrors": [],
+      "failed": [],
+      "badResponses": []
+    }
+  },
+  {
+    "width": 768,
+    "route": "/about",
+    "status": 200,
+    "title": "About | Monia Makeup Artist",
+    "h1": [
+      "Meet Monia"
+    ],
+    "horizontalOverflow": false,
+    "overflowing": [
+      "div.absolute inset-0 -46→814",
+      "div.h-full w-full -46→814",
+      "picture. -46→814",
+      "img.h-full w-full object-cover transition-op -46→814"
+    ],
+    "images": 3,
+    "brokenImages": [],
+    "missingAlt": 0,
+    "blurry": [],
+    "smallTargets": [],
+    "links": [
+      "#main",
+      "/",
+      "/",
+      "/about",
+      "/services",
+      "/portfolio",
+      "/faq",
+      "/contact",
+      "tel:+919780176249",
+      "/booking",
+      "/booking",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "https://www.instagram.com/monia_makeupartist/",
+      "/",
+      "/",
+      "/about",
+      "/services",
+      "/portfolio",
+      "/faq",
+      "/contact",
+      "/booking",
+      "/booking?service=bridal",
+      "/booking?service=engagement",
+      "/booking?service=party",
+      "/booking?service=reception",
+      "/booking?service=hd",
+      "/booking?service=airbrush",
+      "/booking?service=hairstyling",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "https://www.instagram.com/monia_makeupartist/",
+      "mailto:moniathaur285@gmail.com",
+      "/credits",
+      "/privacy",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "/booking"
+    ],
+    "emptyLinks": 0,
+    "unnamedButtons": 0,
+    "seo": {
+      "description": "Meet Monia, a makeup artist for brides and special occasions.",
+      "ogTitle": "About | Monia Makeup Artist",
+      "ogImage": "http://localhost:4180/og-cover.jpg",
+      "canonical": "http://localhost:4180/about",
+      "lang": "en",
+      "jsonld": 1,
+      "robots": "index, follow"
+    },
+    "landmarks": {
+      "main": 1,
+      "nav": 2,
+      "header": 1,
+      "footer": 1
+    },
+    "headingSkips": 0,
+    "axe": {
+      "violations": [],
+      "needsReview": [
+        {
+          "id": "color-contrast",
+          "nodes": 15
+        }
+      ]
+    },
+    "watch": {
+      "console": [
+        "warning: No `HydrateFallback` element provided to render during initial hydration"
+      ],
+      "pageErrors": [],
+      "failed": [],
+      "badResponses": []
+    }
+  },
+  {
+    "width": 768,
+    "route": "/services",
+    "status": 200,
+    "title": "Services | Monia Makeup Artist",
+    "h1": [
+      "Makeup & hair"
+    ],
+    "horizontalOverflow": false,
+    "overflowing": [],
+    "images": 7,
+    "brokenImages": [],
+    "missingAlt": 0,
+    "blurry": [],
+    "smallTargets": [],
+    "links": [
+      "#main",
+      "/",
+      "/",
+      "/about",
+      "/services",
+      "/portfolio",
+      "/faq",
+      "/contact",
+      "tel:+919780176249",
+      "/booking",
+      "/booking?service=bridal",
+      "/booking?service=engagement",
+      "/booking?service=party",
+      "/booking?service=reception",
+      "/booking?service=hd",
+      "/booking?service=airbrush",
+      "/booking?service=hairstyling",
+      "/booking",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "https://www.instagram.com/monia_makeupartist/",
+      "/",
+      "/",
+      "/about",
+      "/services",
+      "/portfolio",
+      "/faq",
+      "/contact",
+      "/booking",
+      "/booking?service=bridal",
+      "/booking?service=engagement",
+      "/booking?service=party",
+      "/booking?service=reception",
+      "/booking?service=hd",
+      "/booking?service=airbrush",
+      "/booking?service=hairstyling",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "https://www.instagram.com/monia_makeupartist/",
+      "mailto:moniathaur285@gmail.com",
+      "/credits",
+      "/privacy",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "/booking"
+    ],
+    "emptyLinks": 0,
+    "unnamedButtons": 0,
+    "seo": {
+      "description": "Bridal, engagement, party, reception, HD and airbrush makeup and hairstyling. Send a request for a personal quote.",
+      "ogTitle": "Services | Monia Makeup Artist",
+      "ogImage": "http://localhost:4180/og-cover.jpg",
+      "canonical": "http://localhost:4180/services",
+      "lang": "en",
+      "jsonld": 1,
+      "robots": "index, follow"
+    },
+    "landmarks": {
+      "main": 1,
+      "nav": 2,
+      "header": 1,
+      "footer": 1
+    },
+    "headingSkips": 0,
+    "axe": {
+      "violations": [],
+      "needsReview": [
+        {
+          "id": "color-contrast",
+          "nodes": 9
+        }
+      ]
+    },
+    "watch": {
+      "console": [
+        "warning: No `HydrateFallback` element provided to render during initial hydration"
+      ],
+      "pageErrors": [],
+      "failed": [],
+      "badResponses": []
+    }
+  },
+  {
+    "width": 768,
+    "route": "/portfolio",
+    "status": 200,
+    "title": "Portfolio | Monia Makeup Artist",
+    "h1": [
+      "Selected work"
+    ],
+    "horizontalOverflow": false,
+    "overflowing": [],
+    "images": 18,
+    "brokenImages": [],
+    "missingAlt": 0,
+    "blurry": [],
+    "smallTargets": [],
+    "links": [
+      "#main",
+      "/",
+      "/",
+      "/about",
+      "/services",
+      "/portfolio",
+      "/faq",
+      "/contact",
+      "tel:+919780176249",
+      "/booking",
+      "/credits",
+      "/booking",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "https://www.instagram.com/monia_makeupartist/",
+      "/",
+      "/",
+      "/about",
+      "/services",
+      "/portfolio",
+      "/faq",
+      "/contact",
+      "/booking",
+      "/booking?service=bridal",
+      "/booking?service=engagement",
+      "/booking?service=party",
+      "/booking?service=reception",
+      "/booking?service=hd",
+      "/booking?service=airbrush",
+      "/booking?service=hairstyling",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "https://www.instagram.com/monia_makeupartist/",
+      "mailto:moniathaur285@gmail.com",
+      "/credits",
+      "/privacy",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "/booking"
+    ],
+    "emptyLinks": 0,
+    "unnamedButtons": 0,
+    "seo": {
+      "description": "A selection of bridal and occasion makeup looks.",
+      "ogTitle": "Portfolio | Monia Makeup Artist",
+      "ogImage": "http://localhost:4180/og-cover.jpg",
+      "canonical": "http://localhost:4180/portfolio",
+      "lang": "en",
+      "jsonld": 1,
+      "robots": "index, follow"
+    },
+    "landmarks": {
+      "main": 1,
+      "nav": 2,
+      "header": 1,
+      "footer": 1
+    },
+    "headingSkips": 0,
+    "axe": {
+      "violations": [],
+      "needsReview": [
+        {
+          "id": "color-contrast",
+          "nodes": 28
+        }
+      ]
+    },
+    "watch": {
+      "console": [
+        "warning: No `HydrateFallback` element provided to render during initial hydration"
+      ],
+      "pageErrors": [],
+      "failed": [],
+      "badResponses": []
+    }
+  },
+  {
+    "width": 768,
+    "route": "/booking",
+    "status": 200,
+    "title": "Book Appointment | Monia Makeup Artist",
+    "h1": [
+      "Book your appointment"
+    ],
+    "horizontalOverflow": false,
+    "overflowing": [
+      "div.absolute inset-0 -46→814",
+      "div.h-full w-full -46→814",
+      "picture. -46→814",
+      "img.h-full w-full object-cover transition-op -46→814"
+    ],
+    "images": 1,
+    "brokenImages": [],
+    "missingAlt": 0,
+    "blurry": [],
+    "smallTargets": [],
+    "links": [
+      "#main",
+      "/",
+      "/",
+      "/about",
+      "/services",
+      "/portfolio",
+      "/faq",
+      "/contact",
+      "tel:+919780176249",
+      "/booking",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup.%20Is%20that%20date%20available%3F%20My%20name%20is%20%5Bname%5D.",
+      "/privacy",
+      "/",
+      "/",
+      "/about",
+      "/services",
+      "/portfolio",
+      "/faq",
+      "/contact",
+      "/booking",
+      "/booking?service=bridal",
+      "/booking?service=engagement",
+      "/booking?service=party",
+      "/booking?service=reception",
+      "/booking?service=hd",
+      "/booking?service=airbrush",
+      "/booking?service=hairstyling",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "https://www.instagram.com/monia_makeupartist/",
+      "mailto:moniathaur285@gmail.com",
+      "/credits",
+      "/privacy",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "/booking"
+    ],
+    "emptyLinks": 0,
+    "unnamedButtons": 0,
+    "seo": {
+      "description": "Request a makeup appointment. Choose your service, date and time, and Monia confirms availability personally.",
+      "ogTitle": "Book Appointment | Monia Makeup Artist",
+      "ogImage": "http://localhost:4180/og-cover.jpg",
+      "canonical": "http://localhost:4180/booking",
+      "lang": "en",
+      "jsonld": 1,
+      "robots": "index, follow"
+    },
+    "landmarks": {
+      "main": 1,
+      "nav": 2,
+      "header": 1,
+      "footer": 1
+    },
+    "headingSkips": 0,
+    "axe": {
+      "violations": [],
+      "needsReview": [
+        {
+          "id": "color-contrast",
+          "nodes": 5
+        }
+      ]
+    },
+    "watch": {
+      "console": [
+        "warning: No `HydrateFallback` element provided to render during initial hydration"
+      ],
+      "pageErrors": [],
+      "failed": [],
+      "badResponses": []
+    }
+  },
+  {
+    "width": 768,
+    "route": "/contact",
+    "status": 200,
+    "title": "Contact | Monia Makeup Artist",
+    "h1": [
+      "Get in touch"
+    ],
+    "horizontalOverflow": false,
+    "overflowing": [
+      "div.absolute inset-0 -46→814",
+      "div.h-full w-full -46→814",
+      "picture. -46→814",
+      "img.h-full w-full object-cover transition-op -46→814"
+    ],
+    "images": 1,
+    "brokenImages": [],
+    "missingAlt": 0,
+    "blurry": [],
+    "smallTargets": [],
+    "links": [
+      "#main",
+      "/",
+      "/",
+      "/about",
+      "/services",
+      "/portfolio",
+      "/faq",
+      "/contact",
+      "tel:+919780176249",
+      "/booking",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "https://www.instagram.com/monia_makeupartist/",
+      "mailto:moniathaur285@gmail.com",
+      "/booking",
+      "/",
+      "/",
+      "/about",
+      "/services",
+      "/portfolio",
+      "/faq",
+      "/contact",
+      "/booking",
+      "/booking?service=bridal",
+      "/booking?service=engagement",
+      "/booking?service=party",
+      "/booking?service=reception",
+      "/booking?service=hd",
+      "/booking?service=airbrush",
+      "/booking?service=hairstyling",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "https://www.instagram.com/monia_makeupartist/",
+      "mailto:moniathaur285@gmail.com",
+      "/credits",
+      "/privacy",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "/booking"
+    ],
+    "emptyLinks": 0,
+    "unnamedButtons": 0,
+    "seo": {
+      "description": "Call, WhatsApp, email or send a message to enquire about makeup services.",
+      "ogTitle": "Contact | Monia Makeup Artist",
+      "ogImage": "http://localhost:4180/og-cover.jpg",
+      "canonical": "http://localhost:4180/contact",
+      "lang": "en",
+      "jsonld": 1,
+      "robots": "index, follow"
+    },
+    "landmarks": {
+      "main": 1,
+      "nav": 2,
+      "header": 1,
+      "footer": 1
+    },
+    "headingSkips": 0,
+    "axe": {
+      "violations": [],
+      "needsReview": [
+        {
+          "id": "color-contrast",
+          "nodes": 5
+        }
+      ]
+    },
+    "watch": {
+      "console": [
+        "warning: No `HydrateFallback` element provided to render during initial hydration"
+      ],
+      "pageErrors": [],
+      "failed": [],
+      "badResponses": []
+    }
+  },
+  {
+    "width": 768,
+    "route": "/faq",
+    "status": 200,
+    "title": "FAQ | Monia Makeup Artist",
+    "h1": [
+      "Frequently asked questions"
+    ],
+    "horizontalOverflow": false,
+    "overflowing": [],
+    "images": 0,
+    "brokenImages": [],
+    "missingAlt": 0,
+    "blurry": [],
+    "smallTargets": [],
+    "links": [
+      "#main",
+      "/",
+      "/",
+      "/about",
+      "/services",
+      "/portfolio",
+      "/faq",
+      "/contact",
+      "tel:+919780176249",
+      "/booking",
+      "/contact",
+      "/",
+      "/",
+      "/about",
+      "/services",
+      "/portfolio",
+      "/faq",
+      "/contact",
+      "/booking",
+      "/booking?service=bridal",
+      "/booking?service=engagement",
+      "/booking?service=party",
+      "/booking?service=reception",
+      "/booking?service=hd",
+      "/booking?service=airbrush",
+      "/booking?service=hairstyling",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "https://www.instagram.com/monia_makeupartist/",
+      "mailto:moniathaur285@gmail.com",
+      "/credits",
+      "/privacy",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "/booking"
+    ],
+    "emptyLinks": 0,
+    "unnamedButtons": 0,
+    "seo": {
+      "description": "Answers to common questions about booking, pricing and preparing for your makeup appointment.",
+      "ogTitle": "FAQ | Monia Makeup Artist",
+      "ogImage": "http://localhost:4180/og-cover.jpg",
+      "canonical": "http://localhost:4180/faq",
+      "lang": "en",
+      "jsonld": 1,
+      "robots": "index, follow"
+    },
+    "landmarks": {
+      "main": 1,
+      "nav": 2,
+      "header": 1,
+      "footer": 1
+    },
+    "headingSkips": 0,
+    "axe": {
+      "violations": [],
+      "needsReview": [
+        {
+          "id": "color-contrast",
+          "nodes": 1
+        }
+      ]
+    },
+    "watch": {
+      "console": [
+        "warning: No `HydrateFallback` element provided to render during initial hydration"
+      ],
+      "pageErrors": [],
+      "failed": [],
+      "badResponses": []
+    }
+  },
+  {
+    "width": 768,
+    "route": "/privacy",
+    "status": 200,
+    "title": "Privacy Policy | Monia Makeup Artist",
+    "h1": [
+      "Privacy Policy"
+    ],
+    "horizontalOverflow": false,
+    "overflowing": [],
+    "images": 0,
+    "brokenImages": [],
+    "missingAlt": 0,
+    "blurry": [],
+    "smallTargets": [],
+    "links": [
+      "#main",
+      "/",
+      "/",
+      "/about",
+      "/services",
+      "/portfolio",
+      "/faq",
+      "/contact",
+      "tel:+919780176249",
+      "/booking",
+      "/",
+      "/",
+      "/about",
+      "/services",
+      "/portfolio",
+      "/faq",
+      "/contact",
+      "/booking",
+      "/booking?service=bridal",
+      "/booking?service=engagement",
+      "/booking?service=party",
+      "/booking?service=reception",
+      "/booking?service=hd",
+      "/booking?service=airbrush",
+      "/booking?service=hairstyling",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "https://www.instagram.com/monia_makeupartist/",
+      "mailto:moniathaur285@gmail.com",
+      "/credits",
+      "/privacy",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "/booking"
+    ],
+    "emptyLinks": 0,
+    "unnamedButtons": 0,
+    "seo": {
+      "description": "How your details are used when you enquire or request an appointment.",
+      "ogTitle": "Privacy Policy | Monia Makeup Artist",
+      "ogImage": "http://localhost:4180/og-cover.jpg",
+      "canonical": "http://localhost:4180/privacy",
+      "lang": "en",
+      "jsonld": 1,
+      "robots": "index, follow"
+    },
+    "landmarks": {
+      "main": 1,
+      "nav": 2,
+      "header": 1,
+      "footer": 1
+    },
+    "headingSkips": 0,
+    "axe": {
+      "violations": [],
+      "needsReview": [
+        {
+          "id": "color-contrast",
+          "nodes": 1
+        }
+      ]
+    },
+    "watch": {
+      "console": [
+        "warning: No `HydrateFallback` element provided to render during initial hydration"
+      ],
+      "pageErrors": [],
+      "failed": [],
+      "badResponses": []
+    }
+  },
+  {
+    "width": 768,
+    "route": "/credits",
+    "status": 200,
+    "title": "Image credits | Monia Makeup Artist",
+    "h1": [
+      "Image credits"
+    ],
+    "horizontalOverflow": false,
+    "overflowing": [],
+    "images": 20,
+    "brokenImages": [],
+    "missingAlt": 0,
+    "blurry": [],
+    "smallTargets": [
+      "a \"The Artist Studio\" 94x20",
+      "a \"Alok Verma\" 66x20",
+      "a \"gurpreet singh\" 84x20",
+      "a \"SKG Photography\" 101x20",
+      "a \"Harsh Gupta\" 73x20",
+      "a \"gurpreet singh\" 84x20"
+    ],
+    "links": [
+      "#main",
+      "/",
+      "/",
+      "/about",
+      "/services",
+      "/portfolio",
+      "/faq",
+      "/contact",
+      "tel:+919780176249",
+      "/booking",
+      "https://unsplash.com",
+      "https://unsplash.com/license",
+      "https://unsplash.com/photos/oeKiBmplBtU",
+      "https://unsplash.com/photos/ohENjR9w0bk",
+      "https://unsplash.com/photos/4raRmmjLD80",
+      "https://unsplash.com/photos/zW7hVlt6Oa0",
+      "https://unsplash.com/photos/2DZmm6QKFQE",
+      "https://unsplash.com/photos/N9hRh86R4T0",
+      "https://unsplash.com/photos/fKZSH1fQIw8",
+      "https://unsplash.com/photos/Uv0BoKKdxos",
+      "https://unsplash.com/photos/KxHcyNOIO_M",
+      "https://unsplash.com/photos/Xqa_NWl4xEY",
+      "https://unsplash.com/photos/VLJV46hPLSM",
+      "https://unsplash.com/photos/NNScqi_QYYU",
+      "https://unsplash.com/photos/mYgdvfL9uDo",
+      "https://unsplash.com/photos/zAs25s0ve6E",
+      "https://unsplash.com/photos/24x4t3pFvUk",
+      "https://unsplash.com/photos/sYIqGW3hufI",
+      "https://unsplash.com/photos/YL4xphQzZrw",
+      "https://unsplash.com/photos/GCACVlOo2g8",
+      "https://unsplash.com/photos/n42VxNU5288",
+      "https://unsplash.com/photos/S08VfhoKhQI",
+      "/",
+      "/",
+      "/about",
+      "/services",
+      "/portfolio",
+      "/faq",
+      "/contact",
+      "/booking",
+      "/booking?service=bridal",
+      "/booking?service=engagement",
+      "/booking?service=party",
+      "/booking?service=reception",
+      "/booking?service=hd",
+      "/booking?service=airbrush",
+      "/booking?service=hairstyling",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "https://www.instagram.com/monia_makeupartist/",
+      "mailto:moniathaur285@gmail.com",
+      "/credits",
+      "/privacy",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "/booking"
+    ],
+    "emptyLinks": 0,
+    "unnamedButtons": 0,
+    "seo": {
+      "description": "Credits for the demonstration photography used on this website.",
+      "ogTitle": "Image credits | Monia Makeup Artist",
+      "ogImage": "http://localhost:4180/og-cover.jpg",
+      "canonical": "http://localhost:4180/credits",
+      "lang": "en",
+      "jsonld": 1,
+      "robots": "index, follow"
+    },
+    "landmarks": {
+      "main": 1,
+      "nav": 2,
+      "header": 1,
+      "footer": 1
+    },
+    "headingSkips": 0,
+    "axe": {
+      "violations": [],
+      "needsReview": [
+        {
+          "id": "color-contrast",
+          "nodes": 1
+        }
+      ]
+    },
+    "watch": {
+      "console": [
+        "warning: No `HydrateFallback` element provided to render during initial hydration"
+      ],
+      "pageErrors": [],
+      "failed": [],
+      "badResponses": []
+    }
+  },
+  {
+    "width": 768,
+    "route": "/this-page-does-not-exist",
+    "status": 200,
+    "title": "Page not found | Monia Makeup Artist",
+    "h1": [
+      "This page can’t be found"
+    ],
+    "horizontalOverflow": false,
+    "overflowing": [],
+    "images": 0,
+    "brokenImages": [],
+    "missingAlt": 0,
+    "blurry": [],
+    "smallTargets": [],
+    "links": [
+      "#main",
+      "/",
+      "/",
+      "/about",
+      "/services",
+      "/portfolio",
+      "/faq",
+      "/contact",
+      "tel:+919780176249",
+      "/booking",
+      "/",
+      "/",
+      "/",
+      "/about",
+      "/services",
+      "/portfolio",
+      "/faq",
+      "/contact",
+      "/booking",
+      "/booking?service=bridal",
+      "/booking?service=engagement",
+      "/booking?service=party",
+      "/booking?service=reception",
+      "/booking?service=hd",
+      "/booking?service=airbrush",
+      "/booking?service=hairstyling",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "https://www.instagram.com/monia_makeupartist/",
+      "mailto:moniathaur285@gmail.com",
+      "/credits",
+      "/privacy",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "/booking"
+    ],
+    "emptyLinks": 0,
+    "unnamedButtons": 0,
+    "seo": {
+      "description": "Bridal and occasion makeup artistry by Monia.",
+      "ogTitle": "Page not found | Monia Makeup Artist",
+      "ogImage": "http://localhost:4180/og-cover.jpg",
+      "canonical": "http://localhost:4180/this-page-does-not-exist",
+      "lang": "en",
+      "jsonld": 1,
+      "robots": "noindex, nofollow"
+    },
+    "landmarks": {
+      "main": 1,
+      "nav": 2,
+      "header": 1,
+      "footer": 1
+    },
+    "headingSkips": 0,
+    "axe": {
+      "violations": [],
+      "needsReview": []
+    },
+    "watch": {
+      "console": [
+        "warning: No `HydrateFallback` element provided to render during initial hydration"
+      ],
+      "pageErrors": [],
+      "failed": [],
+      "badResponses": []
+    }
+  },
+  {
+    "width": 1024,
+    "route": "/",
+    "status": 200,
+    "title": "Monia Makeup Artist | Beauty, composed.",
+    "h1": [
+      "Beauty, composed."
+    ],
+    "horizontalOverflow": false,
+    "overflowing": [],
+    "images": 21,
+    "brokenImages": [],
+    "missingAlt": 0,
+    "blurry": [],
+    "smallTargets": [
+      "a \"FAQ\" 31x32"
+    ],
+    "links": [
+      "#main",
+      "/",
+      "/",
+      "/about",
+      "/services",
+      "/portfolio",
+      "/faq",
+      "/contact",
+      "tel:+919780176249",
+      "/booking",
+      "/booking",
+      "/portfolio",
+      "/credits",
+      "/booking?service=bridal",
+      "/booking?service=engagement",
+      "/booking?service=party",
+      "/booking?service=reception",
+      "/services",
+      "/portfolio",
+      "/portfolio",
+      "/portfolio",
+      "/portfolio",
+      "/portfolio",
+      "/portfolio",
+      "/portfolio",
+      "/about",
+      "/about",
+      "https://www.instagram.com/monia_makeupartist/",
+      "https://www.instagram.com/monia_makeupartist/",
+      "https://www.instagram.com/monia_makeupartist/",
+      "https://www.instagram.com/monia_makeupartist/",
+      "https://www.instagram.com/monia_makeupartist/",
+      "https://www.instagram.com/monia_makeupartist/",
+      "https://www.instagram.com/monia_makeupartist/",
+      "https://www.instagram.com/monia_makeupartist/",
+      "/booking",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "https://www.instagram.com/monia_makeupartist/",
+      "/",
+      "/",
+      "/about",
+      "/services",
+      "/portfolio",
+      "/faq",
+      "/contact",
+      "/booking",
+      "/booking?service=bridal",
+      "/booking?service=engagement",
+      "/booking?service=party",
+      "/booking?service=reception",
+      "/booking?service=hd",
+      "/booking?service=airbrush",
+      "/booking?service=hairstyling",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "https://www.instagram.com/monia_makeupartist/",
+      "mailto:moniathaur285@gmail.com",
+      "/credits",
+      "/privacy",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "/booking"
+    ],
+    "emptyLinks": 0,
+    "unnamedButtons": 0,
+    "seo": {
+      "description": "Bridal and occasion makeup artistry by Monia.",
+      "ogTitle": "Monia Makeup Artist | Beauty, composed.",
+      "ogImage": "http://localhost:4180/og-cover.jpg",
+      "canonical": "http://localhost:4180/",
+      "lang": "en",
+      "jsonld": 1,
+      "robots": "index, follow"
+    },
+    "landmarks": {
+      "main": 1,
+      "nav": 2,
+      "header": 1,
+      "footer": 1
+    },
+    "headingSkips": 0,
+    "axe": {
+      "violations": [],
+      "needsReview": [
+        {
+          "id": "color-contrast",
+          "nodes": 40
+        }
+      ]
+    },
+    "watch": {
+      "console": [],
+      "pageErrors": [],
+      "failed": [],
+      "badResponses": []
+    }
+  },
+  {
+    "width": 1024,
+    "route": "/about",
+    "status": 200,
+    "title": "About | Monia Makeup Artist",
+    "h1": [
+      "Meet Monia"
+    ],
+    "horizontalOverflow": false,
+    "overflowing": [
+      "div.absolute inset-0 -61→1085",
+      "div.h-full w-full -61→1085",
+      "picture. -61→1085",
+      "img.h-full w-full object-cover transition-op -61→1085"
+    ],
+    "images": 3,
+    "brokenImages": [],
+    "missingAlt": 0,
+    "blurry": [],
+    "smallTargets": [
+      "a \"FAQ\" 31x32"
+    ],
+    "links": [
+      "#main",
+      "/",
+      "/",
+      "/about",
+      "/services",
+      "/portfolio",
+      "/faq",
+      "/contact",
+      "tel:+919780176249",
+      "/booking",
+      "/booking",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "https://www.instagram.com/monia_makeupartist/",
+      "/",
+      "/",
+      "/about",
+      "/services",
+      "/portfolio",
+      "/faq",
+      "/contact",
+      "/booking",
+      "/booking?service=bridal",
+      "/booking?service=engagement",
+      "/booking?service=party",
+      "/booking?service=reception",
+      "/booking?service=hd",
+      "/booking?service=airbrush",
+      "/booking?service=hairstyling",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "https://www.instagram.com/monia_makeupartist/",
+      "mailto:moniathaur285@gmail.com",
+      "/credits",
+      "/privacy",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "/booking"
+    ],
+    "emptyLinks": 0,
+    "unnamedButtons": 0,
+    "seo": {
+      "description": "Meet Monia, a makeup artist for brides and special occasions.",
+      "ogTitle": "About | Monia Makeup Artist",
+      "ogImage": "http://localhost:4180/og-cover.jpg",
+      "canonical": "http://localhost:4180/about",
+      "lang": "en",
+      "jsonld": 1,
+      "robots": "index, follow"
+    },
+    "landmarks": {
+      "main": 1,
+      "nav": 2,
+      "header": 1,
+      "footer": 1
+    },
+    "headingSkips": 0,
+    "axe": {
+      "violations": [],
+      "needsReview": [
+        {
+          "id": "color-contrast",
+          "nodes": 16
+        }
+      ]
+    },
+    "watch": {
+      "console": [
+        "warning: No `HydrateFallback` element provided to render during initial hydration"
+      ],
+      "pageErrors": [],
+      "failed": [],
+      "badResponses": []
+    }
+  },
+  {
+    "width": 1024,
+    "route": "/services",
+    "status": 200,
+    "title": "Services | Monia Makeup Artist",
+    "h1": [
+      "Makeup & hair"
+    ],
+    "horizontalOverflow": false,
+    "overflowing": [],
+    "images": 7,
+    "brokenImages": [],
+    "missingAlt": 0,
+    "blurry": [],
+    "smallTargets": [
+      "a \"FAQ\" 31x32"
+    ],
+    "links": [
+      "#main",
+      "/",
+      "/",
+      "/about",
+      "/services",
+      "/portfolio",
+      "/faq",
+      "/contact",
+      "tel:+919780176249",
+      "/booking",
+      "/booking?service=bridal",
+      "/booking?service=engagement",
+      "/booking?service=party",
+      "/booking?service=reception",
+      "/booking?service=hd",
+      "/booking?service=airbrush",
+      "/booking?service=hairstyling",
+      "/booking",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "https://www.instagram.com/monia_makeupartist/",
+      "/",
+      "/",
+      "/about",
+      "/services",
+      "/portfolio",
+      "/faq",
+      "/contact",
+      "/booking",
+      "/booking?service=bridal",
+      "/booking?service=engagement",
+      "/booking?service=party",
+      "/booking?service=reception",
+      "/booking?service=hd",
+      "/booking?service=airbrush",
+      "/booking?service=hairstyling",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "https://www.instagram.com/monia_makeupartist/",
+      "mailto:moniathaur285@gmail.com",
+      "/credits",
+      "/privacy",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "/booking"
+    ],
+    "emptyLinks": 0,
+    "unnamedButtons": 0,
+    "seo": {
+      "description": "Bridal, engagement, party, reception, HD and airbrush makeup and hairstyling. Send a request for a personal quote.",
+      "ogTitle": "Services | Monia Makeup Artist",
+      "ogImage": "http://localhost:4180/og-cover.jpg",
+      "canonical": "http://localhost:4180/services",
+      "lang": "en",
+      "jsonld": 1,
+      "robots": "index, follow"
+    },
+    "landmarks": {
+      "main": 1,
+      "nav": 2,
+      "header": 1,
+      "footer": 1
+    },
+    "headingSkips": 0,
+    "axe": {
+      "violations": [],
+      "needsReview": [
+        {
+          "id": "color-contrast",
+          "nodes": 10
+        }
+      ]
+    },
+    "watch": {
+      "console": [
+        "warning: No `HydrateFallback` element provided to render during initial hydration"
+      ],
+      "pageErrors": [],
+      "failed": [],
+      "badResponses": []
+    }
+  },
+  {
+    "width": 1024,
+    "route": "/portfolio",
+    "status": 200,
+    "title": "Portfolio | Monia Makeup Artist",
+    "h1": [
+      "Selected work"
+    ],
+    "horizontalOverflow": false,
+    "overflowing": [],
+    "images": 18,
+    "brokenImages": [],
+    "missingAlt": 0,
+    "blurry": [],
+    "smallTargets": [
+      "a \"FAQ\" 31x32"
+    ],
+    "links": [
+      "#main",
+      "/",
+      "/",
+      "/about",
+      "/services",
+      "/portfolio",
+      "/faq",
+      "/contact",
+      "tel:+919780176249",
+      "/booking",
+      "/credits",
+      "/booking",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "https://www.instagram.com/monia_makeupartist/",
+      "/",
+      "/",
+      "/about",
+      "/services",
+      "/portfolio",
+      "/faq",
+      "/contact",
+      "/booking",
+      "/booking?service=bridal",
+      "/booking?service=engagement",
+      "/booking?service=party",
+      "/booking?service=reception",
+      "/booking?service=hd",
+      "/booking?service=airbrush",
+      "/booking?service=hairstyling",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "https://www.instagram.com/monia_makeupartist/",
+      "mailto:moniathaur285@gmail.com",
+      "/credits",
+      "/privacy",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "/booking"
+    ],
+    "emptyLinks": 0,
+    "unnamedButtons": 0,
+    "seo": {
+      "description": "A selection of bridal and occasion makeup looks.",
+      "ogTitle": "Portfolio | Monia Makeup Artist",
+      "ogImage": "http://localhost:4180/og-cover.jpg",
+      "canonical": "http://localhost:4180/portfolio",
+      "lang": "en",
+      "jsonld": 1,
+      "robots": "index, follow"
+    },
+    "landmarks": {
+      "main": 1,
+      "nav": 2,
+      "header": 1,
+      "footer": 1
+    },
+    "headingSkips": 0,
+    "axe": {
+      "violations": [],
+      "needsReview": [
+        {
+          "id": "color-contrast",
+          "nodes": 29
+        }
+      ]
+    },
+    "watch": {
+      "console": [
+        "warning: No `HydrateFallback` element provided to render during initial hydration"
+      ],
+      "pageErrors": [],
+      "failed": [],
+      "badResponses": []
+    }
+  },
+  {
+    "width": 1024,
+    "route": "/booking",
+    "status": 200,
+    "title": "Book Appointment | Monia Makeup Artist",
+    "h1": [
+      "Book your appointment"
+    ],
+    "horizontalOverflow": false,
+    "overflowing": [
+      "div.absolute inset-0 -61→1085",
+      "div.h-full w-full -61→1085",
+      "picture. -61→1085",
+      "img.h-full w-full object-cover transition-op -61→1085"
+    ],
+    "images": 1,
+    "brokenImages": [],
+    "missingAlt": 0,
+    "blurry": [],
+    "smallTargets": [
+      "a \"FAQ\" 31x32"
+    ],
+    "links": [
+      "#main",
+      "/",
+      "/",
+      "/about",
+      "/services",
+      "/portfolio",
+      "/faq",
+      "/contact",
+      "tel:+919780176249",
+      "/booking",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup.%20Is%20that%20date%20available%3F%20My%20name%20is%20%5Bname%5D.",
+      "/privacy",
+      "/",
+      "/",
+      "/about",
+      "/services",
+      "/portfolio",
+      "/faq",
+      "/contact",
+      "/booking",
+      "/booking?service=bridal",
+      "/booking?service=engagement",
+      "/booking?service=party",
+      "/booking?service=reception",
+      "/booking?service=hd",
+      "/booking?service=airbrush",
+      "/booking?service=hairstyling",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "https://www.instagram.com/monia_makeupartist/",
+      "mailto:moniathaur285@gmail.com",
+      "/credits",
+      "/privacy",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "/booking"
+    ],
+    "emptyLinks": 0,
+    "unnamedButtons": 0,
+    "seo": {
+      "description": "Request a makeup appointment. Choose your service, date and time, and Monia confirms availability personally.",
+      "ogTitle": "Book Appointment | Monia Makeup Artist",
+      "ogImage": "http://localhost:4180/og-cover.jpg",
+      "canonical": "http://localhost:4180/booking",
+      "lang": "en",
+      "jsonld": 1,
+      "robots": "index, follow"
+    },
+    "landmarks": {
+      "main": 1,
+      "nav": 2,
+      "header": 1,
+      "footer": 1
+    },
+    "headingSkips": 0,
+    "axe": {
+      "violations": [],
+      "needsReview": [
+        {
+          "id": "color-contrast",
+          "nodes": 6
+        }
+      ]
+    },
+    "watch": {
+      "console": [
+        "warning: No `HydrateFallback` element provided to render during initial hydration"
+      ],
+      "pageErrors": [],
+      "failed": [],
+      "badResponses": []
+    }
+  },
+  {
+    "width": 1024,
+    "route": "/contact",
+    "status": 200,
+    "title": "Contact | Monia Makeup Artist",
+    "h1": [
+      "Get in touch"
+    ],
+    "horizontalOverflow": false,
+    "overflowing": [
+      "div.absolute inset-0 -61→1085",
+      "div.h-full w-full -61→1085",
+      "picture. -61→1085",
+      "img.h-full w-full object-cover transition-op -61→1085"
+    ],
+    "images": 1,
+    "brokenImages": [],
+    "missingAlt": 0,
+    "blurry": [],
+    "smallTargets": [
+      "a \"FAQ\" 31x32"
+    ],
+    "links": [
+      "#main",
+      "/",
+      "/",
+      "/about",
+      "/services",
+      "/portfolio",
+      "/faq",
+      "/contact",
+      "tel:+919780176249",
+      "/booking",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "https://www.instagram.com/monia_makeupartist/",
+      "mailto:moniathaur285@gmail.com",
+      "/booking",
+      "/",
+      "/",
+      "/about",
+      "/services",
+      "/portfolio",
+      "/faq",
+      "/contact",
+      "/booking",
+      "/booking?service=bridal",
+      "/booking?service=engagement",
+      "/booking?service=party",
+      "/booking?service=reception",
+      "/booking?service=hd",
+      "/booking?service=airbrush",
+      "/booking?service=hairstyling",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "https://www.instagram.com/monia_makeupartist/",
+      "mailto:moniathaur285@gmail.com",
+      "/credits",
+      "/privacy",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "/booking"
+    ],
+    "emptyLinks": 0,
+    "unnamedButtons": 0,
+    "seo": {
+      "description": "Call, WhatsApp, email or send a message to enquire about makeup services.",
+      "ogTitle": "Contact | Monia Makeup Artist",
+      "ogImage": "http://localhost:4180/og-cover.jpg",
+      "canonical": "http://localhost:4180/contact",
+      "lang": "en",
+      "jsonld": 1,
+      "robots": "index, follow"
+    },
+    "landmarks": {
+      "main": 1,
+      "nav": 2,
+      "header": 1,
+      "footer": 1
+    },
+    "headingSkips": 0,
+    "axe": {
+      "violations": [],
+      "needsReview": [
+        {
+          "id": "color-contrast",
+          "nodes": 6
+        }
+      ]
+    },
+    "watch": {
+      "console": [
+        "warning: No `HydrateFallback` element provided to render during initial hydration"
+      ],
+      "pageErrors": [],
+      "failed": [],
+      "badResponses": []
+    }
+  },
+  {
+    "width": 1024,
+    "route": "/faq",
+    "status": 200,
+    "title": "FAQ | Monia Makeup Artist",
+    "h1": [
+      "Frequently asked questions"
+    ],
+    "horizontalOverflow": false,
+    "overflowing": [],
+    "images": 0,
+    "brokenImages": [],
+    "missingAlt": 0,
+    "blurry": [],
+    "smallTargets": [
+      "a \"FAQ\" 31x32"
+    ],
+    "links": [
+      "#main",
+      "/",
+      "/",
+      "/about",
+      "/services",
+      "/portfolio",
+      "/faq",
+      "/contact",
+      "tel:+919780176249",
+      "/booking",
+      "/contact",
+      "/",
+      "/",
+      "/about",
+      "/services",
+      "/portfolio",
+      "/faq",
+      "/contact",
+      "/booking",
+      "/booking?service=bridal",
+      "/booking?service=engagement",
+      "/booking?service=party",
+      "/booking?service=reception",
+      "/booking?service=hd",
+      "/booking?service=airbrush",
+      "/booking?service=hairstyling",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "https://www.instagram.com/monia_makeupartist/",
+      "mailto:moniathaur285@gmail.com",
+      "/credits",
+      "/privacy",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "/booking"
+    ],
+    "emptyLinks": 0,
+    "unnamedButtons": 0,
+    "seo": {
+      "description": "Answers to common questions about booking, pricing and preparing for your makeup appointment.",
+      "ogTitle": "FAQ | Monia Makeup Artist",
+      "ogImage": "http://localhost:4180/og-cover.jpg",
+      "canonical": "http://localhost:4180/faq",
+      "lang": "en",
+      "jsonld": 1,
+      "robots": "index, follow"
+    },
+    "landmarks": {
+      "main": 1,
+      "nav": 2,
+      "header": 1,
+      "footer": 1
+    },
+    "headingSkips": 0,
+    "axe": {
+      "violations": [],
+      "needsReview": [
+        {
+          "id": "color-contrast",
+          "nodes": 3
+        }
+      ]
+    },
+    "watch": {
+      "console": [
+        "warning: No `HydrateFallback` element provided to render during initial hydration"
+      ],
+      "pageErrors": [],
+      "failed": [],
+      "badResponses": []
+    }
+  },
+  {
+    "width": 1024,
+    "route": "/privacy",
+    "status": 200,
+    "title": "Privacy Policy | Monia Makeup Artist",
+    "h1": [
+      "Privacy Policy"
+    ],
+    "horizontalOverflow": false,
+    "overflowing": [],
+    "images": 0,
+    "brokenImages": [],
+    "missingAlt": 0,
+    "blurry": [],
+    "smallTargets": [
+      "a \"FAQ\" 31x32"
+    ],
+    "links": [
+      "#main",
+      "/",
+      "/",
+      "/about",
+      "/services",
+      "/portfolio",
+      "/faq",
+      "/contact",
+      "tel:+919780176249",
+      "/booking",
+      "/",
+      "/",
+      "/about",
+      "/services",
+      "/portfolio",
+      "/faq",
+      "/contact",
+      "/booking",
+      "/booking?service=bridal",
+      "/booking?service=engagement",
+      "/booking?service=party",
+      "/booking?service=reception",
+      "/booking?service=hd",
+      "/booking?service=airbrush",
+      "/booking?service=hairstyling",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "https://www.instagram.com/monia_makeupartist/",
+      "mailto:moniathaur285@gmail.com",
+      "/credits",
+      "/privacy",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "/booking"
+    ],
+    "emptyLinks": 0,
+    "unnamedButtons": 0,
+    "seo": {
+      "description": "How your details are used when you enquire or request an appointment.",
+      "ogTitle": "Privacy Policy | Monia Makeup Artist",
+      "ogImage": "http://localhost:4180/og-cover.jpg",
+      "canonical": "http://localhost:4180/privacy",
+      "lang": "en",
+      "jsonld": 1,
+      "robots": "index, follow"
+    },
+    "landmarks": {
+      "main": 1,
+      "nav": 2,
+      "header": 1,
+      "footer": 1
+    },
+    "headingSkips": 0,
+    "axe": {
+      "violations": [],
+      "needsReview": [
+        {
+          "id": "color-contrast",
+          "nodes": 2
+        }
+      ]
+    },
+    "watch": {
+      "console": [
+        "warning: No `HydrateFallback` element provided to render during initial hydration"
+      ],
+      "pageErrors": [],
+      "failed": [],
+      "badResponses": []
+    }
+  },
+  {
+    "width": 1024,
+    "route": "/credits",
+    "status": 200,
+    "title": "Image credits | Monia Makeup Artist",
+    "h1": [
+      "Image credits"
+    ],
+    "horizontalOverflow": false,
+    "overflowing": [],
+    "images": 20,
+    "brokenImages": [],
+    "missingAlt": 0,
+    "blurry": [],
+    "smallTargets": [
+      "a \"FAQ\" 31x32",
+      "a \"The Artist Studio\" 94x20",
+      "a \"Alok Verma\" 66x20",
+      "a \"gurpreet singh\" 84x20",
+      "a \"SKG Photography\" 101x20",
+      "a \"Harsh Gupta\" 73x20"
+    ],
+    "links": [
+      "#main",
+      "/",
+      "/",
+      "/about",
+      "/services",
+      "/portfolio",
+      "/faq",
+      "/contact",
+      "tel:+919780176249",
+      "/booking",
+      "https://unsplash.com",
+      "https://unsplash.com/license",
+      "https://unsplash.com/photos/oeKiBmplBtU",
+      "https://unsplash.com/photos/ohENjR9w0bk",
+      "https://unsplash.com/photos/4raRmmjLD80",
+      "https://unsplash.com/photos/zW7hVlt6Oa0",
+      "https://unsplash.com/photos/2DZmm6QKFQE",
+      "https://unsplash.com/photos/N9hRh86R4T0",
+      "https://unsplash.com/photos/fKZSH1fQIw8",
+      "https://unsplash.com/photos/Uv0BoKKdxos",
+      "https://unsplash.com/photos/KxHcyNOIO_M",
+      "https://unsplash.com/photos/Xqa_NWl4xEY",
+      "https://unsplash.com/photos/VLJV46hPLSM",
+      "https://unsplash.com/photos/NNScqi_QYYU",
+      "https://unsplash.com/photos/mYgdvfL9uDo",
+      "https://unsplash.com/photos/zAs25s0ve6E",
+      "https://unsplash.com/photos/24x4t3pFvUk",
+      "https://unsplash.com/photos/sYIqGW3hufI",
+      "https://unsplash.com/photos/YL4xphQzZrw",
+      "https://unsplash.com/photos/GCACVlOo2g8",
+      "https://unsplash.com/photos/n42VxNU5288",
+      "https://unsplash.com/photos/S08VfhoKhQI",
+      "/",
+      "/",
+      "/about",
+      "/services",
+      "/portfolio",
+      "/faq",
+      "/contact",
+      "/booking",
+      "/booking?service=bridal",
+      "/booking?service=engagement",
+      "/booking?service=party",
+      "/booking?service=reception",
+      "/booking?service=hd",
+      "/booking?service=airbrush",
+      "/booking?service=hairstyling",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "https://www.instagram.com/monia_makeupartist/",
+      "mailto:moniathaur285@gmail.com",
+      "/credits",
+      "/privacy",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "/booking"
+    ],
+    "emptyLinks": 0,
+    "unnamedButtons": 0,
+    "seo": {
+      "description": "Credits for the demonstration photography used on this website.",
+      "ogTitle": "Image credits | Monia Makeup Artist",
+      "ogImage": "http://localhost:4180/og-cover.jpg",
+      "canonical": "http://localhost:4180/credits",
+      "lang": "en",
+      "jsonld": 1,
+      "robots": "index, follow"
+    },
+    "landmarks": {
+      "main": 1,
+      "nav": 2,
+      "header": 1,
+      "footer": 1
+    },
+    "headingSkips": 0,
+    "axe": {
+      "violations": [],
+      "needsReview": [
+        {
+          "id": "color-contrast",
+          "nodes": 2
+        }
+      ]
+    },
+    "watch": {
+      "console": [
+        "warning: No `HydrateFallback` element provided to render during initial hydration"
+      ],
+      "pageErrors": [],
+      "failed": [],
+      "badResponses": []
+    }
+  },
+  {
+    "width": 1024,
+    "route": "/this-page-does-not-exist",
+    "status": 200,
+    "title": "Page not found | Monia Makeup Artist",
+    "h1": [
+      "This page can’t be found"
+    ],
+    "horizontalOverflow": false,
+    "overflowing": [],
+    "images": 0,
+    "brokenImages": [],
+    "missingAlt": 0,
+    "blurry": [],
+    "smallTargets": [
+      "a \"FAQ\" 31x32"
+    ],
+    "links": [
+      "#main",
+      "/",
+      "/",
+      "/about",
+      "/services",
+      "/portfolio",
+      "/faq",
+      "/contact",
+      "tel:+919780176249",
+      "/booking",
+      "/",
+      "/",
+      "/",
+      "/about",
+      "/services",
+      "/portfolio",
+      "/faq",
+      "/contact",
+      "/booking",
+      "/booking?service=bridal",
+      "/booking?service=engagement",
+      "/booking?service=party",
+      "/booking?service=reception",
+      "/booking?service=hd",
+      "/booking?service=airbrush",
+      "/booking?service=hairstyling",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "https://www.instagram.com/monia_makeupartist/",
+      "mailto:moniathaur285@gmail.com",
+      "/credits",
+      "/privacy",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "/booking"
+    ],
+    "emptyLinks": 0,
+    "unnamedButtons": 0,
+    "seo": {
+      "description": "Bridal and occasion makeup artistry by Monia.",
+      "ogTitle": "Page not found | Monia Makeup Artist",
+      "ogImage": "http://localhost:4180/og-cover.jpg",
+      "canonical": "http://localhost:4180/this-page-does-not-exist",
+      "lang": "en",
+      "jsonld": 1,
+      "robots": "noindex, nofollow"
+    },
+    "landmarks": {
+      "main": 1,
+      "nav": 2,
+      "header": 1,
+      "footer": 1
+    },
+    "headingSkips": 0,
+    "axe": {
+      "violations": [],
+      "needsReview": []
+    },
+    "watch": {
+      "console": [
+        "warning: No `HydrateFallback` element provided to render during initial hydration"
+      ],
+      "pageErrors": [],
+      "failed": [],
+      "badResponses": []
+    }
+  },
+  {
+    "width": 1440,
+    "route": "/",
+    "status": 200,
+    "title": "Monia Makeup Artist | Beauty, composed.",
+    "h1": [
+      "Beauty, composed."
+    ],
+    "horizontalOverflow": false,
+    "overflowing": [],
+    "images": 21,
+    "brokenImages": [],
+    "missingAlt": 0,
+    "blurry": [],
+    "smallTargets": [
+      "a \"FAQ\" 31x32",
+      "a \"+91 97801 76249\" 111x20"
+    ],
+    "links": [
+      "#main",
+      "/",
+      "/",
+      "/about",
+      "/services",
+      "/portfolio",
+      "/faq",
+      "/contact",
+      "tel:+919780176249",
+      "/booking",
+      "/booking",
+      "/portfolio",
+      "/credits",
+      "/booking?service=bridal",
+      "/booking?service=engagement",
+      "/booking?service=party",
+      "/booking?service=reception",
+      "/services",
+      "/portfolio",
+      "/portfolio",
+      "/portfolio",
+      "/portfolio",
+      "/portfolio",
+      "/portfolio",
+      "/portfolio",
+      "/about",
+      "/about",
+      "https://www.instagram.com/monia_makeupartist/",
+      "https://www.instagram.com/monia_makeupartist/",
+      "https://www.instagram.com/monia_makeupartist/",
+      "https://www.instagram.com/monia_makeupartist/",
+      "https://www.instagram.com/monia_makeupartist/",
+      "https://www.instagram.com/monia_makeupartist/",
+      "https://www.instagram.com/monia_makeupartist/",
+      "https://www.instagram.com/monia_makeupartist/",
+      "/booking",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "https://www.instagram.com/monia_makeupartist/",
+      "/",
+      "/",
+      "/about",
+      "/services",
+      "/portfolio",
+      "/faq",
+      "/contact",
+      "/booking",
+      "/booking?service=bridal",
+      "/booking?service=engagement",
+      "/booking?service=party",
+      "/booking?service=reception",
+      "/booking?service=hd",
+      "/booking?service=airbrush",
+      "/booking?service=hairstyling",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "https://www.instagram.com/monia_makeupartist/",
+      "mailto:moniathaur285@gmail.com",
+      "/credits",
+      "/privacy",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "/booking"
+    ],
+    "emptyLinks": 0,
+    "unnamedButtons": 0,
+    "seo": {
+      "description": "Bridal and occasion makeup artistry by Monia.",
+      "ogTitle": "Monia Makeup Artist | Beauty, composed.",
+      "ogImage": "http://localhost:4180/og-cover.jpg",
+      "canonical": "http://localhost:4180/",
+      "lang": "en",
+      "jsonld": 1,
+      "robots": "index, follow"
+    },
+    "landmarks": {
+      "main": 1,
+      "nav": 2,
+      "header": 1,
+      "footer": 1
+    },
+    "headingSkips": 0,
+    "axe": {
+      "violations": [],
+      "needsReview": [
+        {
+          "id": "color-contrast",
+          "nodes": 40
+        }
+      ]
+    },
+    "watch": {
+      "console": [],
+      "pageErrors": [],
+      "failed": [],
+      "badResponses": []
+    }
+  },
+  {
+    "width": 1440,
+    "route": "/about",
+    "status": 200,
+    "title": "About | Monia Makeup Artist",
+    "h1": [
+      "Meet Monia"
+    ],
+    "horizontalOverflow": false,
+    "overflowing": [
+      "div.absolute inset-0 -86→1526",
+      "div.h-full w-full -86→1526",
+      "picture. -86→1526",
+      "img.h-full w-full object-cover transition-op -86→1526"
+    ],
+    "images": 3,
+    "brokenImages": [],
+    "missingAlt": 0,
+    "blurry": [],
+    "smallTargets": [
+      "a \"FAQ\" 31x32",
+      "a \"+91 97801 76249\" 111x20"
+    ],
+    "links": [
+      "#main",
+      "/",
+      "/",
+      "/about",
+      "/services",
+      "/portfolio",
+      "/faq",
+      "/contact",
+      "tel:+919780176249",
+      "/booking",
+      "/booking",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "https://www.instagram.com/monia_makeupartist/",
+      "/",
+      "/",
+      "/about",
+      "/services",
+      "/portfolio",
+      "/faq",
+      "/contact",
+      "/booking",
+      "/booking?service=bridal",
+      "/booking?service=engagement",
+      "/booking?service=party",
+      "/booking?service=reception",
+      "/booking?service=hd",
+      "/booking?service=airbrush",
+      "/booking?service=hairstyling",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "https://www.instagram.com/monia_makeupartist/",
+      "mailto:moniathaur285@gmail.com",
+      "/credits",
+      "/privacy",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "/booking"
+    ],
+    "emptyLinks": 0,
+    "unnamedButtons": 0,
+    "seo": {
+      "description": "Meet Monia, a makeup artist for brides and special occasions.",
+      "ogTitle": "About | Monia Makeup Artist",
+      "ogImage": "http://localhost:4180/og-cover.jpg",
+      "canonical": "http://localhost:4180/about",
+      "lang": "en",
+      "jsonld": 1,
+      "robots": "index, follow"
+    },
+    "landmarks": {
+      "main": 1,
+      "nav": 2,
+      "header": 1,
+      "footer": 1
+    },
+    "headingSkips": 0,
+    "axe": {
+      "violations": [],
+      "needsReview": [
+        {
+          "id": "color-contrast",
+          "nodes": 16
+        }
+      ]
+    },
+    "watch": {
+      "console": [
+        "warning: No `HydrateFallback` element provided to render during initial hydration"
+      ],
+      "pageErrors": [],
+      "failed": [],
+      "badResponses": []
+    }
+  },
+  {
+    "width": 1440,
+    "route": "/services",
+    "status": 200,
+    "title": "Services | Monia Makeup Artist",
+    "h1": [
+      "Makeup & hair"
+    ],
+    "horizontalOverflow": false,
+    "overflowing": [],
+    "images": 7,
+    "brokenImages": [],
+    "missingAlt": 0,
+    "blurry": [],
+    "smallTargets": [
+      "a \"FAQ\" 31x32",
+      "a \"+91 97801 76249\" 111x20"
+    ],
+    "links": [
+      "#main",
+      "/",
+      "/",
+      "/about",
+      "/services",
+      "/portfolio",
+      "/faq",
+      "/contact",
+      "tel:+919780176249",
+      "/booking",
+      "/booking?service=bridal",
+      "/booking?service=engagement",
+      "/booking?service=party",
+      "/booking?service=reception",
+      "/booking?service=hd",
+      "/booking?service=airbrush",
+      "/booking?service=hairstyling",
+      "/booking",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "https://www.instagram.com/monia_makeupartist/",
+      "/",
+      "/",
+      "/about",
+      "/services",
+      "/portfolio",
+      "/faq",
+      "/contact",
+      "/booking",
+      "/booking?service=bridal",
+      "/booking?service=engagement",
+      "/booking?service=party",
+      "/booking?service=reception",
+      "/booking?service=hd",
+      "/booking?service=airbrush",
+      "/booking?service=hairstyling",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "https://www.instagram.com/monia_makeupartist/",
+      "mailto:moniathaur285@gmail.com",
+      "/credits",
+      "/privacy",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "/booking"
+    ],
+    "emptyLinks": 0,
+    "unnamedButtons": 0,
+    "seo": {
+      "description": "Bridal, engagement, party, reception, HD and airbrush makeup and hairstyling. Send a request for a personal quote.",
+      "ogTitle": "Services | Monia Makeup Artist",
+      "ogImage": "http://localhost:4180/og-cover.jpg",
+      "canonical": "http://localhost:4180/services",
+      "lang": "en",
+      "jsonld": 1,
+      "robots": "index, follow"
+    },
+    "landmarks": {
+      "main": 1,
+      "nav": 2,
+      "header": 1,
+      "footer": 1
+    },
+    "headingSkips": 0,
+    "axe": {
+      "violations": [],
+      "needsReview": [
+        {
+          "id": "color-contrast",
+          "nodes": 8
+        }
+      ]
+    },
+    "watch": {
+      "console": [
+        "warning: No `HydrateFallback` element provided to render during initial hydration"
+      ],
+      "pageErrors": [],
+      "failed": [],
+      "badResponses": []
+    }
+  },
+  {
+    "width": 1440,
+    "route": "/portfolio",
+    "status": 200,
+    "title": "Portfolio | Monia Makeup Artist",
+    "h1": [
+      "Selected work"
+    ],
+    "horizontalOverflow": false,
+    "overflowing": [],
+    "images": 18,
+    "brokenImages": [],
+    "missingAlt": 0,
+    "blurry": [],
+    "smallTargets": [
+      "a \"FAQ\" 31x32",
+      "a \"+91 97801 76249\" 111x20"
+    ],
+    "links": [
+      "#main",
+      "/",
+      "/",
+      "/about",
+      "/services",
+      "/portfolio",
+      "/faq",
+      "/contact",
+      "tel:+919780176249",
+      "/booking",
+      "/credits",
+      "/booking",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "https://www.instagram.com/monia_makeupartist/",
+      "/",
+      "/",
+      "/about",
+      "/services",
+      "/portfolio",
+      "/faq",
+      "/contact",
+      "/booking",
+      "/booking?service=bridal",
+      "/booking?service=engagement",
+      "/booking?service=party",
+      "/booking?service=reception",
+      "/booking?service=hd",
+      "/booking?service=airbrush",
+      "/booking?service=hairstyling",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "https://www.instagram.com/monia_makeupartist/",
+      "mailto:moniathaur285@gmail.com",
+      "/credits",
+      "/privacy",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "/booking"
+    ],
+    "emptyLinks": 0,
+    "unnamedButtons": 0,
+    "seo": {
+      "description": "A selection of bridal and occasion makeup looks.",
+      "ogTitle": "Portfolio | Monia Makeup Artist",
+      "ogImage": "http://localhost:4180/og-cover.jpg",
+      "canonical": "http://localhost:4180/portfolio",
+      "lang": "en",
+      "jsonld": 1,
+      "robots": "index, follow"
+    },
+    "landmarks": {
+      "main": 1,
+      "nav": 2,
+      "header": 1,
+      "footer": 1
+    },
+    "headingSkips": 0,
+    "axe": {
+      "violations": [],
+      "needsReview": [
+        {
+          "id": "color-contrast",
+          "nodes": 27
+        }
+      ]
+    },
+    "watch": {
+      "console": [
+        "warning: No `HydrateFallback` element provided to render during initial hydration"
+      ],
+      "pageErrors": [],
+      "failed": [],
+      "badResponses": []
+    }
+  },
+  {
+    "width": 1440,
+    "route": "/booking",
+    "status": 200,
+    "title": "Book Appointment | Monia Makeup Artist",
+    "h1": [
+      "Book your appointment"
+    ],
+    "horizontalOverflow": false,
+    "overflowing": [
+      "div.absolute inset-0 -86→1526",
+      "div.h-full w-full -86→1526",
+      "picture. -86→1526",
+      "img.h-full w-full object-cover transition-op -86→1526"
+    ],
+    "images": 1,
+    "brokenImages": [],
+    "missingAlt": 0,
+    "blurry": [],
+    "smallTargets": [
+      "a \"FAQ\" 31x32",
+      "a \"+91 97801 76249\" 111x20"
+    ],
+    "links": [
+      "#main",
+      "/",
+      "/",
+      "/about",
+      "/services",
+      "/portfolio",
+      "/faq",
+      "/contact",
+      "tel:+919780176249",
+      "/booking",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup.%20Is%20that%20date%20available%3F%20My%20name%20is%20%5Bname%5D.",
+      "/privacy",
+      "/",
+      "/",
+      "/about",
+      "/services",
+      "/portfolio",
+      "/faq",
+      "/contact",
+      "/booking",
+      "/booking?service=bridal",
+      "/booking?service=engagement",
+      "/booking?service=party",
+      "/booking?service=reception",
+      "/booking?service=hd",
+      "/booking?service=airbrush",
+      "/booking?service=hairstyling",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "https://www.instagram.com/monia_makeupartist/",
+      "mailto:moniathaur285@gmail.com",
+      "/credits",
+      "/privacy",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "/booking"
+    ],
+    "emptyLinks": 0,
+    "unnamedButtons": 0,
+    "seo": {
+      "description": "Request a makeup appointment. Choose your service, date and time, and Monia confirms availability personally.",
+      "ogTitle": "Book Appointment | Monia Makeup Artist",
+      "ogImage": "http://localhost:4180/og-cover.jpg",
+      "canonical": "http://localhost:4180/booking",
+      "lang": "en",
+      "jsonld": 1,
+      "robots": "index, follow"
+    },
+    "landmarks": {
+      "main": 1,
+      "nav": 2,
+      "header": 1,
+      "footer": 1
+    },
+    "headingSkips": 0,
+    "axe": {
+      "violations": [],
+      "needsReview": [
+        {
+          "id": "color-contrast",
+          "nodes": 6
+        }
+      ]
+    },
+    "watch": {
+      "console": [
+        "warning: No `HydrateFallback` element provided to render during initial hydration"
+      ],
+      "pageErrors": [],
+      "failed": [],
+      "badResponses": []
+    }
+  },
+  {
+    "width": 1440,
+    "route": "/contact",
+    "status": 200,
+    "title": "Contact | Monia Makeup Artist",
+    "h1": [
+      "Get in touch"
+    ],
+    "horizontalOverflow": false,
+    "overflowing": [
+      "div.absolute inset-0 -86→1526",
+      "div.h-full w-full -86→1526",
+      "picture. -86→1526",
+      "img.h-full w-full object-cover transition-op -86→1526"
+    ],
+    "images": 1,
+    "brokenImages": [],
+    "missingAlt": 0,
+    "blurry": [],
+    "smallTargets": [
+      "a \"FAQ\" 31x32",
+      "a \"+91 97801 76249\" 111x20"
+    ],
+    "links": [
+      "#main",
+      "/",
+      "/",
+      "/about",
+      "/services",
+      "/portfolio",
+      "/faq",
+      "/contact",
+      "tel:+919780176249",
+      "/booking",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "https://www.instagram.com/monia_makeupartist/",
+      "mailto:moniathaur285@gmail.com",
+      "/booking",
+      "/",
+      "/",
+      "/about",
+      "/services",
+      "/portfolio",
+      "/faq",
+      "/contact",
+      "/booking",
+      "/booking?service=bridal",
+      "/booking?service=engagement",
+      "/booking?service=party",
+      "/booking?service=reception",
+      "/booking?service=hd",
+      "/booking?service=airbrush",
+      "/booking?service=hairstyling",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "https://www.instagram.com/monia_makeupartist/",
+      "mailto:moniathaur285@gmail.com",
+      "/credits",
+      "/privacy",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "/booking"
+    ],
+    "emptyLinks": 0,
+    "unnamedButtons": 0,
+    "seo": {
+      "description": "Call, WhatsApp, email or send a message to enquire about makeup services.",
+      "ogTitle": "Contact | Monia Makeup Artist",
+      "ogImage": "http://localhost:4180/og-cover.jpg",
+      "canonical": "http://localhost:4180/contact",
+      "lang": "en",
+      "jsonld": 1,
+      "robots": "index, follow"
+    },
+    "landmarks": {
+      "main": 1,
+      "nav": 2,
+      "header": 1,
+      "footer": 1
+    },
+    "headingSkips": 0,
+    "axe": {
+      "violations": [],
+      "needsReview": [
+        {
+          "id": "color-contrast",
+          "nodes": 5
+        }
+      ]
+    },
+    "watch": {
+      "console": [
+        "warning: No `HydrateFallback` element provided to render during initial hydration"
+      ],
+      "pageErrors": [],
+      "failed": [],
+      "badResponses": []
+    }
+  },
+  {
+    "width": 1440,
+    "route": "/faq",
+    "status": 200,
+    "title": "FAQ | Monia Makeup Artist",
+    "h1": [
+      "Frequently asked questions"
+    ],
+    "horizontalOverflow": false,
+    "overflowing": [],
+    "images": 0,
+    "brokenImages": [],
+    "missingAlt": 0,
+    "blurry": [],
+    "smallTargets": [
+      "a \"FAQ\" 31x32",
+      "a \"+91 97801 76249\" 111x20"
+    ],
+    "links": [
+      "#main",
+      "/",
+      "/",
+      "/about",
+      "/services",
+      "/portfolio",
+      "/faq",
+      "/contact",
+      "tel:+919780176249",
+      "/booking",
+      "/contact",
+      "/",
+      "/",
+      "/about",
+      "/services",
+      "/portfolio",
+      "/faq",
+      "/contact",
+      "/booking",
+      "/booking?service=bridal",
+      "/booking?service=engagement",
+      "/booking?service=party",
+      "/booking?service=reception",
+      "/booking?service=hd",
+      "/booking?service=airbrush",
+      "/booking?service=hairstyling",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "https://www.instagram.com/monia_makeupartist/",
+      "mailto:moniathaur285@gmail.com",
+      "/credits",
+      "/privacy",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "/booking"
+    ],
+    "emptyLinks": 0,
+    "unnamedButtons": 0,
+    "seo": {
+      "description": "Answers to common questions about booking, pricing and preparing for your makeup appointment.",
+      "ogTitle": "FAQ | Monia Makeup Artist",
+      "ogImage": "http://localhost:4180/og-cover.jpg",
+      "canonical": "http://localhost:4180/faq",
+      "lang": "en",
+      "jsonld": 1,
+      "robots": "index, follow"
+    },
+    "landmarks": {
+      "main": 1,
+      "nav": 2,
+      "header": 1,
+      "footer": 1
+    },
+    "headingSkips": 0,
+    "axe": {
+      "violations": [],
+      "needsReview": []
+    },
+    "watch": {
+      "console": [
+        "warning: No `HydrateFallback` element provided to render during initial hydration"
+      ],
+      "pageErrors": [],
+      "failed": [],
+      "badResponses": []
+    }
+  },
+  {
+    "width": 1440,
+    "route": "/privacy",
+    "status": 200,
+    "title": "Privacy Policy | Monia Makeup Artist",
+    "h1": [
+      "Privacy Policy"
+    ],
+    "horizontalOverflow": false,
+    "overflowing": [],
+    "images": 0,
+    "brokenImages": [],
+    "missingAlt": 0,
+    "blurry": [],
+    "smallTargets": [
+      "a \"FAQ\" 31x32",
+      "a \"+91 97801 76249\" 111x20"
+    ],
+    "links": [
+      "#main",
+      "/",
+      "/",
+      "/about",
+      "/services",
+      "/portfolio",
+      "/faq",
+      "/contact",
+      "tel:+919780176249",
+      "/booking",
+      "/",
+      "/",
+      "/about",
+      "/services",
+      "/portfolio",
+      "/faq",
+      "/contact",
+      "/booking",
+      "/booking?service=bridal",
+      "/booking?service=engagement",
+      "/booking?service=party",
+      "/booking?service=reception",
+      "/booking?service=hd",
+      "/booking?service=airbrush",
+      "/booking?service=hairstyling",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "https://www.instagram.com/monia_makeupartist/",
+      "mailto:moniathaur285@gmail.com",
+      "/credits",
+      "/privacy",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "/booking"
+    ],
+    "emptyLinks": 0,
+    "unnamedButtons": 0,
+    "seo": {
+      "description": "How your details are used when you enquire or request an appointment.",
+      "ogTitle": "Privacy Policy | Monia Makeup Artist",
+      "ogImage": "http://localhost:4180/og-cover.jpg",
+      "canonical": "http://localhost:4180/privacy",
+      "lang": "en",
+      "jsonld": 1,
+      "robots": "index, follow"
+    },
+    "landmarks": {
+      "main": 1,
+      "nav": 2,
+      "header": 1,
+      "footer": 1
+    },
+    "headingSkips": 0,
+    "axe": {
+      "violations": [],
+      "needsReview": []
+    },
+    "watch": {
+      "console": [
+        "warning: No `HydrateFallback` element provided to render during initial hydration"
+      ],
+      "pageErrors": [],
+      "failed": [],
+      "badResponses": []
+    }
+  },
+  {
+    "width": 1440,
+    "route": "/credits",
+    "status": 200,
+    "title": "Image credits | Monia Makeup Artist",
+    "h1": [
+      "Image credits"
+    ],
+    "horizontalOverflow": false,
+    "overflowing": [],
+    "images": 20,
+    "brokenImages": [],
+    "missingAlt": 0,
+    "blurry": [],
+    "smallTargets": [
+      "a \"FAQ\" 31x32",
+      "a \"+91 97801 76249\" 111x20",
+      "a \"The Artist Studio\" 94x20",
+      "a \"Alok Verma\" 66x20",
+      "a \"gurpreet singh\" 84x20",
+      "a \"SKG Photography\" 101x20"
+    ],
+    "links": [
+      "#main",
+      "/",
+      "/",
+      "/about",
+      "/services",
+      "/portfolio",
+      "/faq",
+      "/contact",
+      "tel:+919780176249",
+      "/booking",
+      "https://unsplash.com",
+      "https://unsplash.com/license",
+      "https://unsplash.com/photos/oeKiBmplBtU",
+      "https://unsplash.com/photos/ohENjR9w0bk",
+      "https://unsplash.com/photos/4raRmmjLD80",
+      "https://unsplash.com/photos/zW7hVlt6Oa0",
+      "https://unsplash.com/photos/2DZmm6QKFQE",
+      "https://unsplash.com/photos/N9hRh86R4T0",
+      "https://unsplash.com/photos/fKZSH1fQIw8",
+      "https://unsplash.com/photos/Uv0BoKKdxos",
+      "https://unsplash.com/photos/KxHcyNOIO_M",
+      "https://unsplash.com/photos/Xqa_NWl4xEY",
+      "https://unsplash.com/photos/VLJV46hPLSM",
+      "https://unsplash.com/photos/NNScqi_QYYU",
+      "https://unsplash.com/photos/mYgdvfL9uDo",
+      "https://unsplash.com/photos/zAs25s0ve6E",
+      "https://unsplash.com/photos/24x4t3pFvUk",
+      "https://unsplash.com/photos/sYIqGW3hufI",
+      "https://unsplash.com/photos/YL4xphQzZrw",
+      "https://unsplash.com/photos/GCACVlOo2g8",
+      "https://unsplash.com/photos/n42VxNU5288",
+      "https://unsplash.com/photos/S08VfhoKhQI",
+      "/",
+      "/",
+      "/about",
+      "/services",
+      "/portfolio",
+      "/faq",
+      "/contact",
+      "/booking",
+      "/booking?service=bridal",
+      "/booking?service=engagement",
+      "/booking?service=party",
+      "/booking?service=reception",
+      "/booking?service=hd",
+      "/booking?service=airbrush",
+      "/booking?service=hairstyling",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "https://www.instagram.com/monia_makeupartist/",
+      "mailto:moniathaur285@gmail.com",
+      "/credits",
+      "/privacy",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "/booking"
+    ],
+    "emptyLinks": 0,
+    "unnamedButtons": 0,
+    "seo": {
+      "description": "Credits for the demonstration photography used on this website.",
+      "ogTitle": "Image credits | Monia Makeup Artist",
+      "ogImage": "http://localhost:4180/og-cover.jpg",
+      "canonical": "http://localhost:4180/credits",
+      "lang": "en",
+      "jsonld": 1,
+      "robots": "index, follow"
+    },
+    "landmarks": {
+      "main": 1,
+      "nav": 2,
+      "header": 1,
+      "footer": 1
+    },
+    "headingSkips": 0,
+    "axe": {
+      "violations": [],
+      "needsReview": []
+    },
+    "watch": {
+      "console": [
+        "warning: No `HydrateFallback` element provided to render during initial hydration"
+      ],
+      "pageErrors": [],
+      "failed": [],
+      "badResponses": []
+    }
+  },
+  {
+    "width": 1440,
+    "route": "/this-page-does-not-exist",
+    "status": 200,
+    "title": "Page not found | Monia Makeup Artist",
+    "h1": [
+      "This page can’t be found"
+    ],
+    "horizontalOverflow": false,
+    "overflowing": [],
+    "images": 0,
+    "brokenImages": [],
+    "missingAlt": 0,
+    "blurry": [],
+    "smallTargets": [
+      "a \"FAQ\" 31x32",
+      "a \"+91 97801 76249\" 111x20"
+    ],
+    "links": [
+      "#main",
+      "/",
+      "/",
+      "/about",
+      "/services",
+      "/portfolio",
+      "/faq",
+      "/contact",
+      "tel:+919780176249",
+      "/booking",
+      "/",
+      "/",
+      "/",
+      "/about",
+      "/services",
+      "/portfolio",
+      "/faq",
+      "/contact",
+      "/booking",
+      "/booking?service=bridal",
+      "/booking?service=engagement",
+      "/booking?service=party",
+      "/booking?service=reception",
+      "/booking?service=hd",
+      "/booking?service=airbrush",
+      "/booking?service=hairstyling",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "https://www.instagram.com/monia_makeupartist/",
+      "mailto:moniathaur285@gmail.com",
+      "/credits",
+      "/privacy",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "/booking"
+    ],
+    "emptyLinks": 0,
+    "unnamedButtons": 0,
+    "seo": {
+      "description": "Bridal and occasion makeup artistry by Monia.",
+      "ogTitle": "Page not found | Monia Makeup Artist",
+      "ogImage": "http://localhost:4180/og-cover.jpg",
+      "canonical": "http://localhost:4180/this-page-does-not-exist",
+      "lang": "en",
+      "jsonld": 1,
+      "robots": "noindex, nofollow"
+    },
+    "landmarks": {
+      "main": 1,
+      "nav": 2,
+      "header": 1,
+      "footer": 1
+    },
+    "headingSkips": 0,
+    "axe": {
+      "violations": [],
+      "needsReview": []
+    },
+    "watch": {
+      "console": [
+        "warning: No `HydrateFallback` element provided to render during initial hydration"
+      ],
+      "pageErrors": [],
+      "failed": [],
+      "badResponses": []
+    }
+  },
+  {
+    "width": 1920,
+    "route": "/",
+    "status": 200,
+    "title": "Monia Makeup Artist | Beauty, composed.",
+    "h1": [
+      "Beauty, composed."
+    ],
+    "horizontalOverflow": false,
+    "overflowing": [],
+    "images": 21,
+    "brokenImages": [],
+    "missingAlt": 0,
+    "blurry": [],
+    "smallTargets": [
+      "a \"FAQ\" 31x32",
+      "a \"+91 97801 76249\" 111x20"
+    ],
+    "links": [
+      "#main",
+      "/",
+      "/",
+      "/about",
+      "/services",
+      "/portfolio",
+      "/faq",
+      "/contact",
+      "tel:+919780176249",
+      "/booking",
+      "/booking",
+      "/portfolio",
+      "/credits",
+      "/booking?service=bridal",
+      "/booking?service=engagement",
+      "/booking?service=party",
+      "/booking?service=reception",
+      "/services",
+      "/portfolio",
+      "/portfolio",
+      "/portfolio",
+      "/portfolio",
+      "/portfolio",
+      "/portfolio",
+      "/portfolio",
+      "/about",
+      "/about",
+      "https://www.instagram.com/monia_makeupartist/",
+      "https://www.instagram.com/monia_makeupartist/",
+      "https://www.instagram.com/monia_makeupartist/",
+      "https://www.instagram.com/monia_makeupartist/",
+      "https://www.instagram.com/monia_makeupartist/",
+      "https://www.instagram.com/monia_makeupartist/",
+      "https://www.instagram.com/monia_makeupartist/",
+      "https://www.instagram.com/monia_makeupartist/",
+      "/booking",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "https://www.instagram.com/monia_makeupartist/",
+      "/",
+      "/",
+      "/about",
+      "/services",
+      "/portfolio",
+      "/faq",
+      "/contact",
+      "/booking",
+      "/booking?service=bridal",
+      "/booking?service=engagement",
+      "/booking?service=party",
+      "/booking?service=reception",
+      "/booking?service=hd",
+      "/booking?service=airbrush",
+      "/booking?service=hairstyling",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "https://www.instagram.com/monia_makeupartist/",
+      "mailto:moniathaur285@gmail.com",
+      "/credits",
+      "/privacy",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "/booking"
+    ],
+    "emptyLinks": 0,
+    "unnamedButtons": 0,
+    "seo": {
+      "description": "Bridal and occasion makeup artistry by Monia.",
+      "ogTitle": "Monia Makeup Artist | Beauty, composed.",
+      "ogImage": "http://localhost:4180/og-cover.jpg",
+      "canonical": "http://localhost:4180/",
+      "lang": "en",
+      "jsonld": 1,
+      "robots": "index, follow"
+    },
+    "landmarks": {
+      "main": 1,
+      "nav": 2,
+      "header": 1,
+      "footer": 1
+    },
+    "headingSkips": 0,
+    "axe": {
+      "violations": [],
+      "needsReview": [
+        {
+          "id": "color-contrast",
+          "nodes": 42
+        }
+      ]
+    },
+    "watch": {
+      "console": [],
+      "pageErrors": [],
+      "failed": [],
+      "badResponses": []
+    }
+  },
+  {
+    "width": 1920,
+    "route": "/about",
+    "status": 200,
+    "title": "About | Monia Makeup Artist",
+    "h1": [
+      "Meet Monia"
+    ],
+    "horizontalOverflow": false,
+    "overflowing": [
+      "div.absolute inset-0 -115→2035",
+      "div.h-full w-full -115→2035",
+      "picture. -115→2035",
+      "img.h-full w-full object-cover transition-op -115→2035"
+    ],
+    "images": 3,
+    "brokenImages": [],
+    "missingAlt": 0,
+    "blurry": [],
+    "smallTargets": [
+      "a \"FAQ\" 31x32",
+      "a \"+91 97801 76249\" 111x20"
+    ],
+    "links": [
+      "#main",
+      "/",
+      "/",
+      "/about",
+      "/services",
+      "/portfolio",
+      "/faq",
+      "/contact",
+      "tel:+919780176249",
+      "/booking",
+      "/booking",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "https://www.instagram.com/monia_makeupartist/",
+      "/",
+      "/",
+      "/about",
+      "/services",
+      "/portfolio",
+      "/faq",
+      "/contact",
+      "/booking",
+      "/booking?service=bridal",
+      "/booking?service=engagement",
+      "/booking?service=party",
+      "/booking?service=reception",
+      "/booking?service=hd",
+      "/booking?service=airbrush",
+      "/booking?service=hairstyling",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "https://www.instagram.com/monia_makeupartist/",
+      "mailto:moniathaur285@gmail.com",
+      "/credits",
+      "/privacy",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "/booking"
+    ],
+    "emptyLinks": 0,
+    "unnamedButtons": 0,
+    "seo": {
+      "description": "Meet Monia, a makeup artist for brides and special occasions.",
+      "ogTitle": "About | Monia Makeup Artist",
+      "ogImage": "http://localhost:4180/og-cover.jpg",
+      "canonical": "http://localhost:4180/about",
+      "lang": "en",
+      "jsonld": 1,
+      "robots": "index, follow"
+    },
+    "landmarks": {
+      "main": 1,
+      "nav": 2,
+      "header": 1,
+      "footer": 1
+    },
+    "headingSkips": 0,
+    "axe": {
+      "violations": [],
+      "needsReview": [
+        {
+          "id": "color-contrast",
+          "nodes": 15
+        }
+      ]
+    },
+    "watch": {
+      "console": [
+        "warning: No `HydrateFallback` element provided to render during initial hydration"
+      ],
+      "pageErrors": [],
+      "failed": [],
+      "badResponses": []
+    }
+  },
+  {
+    "width": 1920,
+    "route": "/services",
+    "status": 200,
+    "title": "Services | Monia Makeup Artist",
+    "h1": [
+      "Makeup & hair"
+    ],
+    "horizontalOverflow": false,
+    "overflowing": [],
+    "images": 7,
+    "brokenImages": [],
+    "missingAlt": 0,
+    "blurry": [],
+    "smallTargets": [
+      "a \"FAQ\" 31x32",
+      "a \"+91 97801 76249\" 111x20"
+    ],
+    "links": [
+      "#main",
+      "/",
+      "/",
+      "/about",
+      "/services",
+      "/portfolio",
+      "/faq",
+      "/contact",
+      "tel:+919780176249",
+      "/booking",
+      "/booking?service=bridal",
+      "/booking?service=engagement",
+      "/booking?service=party",
+      "/booking?service=reception",
+      "/booking?service=hd",
+      "/booking?service=airbrush",
+      "/booking?service=hairstyling",
+      "/booking",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "https://www.instagram.com/monia_makeupartist/",
+      "/",
+      "/",
+      "/about",
+      "/services",
+      "/portfolio",
+      "/faq",
+      "/contact",
+      "/booking",
+      "/booking?service=bridal",
+      "/booking?service=engagement",
+      "/booking?service=party",
+      "/booking?service=reception",
+      "/booking?service=hd",
+      "/booking?service=airbrush",
+      "/booking?service=hairstyling",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "https://www.instagram.com/monia_makeupartist/",
+      "mailto:moniathaur285@gmail.com",
+      "/credits",
+      "/privacy",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "/booking"
+    ],
+    "emptyLinks": 0,
+    "unnamedButtons": 0,
+    "seo": {
+      "description": "Bridal, engagement, party, reception, HD and airbrush makeup and hairstyling. Send a request for a personal quote.",
+      "ogTitle": "Services | Monia Makeup Artist",
+      "ogImage": "http://localhost:4180/og-cover.jpg",
+      "canonical": "http://localhost:4180/services",
+      "lang": "en",
+      "jsonld": 1,
+      "robots": "index, follow"
+    },
+    "landmarks": {
+      "main": 1,
+      "nav": 2,
+      "header": 1,
+      "footer": 1
+    },
+    "headingSkips": 0,
+    "axe": {
+      "violations": [],
+      "needsReview": [
+        {
+          "id": "color-contrast",
+          "nodes": 8
+        }
+      ]
+    },
+    "watch": {
+      "console": [
+        "warning: No `HydrateFallback` element provided to render during initial hydration"
+      ],
+      "pageErrors": [],
+      "failed": [],
+      "badResponses": []
+    }
+  },
+  {
+    "width": 1920,
+    "route": "/portfolio",
+    "status": 200,
+    "title": "Portfolio | Monia Makeup Artist",
+    "h1": [
+      "Selected work"
+    ],
+    "horizontalOverflow": false,
+    "overflowing": [],
+    "images": 18,
+    "brokenImages": [],
+    "missingAlt": 0,
+    "blurry": [],
+    "smallTargets": [
+      "a \"FAQ\" 31x32",
+      "a \"+91 97801 76249\" 111x20"
+    ],
+    "links": [
+      "#main",
+      "/",
+      "/",
+      "/about",
+      "/services",
+      "/portfolio",
+      "/faq",
+      "/contact",
+      "tel:+919780176249",
+      "/booking",
+      "/credits",
+      "/booking",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "https://www.instagram.com/monia_makeupartist/",
+      "/",
+      "/",
+      "/about",
+      "/services",
+      "/portfolio",
+      "/faq",
+      "/contact",
+      "/booking",
+      "/booking?service=bridal",
+      "/booking?service=engagement",
+      "/booking?service=party",
+      "/booking?service=reception",
+      "/booking?service=hd",
+      "/booking?service=airbrush",
+      "/booking?service=hairstyling",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "https://www.instagram.com/monia_makeupartist/",
+      "mailto:moniathaur285@gmail.com",
+      "/credits",
+      "/privacy",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "/booking"
+    ],
+    "emptyLinks": 0,
+    "unnamedButtons": 0,
+    "seo": {
+      "description": "A selection of bridal and occasion makeup looks.",
+      "ogTitle": "Portfolio | Monia Makeup Artist",
+      "ogImage": "http://localhost:4180/og-cover.jpg",
+      "canonical": "http://localhost:4180/portfolio",
+      "lang": "en",
+      "jsonld": 1,
+      "robots": "index, follow"
+    },
+    "landmarks": {
+      "main": 1,
+      "nav": 2,
+      "header": 1,
+      "footer": 1
+    },
+    "headingSkips": 0,
+    "axe": {
+      "violations": [],
+      "needsReview": [
+        {
+          "id": "color-contrast",
+          "nodes": 27
+        }
+      ]
+    },
+    "watch": {
+      "console": [
+        "warning: No `HydrateFallback` element provided to render during initial hydration"
+      ],
+      "pageErrors": [],
+      "failed": [],
+      "badResponses": []
+    }
+  },
+  {
+    "width": 1920,
+    "route": "/booking",
+    "status": 200,
+    "title": "Book Appointment | Monia Makeup Artist",
+    "h1": [
+      "Book your appointment"
+    ],
+    "horizontalOverflow": false,
+    "overflowing": [
+      "div.absolute inset-0 -115→2035",
+      "div.h-full w-full -115→2035",
+      "picture. -115→2035",
+      "img.h-full w-full object-cover transition-op -115→2035"
+    ],
+    "images": 1,
+    "brokenImages": [],
+    "missingAlt": 0,
+    "blurry": [],
+    "smallTargets": [
+      "a \"FAQ\" 31x32",
+      "a \"+91 97801 76249\" 111x20"
+    ],
+    "links": [
+      "#main",
+      "/",
+      "/",
+      "/about",
+      "/services",
+      "/portfolio",
+      "/faq",
+      "/contact",
+      "tel:+919780176249",
+      "/booking",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup.%20Is%20that%20date%20available%3F%20My%20name%20is%20%5Bname%5D.",
+      "/privacy",
+      "/",
+      "/",
+      "/about",
+      "/services",
+      "/portfolio",
+      "/faq",
+      "/contact",
+      "/booking",
+      "/booking?service=bridal",
+      "/booking?service=engagement",
+      "/booking?service=party",
+      "/booking?service=reception",
+      "/booking?service=hd",
+      "/booking?service=airbrush",
+      "/booking?service=hairstyling",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "https://www.instagram.com/monia_makeupartist/",
+      "mailto:moniathaur285@gmail.com",
+      "/credits",
+      "/privacy",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "/booking"
+    ],
+    "emptyLinks": 0,
+    "unnamedButtons": 0,
+    "seo": {
+      "description": "Request a makeup appointment. Choose your service, date and time, and Monia confirms availability personally.",
+      "ogTitle": "Book Appointment | Monia Makeup Artist",
+      "ogImage": "http://localhost:4180/og-cover.jpg",
+      "canonical": "http://localhost:4180/booking",
+      "lang": "en",
+      "jsonld": 1,
+      "robots": "index, follow"
+    },
+    "landmarks": {
+      "main": 1,
+      "nav": 2,
+      "header": 1,
+      "footer": 1
+    },
+    "headingSkips": 0,
+    "axe": {
+      "violations": [],
+      "needsReview": [
+        {
+          "id": "color-contrast",
+          "nodes": 5
+        }
+      ]
+    },
+    "watch": {
+      "console": [
+        "warning: No `HydrateFallback` element provided to render during initial hydration"
+      ],
+      "pageErrors": [],
+      "failed": [],
+      "badResponses": []
+    }
+  },
+  {
+    "width": 1920,
+    "route": "/contact",
+    "status": 200,
+    "title": "Contact | Monia Makeup Artist",
+    "h1": [
+      "Get in touch"
+    ],
+    "horizontalOverflow": false,
+    "overflowing": [
+      "div.absolute inset-0 -115→2035",
+      "div.h-full w-full -115→2035",
+      "picture. -115→2035",
+      "img.h-full w-full object-cover transition-op -115→2035"
+    ],
+    "images": 1,
+    "brokenImages": [],
+    "missingAlt": 0,
+    "blurry": [],
+    "smallTargets": [
+      "a \"FAQ\" 31x32",
+      "a \"+91 97801 76249\" 111x20"
+    ],
+    "links": [
+      "#main",
+      "/",
+      "/",
+      "/about",
+      "/services",
+      "/portfolio",
+      "/faq",
+      "/contact",
+      "tel:+919780176249",
+      "/booking",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "https://www.instagram.com/monia_makeupartist/",
+      "mailto:moniathaur285@gmail.com",
+      "/booking",
+      "/",
+      "/",
+      "/about",
+      "/services",
+      "/portfolio",
+      "/faq",
+      "/contact",
+      "/booking",
+      "/booking?service=bridal",
+      "/booking?service=engagement",
+      "/booking?service=party",
+      "/booking?service=reception",
+      "/booking?service=hd",
+      "/booking?service=airbrush",
+      "/booking?service=hairstyling",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "https://www.instagram.com/monia_makeupartist/",
+      "mailto:moniathaur285@gmail.com",
+      "/credits",
+      "/privacy",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "/booking"
+    ],
+    "emptyLinks": 0,
+    "unnamedButtons": 0,
+    "seo": {
+      "description": "Call, WhatsApp, email or send a message to enquire about makeup services.",
+      "ogTitle": "Contact | Monia Makeup Artist",
+      "ogImage": "http://localhost:4180/og-cover.jpg",
+      "canonical": "http://localhost:4180/contact",
+      "lang": "en",
+      "jsonld": 1,
+      "robots": "index, follow"
+    },
+    "landmarks": {
+      "main": 1,
+      "nav": 2,
+      "header": 1,
+      "footer": 1
+    },
+    "headingSkips": 0,
+    "axe": {
+      "violations": [],
+      "needsReview": [
+        {
+          "id": "color-contrast",
+          "nodes": 5
+        }
+      ]
+    },
+    "watch": {
+      "console": [
+        "warning: No `HydrateFallback` element provided to render during initial hydration"
+      ],
+      "pageErrors": [],
+      "failed": [],
+      "badResponses": []
+    }
+  },
+  {
+    "width": 1920,
+    "route": "/faq",
+    "status": 200,
+    "title": "FAQ | Monia Makeup Artist",
+    "h1": [
+      "Frequently asked questions"
+    ],
+    "horizontalOverflow": false,
+    "overflowing": [],
+    "images": 0,
+    "brokenImages": [],
+    "missingAlt": 0,
+    "blurry": [],
+    "smallTargets": [
+      "a \"FAQ\" 31x32",
+      "a \"+91 97801 76249\" 111x20"
+    ],
+    "links": [
+      "#main",
+      "/",
+      "/",
+      "/about",
+      "/services",
+      "/portfolio",
+      "/faq",
+      "/contact",
+      "tel:+919780176249",
+      "/booking",
+      "/contact",
+      "/",
+      "/",
+      "/about",
+      "/services",
+      "/portfolio",
+      "/faq",
+      "/contact",
+      "/booking",
+      "/booking?service=bridal",
+      "/booking?service=engagement",
+      "/booking?service=party",
+      "/booking?service=reception",
+      "/booking?service=hd",
+      "/booking?service=airbrush",
+      "/booking?service=hairstyling",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "https://www.instagram.com/monia_makeupartist/",
+      "mailto:moniathaur285@gmail.com",
+      "/credits",
+      "/privacy",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "/booking"
+    ],
+    "emptyLinks": 0,
+    "unnamedButtons": 0,
+    "seo": {
+      "description": "Answers to common questions about booking, pricing and preparing for your makeup appointment.",
+      "ogTitle": "FAQ | Monia Makeup Artist",
+      "ogImage": "http://localhost:4180/og-cover.jpg",
+      "canonical": "http://localhost:4180/faq",
+      "lang": "en",
+      "jsonld": 1,
+      "robots": "index, follow"
+    },
+    "landmarks": {
+      "main": 1,
+      "nav": 2,
+      "header": 1,
+      "footer": 1
+    },
+    "headingSkips": 0,
+    "axe": {
+      "violations": [],
+      "needsReview": []
+    },
+    "watch": {
+      "console": [
+        "warning: No `HydrateFallback` element provided to render during initial hydration"
+      ],
+      "pageErrors": [],
+      "failed": [],
+      "badResponses": []
+    }
+  },
+  {
+    "width": 1920,
+    "route": "/privacy",
+    "status": 200,
+    "title": "Privacy Policy | Monia Makeup Artist",
+    "h1": [
+      "Privacy Policy"
+    ],
+    "horizontalOverflow": false,
+    "overflowing": [],
+    "images": 0,
+    "brokenImages": [],
+    "missingAlt": 0,
+    "blurry": [],
+    "smallTargets": [
+      "a \"FAQ\" 31x32",
+      "a \"+91 97801 76249\" 111x20"
+    ],
+    "links": [
+      "#main",
+      "/",
+      "/",
+      "/about",
+      "/services",
+      "/portfolio",
+      "/faq",
+      "/contact",
+      "tel:+919780176249",
+      "/booking",
+      "/",
+      "/",
+      "/about",
+      "/services",
+      "/portfolio",
+      "/faq",
+      "/contact",
+      "/booking",
+      "/booking?service=bridal",
+      "/booking?service=engagement",
+      "/booking?service=party",
+      "/booking?service=reception",
+      "/booking?service=hd",
+      "/booking?service=airbrush",
+      "/booking?service=hairstyling",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "https://www.instagram.com/monia_makeupartist/",
+      "mailto:moniathaur285@gmail.com",
+      "/credits",
+      "/privacy",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "/booking"
+    ],
+    "emptyLinks": 0,
+    "unnamedButtons": 0,
+    "seo": {
+      "description": "How your details are used when you enquire or request an appointment.",
+      "ogTitle": "Privacy Policy | Monia Makeup Artist",
+      "ogImage": "http://localhost:4180/og-cover.jpg",
+      "canonical": "http://localhost:4180/privacy",
+      "lang": "en",
+      "jsonld": 1,
+      "robots": "index, follow"
+    },
+    "landmarks": {
+      "main": 1,
+      "nav": 2,
+      "header": 1,
+      "footer": 1
+    },
+    "headingSkips": 0,
+    "axe": {
+      "violations": [],
+      "needsReview": []
+    },
+    "watch": {
+      "console": [
+        "warning: No `HydrateFallback` element provided to render during initial hydration"
+      ],
+      "pageErrors": [],
+      "failed": [],
+      "badResponses": []
+    }
+  },
+  {
+    "width": 1920,
+    "route": "/credits",
+    "status": 200,
+    "title": "Image credits | Monia Makeup Artist",
+    "h1": [
+      "Image credits"
+    ],
+    "horizontalOverflow": false,
+    "overflowing": [],
+    "images": 20,
+    "brokenImages": [],
+    "missingAlt": 0,
+    "blurry": [],
+    "smallTargets": [
+      "a \"FAQ\" 31x32",
+      "a \"+91 97801 76249\" 111x20",
+      "a \"The Artist Studio\" 94x20",
+      "a \"Alok Verma\" 66x20",
+      "a \"gurpreet singh\" 84x20",
+      "a \"SKG Photography\" 101x20"
+    ],
+    "links": [
+      "#main",
+      "/",
+      "/",
+      "/about",
+      "/services",
+      "/portfolio",
+      "/faq",
+      "/contact",
+      "tel:+919780176249",
+      "/booking",
+      "https://unsplash.com",
+      "https://unsplash.com/license",
+      "https://unsplash.com/photos/oeKiBmplBtU",
+      "https://unsplash.com/photos/ohENjR9w0bk",
+      "https://unsplash.com/photos/4raRmmjLD80",
+      "https://unsplash.com/photos/zW7hVlt6Oa0",
+      "https://unsplash.com/photos/2DZmm6QKFQE",
+      "https://unsplash.com/photos/N9hRh86R4T0",
+      "https://unsplash.com/photos/fKZSH1fQIw8",
+      "https://unsplash.com/photos/Uv0BoKKdxos",
+      "https://unsplash.com/photos/KxHcyNOIO_M",
+      "https://unsplash.com/photos/Xqa_NWl4xEY",
+      "https://unsplash.com/photos/VLJV46hPLSM",
+      "https://unsplash.com/photos/NNScqi_QYYU",
+      "https://unsplash.com/photos/mYgdvfL9uDo",
+      "https://unsplash.com/photos/zAs25s0ve6E",
+      "https://unsplash.com/photos/24x4t3pFvUk",
+      "https://unsplash.com/photos/sYIqGW3hufI",
+      "https://unsplash.com/photos/YL4xphQzZrw",
+      "https://unsplash.com/photos/GCACVlOo2g8",
+      "https://unsplash.com/photos/n42VxNU5288",
+      "https://unsplash.com/photos/S08VfhoKhQI",
+      "/",
+      "/",
+      "/about",
+      "/services",
+      "/portfolio",
+      "/faq",
+      "/contact",
+      "/booking",
+      "/booking?service=bridal",
+      "/booking?service=engagement",
+      "/booking?service=party",
+      "/booking?service=reception",
+      "/booking?service=hd",
+      "/booking?service=airbrush",
+      "/booking?service=hairstyling",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "https://www.instagram.com/monia_makeupartist/",
+      "mailto:moniathaur285@gmail.com",
+      "/credits",
+      "/privacy",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "/booking"
+    ],
+    "emptyLinks": 0,
+    "unnamedButtons": 0,
+    "seo": {
+      "description": "Credits for the demonstration photography used on this website.",
+      "ogTitle": "Image credits | Monia Makeup Artist",
+      "ogImage": "http://localhost:4180/og-cover.jpg",
+      "canonical": "http://localhost:4180/credits",
+      "lang": "en",
+      "jsonld": 1,
+      "robots": "index, follow"
+    },
+    "landmarks": {
+      "main": 1,
+      "nav": 2,
+      "header": 1,
+      "footer": 1
+    },
+    "headingSkips": 0,
+    "axe": {
+      "violations": [],
+      "needsReview": []
+    },
+    "watch": {
+      "console": [
+        "warning: No `HydrateFallback` element provided to render during initial hydration"
+      ],
+      "pageErrors": [],
+      "failed": [],
+      "badResponses": []
+    }
+  },
+  {
+    "width": 1920,
+    "route": "/this-page-does-not-exist",
+    "status": 200,
+    "title": "Page not found | Monia Makeup Artist",
+    "h1": [
+      "This page can’t be found"
+    ],
+    "horizontalOverflow": false,
+    "overflowing": [],
+    "images": 0,
+    "brokenImages": [],
+    "missingAlt": 0,
+    "blurry": [],
+    "smallTargets": [
+      "a \"FAQ\" 31x32",
+      "a \"+91 97801 76249\" 111x20"
+    ],
+    "links": [
+      "#main",
+      "/",
+      "/",
+      "/about",
+      "/services",
+      "/portfolio",
+      "/faq",
+      "/contact",
+      "tel:+919780176249",
+      "/booking",
+      "/",
+      "/",
+      "/",
+      "/about",
+      "/services",
+      "/portfolio",
+      "/faq",
+      "/contact",
+      "/booking",
+      "/booking?service=bridal",
+      "/booking?service=engagement",
+      "/booking?service=party",
+      "/booking?service=reception",
+      "/booking?service=hd",
+      "/booking?service=airbrush",
+      "/booking?service=hairstyling",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "https://www.instagram.com/monia_makeupartist/",
+      "mailto:moniathaur285@gmail.com",
+      "/credits",
+      "/privacy",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "tel:+919780176249",
+      "https://wa.me/919780176249?text=Hello%20Monia%2C%20I'd%20like%20to%20enquire%20about%20makeup%20services.",
+      "/booking"
+    ],
+    "emptyLinks": 0,
+    "unnamedButtons": 0,
+    "seo": {
+      "description": "Bridal and occasion makeup artistry by Monia.",
+      "ogTitle": "Page not found | Monia Makeup Artist",
+      "ogImage": "http://localhost:4180/og-cover.jpg",
+      "canonical": "http://localhost:4180/this-page-does-not-exist",
+      "lang": "en",
+      "jsonld": 1,
+      "robots": "noindex, nofollow"
+    },
+    "landmarks": {
+      "main": 1,
+      "nav": 2,
+      "header": 1,
+      "footer": 1
+    },
+    "headingSkips": 0,
+    "axe": {
+      "violations": [],
+      "needsReview": []
+    },
+    "watch": {
+      "console": [
+        "warning: No `HydrateFallback` element provided to render during initial hydration"
+      ],
+      "pageErrors": [],
+      "failed": [],
+      "badResponses": []
+    }
+  }
+]

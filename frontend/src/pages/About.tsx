@@ -53,7 +53,7 @@ export default function About() {
             {about.philosophy.map((p, i) => (
               <Reveal key={p.title} delay={i * 0.12}>
                 <div className="card h-full bg-ivory text-center">
-                  <span className="font-display text-5xl text-champagne">{String(i + 1).padStart(2, '0')}</span>
+                  <span className="font-display text-5xl text-champagne-dark">{String(i + 1).padStart(2, '0')}</span>
                   <h3 className="display-md mt-3 !text-2xl">{p.title}</h3>
                   <p className="mt-3 text-charcoal-soft">{p.text}</p>
                 </div>
