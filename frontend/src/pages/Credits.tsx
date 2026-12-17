@@ -21,7 +21,7 @@ export default function Credits() {
                 <p className="font-display text-xl">{m.alt}</p>
                 <p className="text-sm text-charcoal-muted">{m.category}</p>
               </div>
-              <a className="shrink-0 text-sm underline decoration-champagne underline-offset-4" href={m.credit.url} target="_blank" rel="noopener noreferrer">{m.credit.photographer}</a>
+              <a className="-my-2 inline-flex min-h-11 shrink-0 items-center text-sm underline decoration-champagne underline-offset-4" href={m.credit.url} target="_blank" rel="noopener noreferrer">{m.credit.photographer}</a>
             </li>
           ))}
         </ul>

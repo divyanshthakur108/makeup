@@ -147,7 +147,7 @@
   {
     "name": "Regex-special search input is escaped (no ReDoS / error)",
     "pass": true,
-    "detail": "12 ms"
+    "detail": "9 ms"
   },
   {
     "name": "Mass assignment (status/adminNotes/_id) ignored on public form",
@@ -197,7 +197,7 @@
   {
     "name": "Path-traversal filename cannot choose where the file is stored",
     "pass": true,
-    "detail": "key=6e8bd5c3-a79f-4e91-a950-3a5113d0c86f.webp url=/uploads/6e8bd5c3-a79f-4e91-a950-3a5113d0c86f.webp"
+    "detail": "key=8764f4b4-8b71-45d2-bd6a-9ead692518ed.webp url=/uploads/8764f4b4-8b71-45d2-bd6a-9ead692518ed.webp"
   },
   {
     "name": "Uploaded file is served as an image with nosniff",

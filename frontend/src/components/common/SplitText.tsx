@@ -1,4 +1,4 @@
-import { motion, useReducedMotion, type Variants } from 'framer-motion';
+import { m as motion, useReducedMotion, type Variants } from 'framer-motion';
 import { ease } from '@/lib/motion';
 
 const tags = { h1: motion.h1, h2: motion.h2, h3: motion.h3, p: motion.p } as const;

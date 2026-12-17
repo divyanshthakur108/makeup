@@ -18,8 +18,8 @@
 @layer components {
   /* Type */
   .eyebrow { @apply font-sans text-xs font-medium uppercase tracking-luxe text-champagne-dark; }
-  .display-xl { @apply font-display text-6xl leading-[1.05] md:text-8xl; }
-  .display-lg { @apply font-display text-4xl leading-tight md:text-6xl; }
+  .display-xl { @apply font-display text-[clamp(2.75rem,13.5vw,3.75rem)] leading-[1.05] md:text-8xl; }
+  .display-lg { @apply font-display text-[clamp(1.875rem,9.5vw,2.25rem)] leading-tight md:text-6xl; }
   .display-md { @apply font-display text-3xl leading-snug md:text-4xl; }
   .lead { @apply text-lg leading-relaxed text-charcoal-soft; }
   .gold-text { @apply bg-gradient-to-br from-[#B0903F] via-[#9A7B30] to-champagne-dark bg-clip-text text-transparent; }
@@ -39,7 +39,7 @@
   .btn-ghost { @apply btn px-0 text-charcoal underline decoration-champagne decoration-1 underline-offset-8 hover:text-champagne-dark; }
 
   /* Cards */
-  .card { @apply border border-champagne/25 bg-white/60 p-8 transition duration-500 ease-luxe hover:-translate-y-1 hover:shadow-soft; }
+  .card { @apply border border-champagne/25 bg-white/60 p-6 sm:p-8 transition duration-500 ease-luxe hover:-translate-y-1 hover:shadow-soft; }
   .card-blush { @apply bg-blush-light p-8 transition duration-500 ease-luxe hover:-translate-y-1 hover:shadow-soft; }
   .card-dark { @apply bg-charcoal p-8 text-ivory [&_h3]:text-ivory; }
 
@@ -52,6 +52,15 @@
 }
 
 @layer utilities {
+  /* below-the-fold sections skip style/layout/paint until near the viewport (big first-load saving on phones) */
+  .defer-paint { content-visibility: auto; contain-intrinsic-size: auto 900px; }
+  /* staff dashboard on phones: every control is a comfortable touch target */
+  @media (max-width: 1023px) {
+    .admin-ui button, .admin-ui select { min-height: 2.5rem; }
+    .admin-ui button:not(.btn-primary):not(.btn-outline):not(.btn-ghost) { display: inline-flex; align-items: center; padding-inline: 0.5rem; }
+  }
+  .no-scrollbar { scrollbar-width: none; }
+  .no-scrollbar::-webkit-scrollbar { display: none; }
   .arch { border-top-left-radius: 9999px; border-top-right-radius: 9999px; }
   .marquee { animation: marquee 48s linear infinite; }
   @keyframes marquee { to { transform: translateX(-50%); } }

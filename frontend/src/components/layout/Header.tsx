@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { Link, NavLink, useLocation } from 'react-router-dom';
-import { AnimatePresence, motion } from 'framer-motion';
+import { AnimatePresence, m as motion } from 'framer-motion';
 import { nav } from '@/content/site';
 import { useContact } from '@/hooks/useContent';
 import { startScroll, stopScroll } from '@/lib/smoothScroll';

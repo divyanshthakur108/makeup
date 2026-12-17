@@ -1,6 +1,6 @@
 import { useEffect } from 'react';
 import { Outlet, useLocation } from 'react-router-dom';
-import { motion } from 'framer-motion';
+import { m as motion } from 'framer-motion';
 import { Header } from './Header';
 import { Footer } from './Footer';
 import { WhatsAppButton } from './WhatsAppButton';
@@ -21,6 +21,7 @@ function RouteProgress({ id }: { id: string }) {
 
 export function Layout() {
   const { pathname } = useLocation();
+  const isAdmin = pathname.startsWith('/admin'); // staff area: no marketing call/WhatsApp bars covering the tools
   useSmoothScroll();
   useEffect(() => {
     scrollToTop();
@@ -34,9 +35,9 @@ export function Layout() {
       <motion.main id="main" key={pathname} className="flex-1" initial={{ opacity: 0, y: 14 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.7, ease }}>
         <Outlet />
       </motion.main>
-      <div className="pb-14 md:pb-0"><Footer /></div>
-      <WhatsAppButton />
-      <MobileActionBar />
+      <div className={isAdmin ? '' : 'pb-14 md:pb-0'}><Footer /></div>
+      {!isAdmin && <WhatsAppButton />}
+      {!isAdmin && <MobileActionBar />}
     </div>
   );
 }

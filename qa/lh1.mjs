@@ -1,0 +1,9 @@
+import { chromePath } from './lib.mjs';
+import lighthouse from 'lighthouse'; import * as cl from 'chrome-launcher';
+const chrome = await cl.launch({ chromePath: chromePath(), chromeFlags: ['--headless=new'] });
+const r = await lighthouse(process.argv[2] || 'http://localhost:4180/', { port: chrome.port, output: 'json', logLevel: 'error', onlyCategories: ['performance', 'seo'] });
+const a = r.lhr.audits;
+const lcp = a['largest-contentful-paint-element'] || a['lcp-breakdown-insight'] || { details: {} }; console.log(Object.keys(a).filter((k) => /lcp|insight/.test(k)).join(',')); console.log('LCP el:', JSON.stringify(lcp.details?.items?.[0]?.items?.[0]?.node?.snippet?.slice(0, 160)), lcp.details?.items?.[1]?.items?.map((x) => `${x.phase}:${Math.round(x.timing)}`).join(' '));
+for (const k of ['render-blocking-resources', 'unused-javascript', 'unused-css-rules', 'font-display', 'bootup-time', 'mainthread-work-breakdown', 'third-party-summary', 'uses-responsive-images', 'modern-image-formats', 'unminified-javascript', 'long-tasks', 'prioritize-lcp-image', 'lcp-lazy-loaded']) { const x = a[k]; if (x) console.log(k, x.score, x.displayValue ?? '', (x.details?.items || []).slice(0, 5).map((i) => (i.url || i.name || i.group || i.node?.snippet || '').toString().slice(-60) + ' ' + (i.wastedBytes ?? i.duration ?? i.total ?? '')).join(' | ')); }
+for (const k of ['lcp-breakdown-insight','lcp-discovery-insight','render-blocking-insight','image-delivery-insight','network-dependency-tree-insight']) console.log(k, JSON.stringify(a[k].details).slice(0, 900));console.log('link-text:', JSON.stringify(a['link-text'].details?.items?.slice(0,5)));console.log('SEO fails:', Object.values(r.lhr.audits).filter((x) => r.lhr.categories.seo.auditRefs.some((q) => q.id === x.id) && x.score === 0).map((x) => x.id + ': ' + x.title));
+await chrome.kill();

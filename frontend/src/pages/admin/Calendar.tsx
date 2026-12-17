@@ -44,9 +44,9 @@ export function BookingCalendar({ openAppointments }: { openAppointments: () => 
   return (
     <div>
       <div className="mb-5 flex flex-wrap items-center justify-between gap-4">
-        <div className="flex items-center gap-3">
+        <div className="flex flex-wrap items-center justify-center gap-x-2 gap-y-1 sm:gap-3">
           <button className="btn-ghost !px-3" onClick={() => move(-1)} aria-label="Previous month">‹</button>
-          <h3 className="display-md min-w-[11rem] text-center !text-3xl">{cursor.toLocaleDateString('en-IN', { month: 'long', year: 'numeric', timeZone: 'UTC' })}</h3>
+          <h3 className="display-md min-w-[10rem] text-center !text-2xl sm:!text-3xl">{cursor.toLocaleDateString('en-IN', { month: 'long', year: 'numeric', timeZone: 'UTC' })}</h3>
           <button className="btn-ghost !px-3" onClick={() => move(1)} aria-label="Next month">›</button>
           <button className="btn-ghost" onClick={() => { setCursor(new Date(Date.UTC(now.getFullYear(), now.getMonth(), 1))); setSelected(null); }}>Today</button>
         </div>

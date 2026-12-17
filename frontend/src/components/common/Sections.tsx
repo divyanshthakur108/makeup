@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { motion } from 'framer-motion';
+import { m as motion } from 'framer-motion';
 import { about } from '@/content/site';
 import { ContactActions } from './ContactActions';
 import { useServices, usePortfolio, useSite, useTestimonials } from '@/hooks/useContent';
@@ -98,7 +98,7 @@ export function AboutTeaser() {
         <div className="gold-rule mt-6" />
         <p className="lead mt-6">{copy.intro}</p>
         <p className="mt-4 text-charcoal-soft">{copy.body[0]}</p>
-        <Link to="/about" className="btn-outline mt-8">Read more</Link>
+        <Link to="/about" className="btn-outline mt-8">Read Monia’s story</Link>
       </Reveal>
     </div>
   );
@@ -108,7 +108,7 @@ export function Testimonials() {
   const testimonials = useTestimonials();
   const site = useSite();
   return (
-    <section className="section bg-blush-light">
+    <section className="section bg-blush-light defer-paint">
       <div className="container-luxe">
         <SectionHeading eyebrow="Kind words" title="Client testimonials" />
         {testimonials.length ? (
@@ -145,7 +145,7 @@ export function InstagramSection() {
   const all = usePortfolio();
   const tiles = [...all.filter((p) => p.featured), ...all.filter((p) => !p.featured)].slice(0, 6);
   return (
-    <section className="section">
+    <section className="section defer-paint">
       <div className="container-luxe">
         <SectionHeading eyebrow="Instagram" title={site.instagram.handle} text="A few favourite looks. See the latest work and behind-the-scenes moments on Instagram." />
         <div className="grid grid-cols-3 gap-2 md:grid-cols-6 md:gap-3">

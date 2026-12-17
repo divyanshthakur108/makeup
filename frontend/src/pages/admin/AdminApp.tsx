@@ -1,4 +1,4 @@
-import { useEffect, useState, type FormEvent } from 'react';
+import { useEffect, useRef, useState, type FormEvent } from 'react';
 import { useSearchParams } from 'react-router-dom';
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
 import { api } from '@/lib/api';
@@ -123,6 +123,8 @@ function Login({ onDone }: { onDone: () => void }) {
 function Dashboard({ onSignOut }: { onSignOut: () => void }) {
   const [params, setParams] = useSearchParams();
   const [confirmOut, setConfirmOut] = useState(false);
+  const navRef = useRef<HTMLElement>(null);
+  useEffect(() => { navRef.current?.querySelector('[aria-current=page]')?.scrollIntoView({ inline: 'center', block: 'nearest' }); }, [params]);
   const me = useQuery({ queryKey: ['admin', 'me'], queryFn: () => api<Row & { role: string }>('/auth/me', { token: getToken() }), retry: false });
   useEffect(() => { if (me.isError) onSignOut(); }, [me.isError, onSignOut]);
   if (me.isLoading || !me.data) return <Loading />;
@@ -133,17 +135,17 @@ function Dashboard({ onSignOut }: { onSignOut: () => void }) {
   const groups = [...new Set(tabs.map((t) => t.group))];
 
   return (
-    <div className="grid gap-8 lg:grid-cols-[14rem_1fr]">
+    <div className="admin-ui grid grid-cols-[minmax(0,1fr)] gap-8 lg:grid-cols-[14rem_minmax(0,1fr)]">
       <aside className="lg:sticky lg:top-28 lg:self-start">
         <p className="mb-1 truncate text-sm">{String(me.data.name || me.data.email)}</p>
         <p className="mb-4"><Badge tone={isAdmin ? 'gold' : 'plain'}>{me.data.role}</Badge></p>
-        <nav aria-label="Admin sections" className="flex flex-wrap gap-x-6 gap-y-4 lg:block lg:space-y-5">
+        <nav ref={navRef} aria-label="Admin sections" className="no-scrollbar -mx-6 flex gap-2 overflow-x-auto px-6 pb-2 md:-mx-10 md:px-10 lg:mx-0 lg:block lg:space-y-5 lg:overflow-visible lg:px-0 lg:pb-0">
           {groups.map((g) => (
-            <div key={g}>
-              <p className="eyebrow mb-2 !text-[10px]">{g}</p>
-              <ul className="flex flex-wrap gap-x-4 gap-y-1 lg:block lg:space-y-1">
+            <div key={g} className="contents lg:block">
+              <p className="eyebrow mb-2 hidden !text-[10px] lg:block">{g}</p>
+              <ul className="contents lg:block lg:space-y-1">
                 {tabs.filter((t) => t.group === g).map((t) => (
-                  <li key={t.id}><button onClick={() => go(t.id)} aria-current={t.id === tab.id ? 'page' : undefined} className={`py-1 text-left text-sm ${t.id === tab.id ? 'font-medium text-champagne-dark underline underline-offset-4' : 'text-charcoal-soft hover:text-charcoal'}`}>{t.label}</button></li>
+                  <li key={t.id}><button onClick={() => go(t.id)} aria-current={t.id === tab.id ? 'page' : undefined} className={`min-h-11 shrink-0 whitespace-nowrap border px-4 text-left text-sm lg:min-h-0 lg:border-0 lg:px-0 lg:py-1 ${t.id === tab.id ? 'border-charcoal bg-charcoal font-medium text-ivory lg:bg-transparent lg:text-champagne-dark lg:underline lg:underline-offset-4' : 'border-champagne/40 text-charcoal-soft hover:text-charcoal'}`}>{t.label}</button></li>
                 ))}
               </ul>
             </div>

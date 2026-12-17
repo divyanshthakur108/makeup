@@ -1,5 +1,5 @@
-import { useEffect, useRef, useState } from 'react';
-import { motion, useReducedMotion, useScroll, useTransform } from 'framer-motion';
+import { useEffect, useRef, useState, type ReactNode, type RefObject } from 'react';
+import { m as motion, useReducedMotion, useScroll, useTransform } from 'framer-motion';
 import manifestJson from '@/content/imageManifest.json';
 import { useSiteImages } from '@/hooks/useSiteImages';
 import { ease } from '@/lib/motion';
@@ -32,6 +32,16 @@ interface Props {
 }
 
 /** Responsive AVIF/WebP picture with blur-up, no layout shift, a curtain reveal and optional parallax. */
+/** Scroll-linked parallax layer. The scroll listener only exists for photos that ask for it (most don't). */
+function ParallaxLayer({ target, parallax, children }: { target: RefObject<HTMLElement | null>; parallax: number; children: ReactNode }) {
+  const { scrollYProgress } = useScroll({ target, offset: ['start end', 'end start'] });
+  const y = useTransform(scrollYProgress, [0, 1], [`-${parallax}%`, `${parallax}%`]);
+  return <motion.div className="absolute inset-0" style={{ y, scale: 1 + (parallax * 2.4) / 100 }}>{children}</motion.div>;
+}
+function Layer({ target, parallax, children }: { target: RefObject<HTMLElement | null>; parallax: number; children: ReactNode }) {
+  return parallax ? <ParallaxLayer target={target} parallax={parallax}>{children}</ParallaxLayer> : <div className="absolute inset-0">{children}</div>;
+}
+
 export function Photo({
   slot, src, alt, ratio, sizes = '(min-width:1024px) 33vw, (min-width:640px) 50vw, 100vw', priority = false,
   reveal = 'curtain', parallax = 0, zoom = true, position = 'center', label, tone = 0, demo = false, className = '',
@@ -45,17 +55,12 @@ export function Photo({
   const ref = useRef<HTMLDivElement>(null);
   const imgRef = useRef<HTMLImageElement>(null);
   const [loaded, setLoaded] = useState(false);
-  const { scrollYProgress } = useScroll({ target: ref, offset: ['start end', 'end start'] });
-  const y = useTransform(scrollYProgress, [0, 1], [`-${parallax}%`, `${parallax}%`]);
   useEffect(() => { if (imgRef.current?.complete && imgRef.current.naturalWidth) setLoaded(true); }, []);
 
   const animate = !reduce && reveal !== 'none';
   const hasPhoto = !!(entry || url);
   const inner = hasPhoto ? (
-    <motion.div
-      className="absolute inset-0"
-      style={parallax && !reduce ? { y, scale: 1 + (parallax * 2.4) / 100 } : undefined}
-    >
+    <Layer target={ref} parallax={reduce ? 0 : parallax}>
       <motion.div
         className="h-full w-full"
         initial={animate && reveal === 'curtain' ? { scale: 1.18 } : false}
@@ -81,7 +86,7 @@ export function Photo({
           </picture>
         )}
       </motion.div>
-    </motion.div>
+    </Layer>
   ) : (
     <div role="img" aria-label={text} className={`flex h-full w-full flex-col items-center justify-center gap-3 bg-gradient-to-br ${tones[tone % tones.length]} text-champagne-dark`}>
       <Bloom className="w-1/3 max-w-[120px]" />
@@ -94,11 +99,11 @@ export function Photo({
       ref={ref}
       className={`group relative overflow-hidden bg-blush-light ${className}`}
       style={{ aspectRatio: aspect, backgroundColor: entry?.color, backgroundImage: entry ? `url(${entry.blur})` : undefined, backgroundSize: 'cover' }}
-      initial={animate && reveal === 'curtain' ? { clipPath: 'inset(0 0 99% 0)' } : animate && reveal === 'fade' ? { opacity: 0 } : false}
+      initial={animate && reveal === 'curtain' && !priority ? { clipPath: 'inset(0 0 99% 0)' } : animate && (reveal === 'fade' || priority) ? { opacity: 0 } : false}
       whileInView={animate && !priority ? (reveal === 'curtain' ? { clipPath: 'inset(0 0 0% 0)' } : { opacity: 1 }) : undefined}
-      animate={animate && priority ? (reveal === 'curtain' ? { clipPath: 'inset(0 0 0% 0)' } : { opacity: 1 }) : undefined}
+      animate={animate && priority ? { opacity: 1 } : undefined}
       viewport={{ once: true, margin: '-40px' }}
-      transition={{ duration: 1.2, ease }}
+      transition={{ duration: priority ? 0.6 : 1.2, ease }}
     >
       {inner}
       {demo && entry && (

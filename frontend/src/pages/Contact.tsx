@@ -88,7 +88,7 @@ export default function Contact() {
     <>
       <PageHero eyebrow="Contact" title="Get in touch" text="The quickest way to reach Monia is by phone or WhatsApp." image="studio-kit" />
       <section className="section container-luxe">
-        <div className={`mx-auto grid max-w-5xl gap-6 sm:grid-cols-2 ${cards.length > 3 ? 'lg:grid-cols-4' : 'lg:grid-cols-3'}`}>
+        <div className={`mx-auto grid max-w-5xl grid-cols-[minmax(0,1fr)] gap-6 sm:grid-cols-2 ${cards.length > 3 ? 'lg:grid-cols-4' : 'lg:grid-cols-3'}`}>
           {cards.map((c, i) => (
             <Reveal key={c.label} delay={i * 0.08}>
               <a href={c.href} {...(c.ext ? { target: '_blank', rel: 'noopener noreferrer' } : {})} className="card block h-full text-center">

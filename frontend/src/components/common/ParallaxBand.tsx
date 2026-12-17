@@ -1,5 +1,5 @@
 import { useRef, type ReactNode } from 'react';
-import { motion, useReducedMotion, useScroll, useTransform } from 'framer-motion';
+import { m as motion, useReducedMotion, useScroll, useTransform } from 'framer-motion';
 import { Photo, hasImage, manifest } from './Photo';
 
 /** Full-width image band with a slow background parallax and a readable overlay. */

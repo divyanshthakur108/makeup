@@ -1,4 +1,4 @@
-import { motion } from 'framer-motion';
+import { m as motion } from 'framer-motion';
 import { Bloom } from './Bloom';
 import { Photo } from './Photo';
 import { SplitText } from './SplitText';

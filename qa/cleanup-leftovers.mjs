@@ -7,3 +7,4 @@ const A={...J,Authorization:'Bearer '+tok};
 for(const p of (await (await fetch(API+'/admin/portfolio?limit=100',{headers:A})).json()).data.filter(x=>x.title==='QA temp item')) console.log('portfolio',(await fetch(`${API}/admin/portfolio/${p._id}`,{method:'DELETE',headers:A})).status);
 for(const m of (await (await fetch(API+'/admin/media?limit=100',{headers:A})).json()).data.filter(x=>x.originalName==='qa-upload.png')) console.log('media',(await fetch(`${API}/admin/media/${m._id}`,{method:'DELETE',headers:A})).status);
 for(const u of (await (await fetch(API+'/admin/users',{headers:A})).json()).data.filter(x=>x.email.endsWith('@example.test'))) console.log('user',(await fetch(`${API}/admin/users/${u._id}`,{method:'DELETE',headers:A})).status);
+console.log('users now', (await (await fetch(API+'/admin/users',{headers:A})).json()).data.length);

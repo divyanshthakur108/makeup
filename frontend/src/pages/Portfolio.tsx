@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
-import { AnimatePresence, motion } from 'framer-motion';
+import { AnimatePresence, m as motion } from 'framer-motion';
 import { beforeAfter } from '@/content/site';
 import { useCategories, usePortfolio, useSite } from '@/hooks/useContent';
 import { usePageTitle } from '@/hooks/usePageTitle';
@@ -30,11 +30,11 @@ export default function Portfolio() {
             Demonstration content: these are licensed stock photographs, not Monia’s own work. <Link to="/credits" className="underline decoration-champagne underline-offset-4">Image credits</Link>
           </p>
         )}
-        <div role="tablist" aria-label="Portfolio categories" className="mb-12 flex flex-wrap justify-center gap-2 md:gap-3">
+        <div role="tablist" aria-label="Portfolio categories" className="no-scrollbar -mx-6 mb-10 flex snap-x gap-2 overflow-x-auto px-6 pb-2 md:mx-0 md:mb-12 md:flex-wrap md:justify-center md:gap-3 md:overflow-visible md:px-0">
           {portfolioCategories.map((c) => (
             <button
               key={c} role="tab" aria-selected={cat === c} onClick={() => setCat(c)}
-              className={`tap border px-5 py-2.5 text-xs font-medium uppercase tracking-luxe transition duration-500 ease-luxe ${cat === c ? 'border-charcoal bg-charcoal text-ivory' : 'border-champagne/40 hover:border-champagne-dark'}`}
+              className={`tap shrink-0 snap-start border px-5 py-3.5 text-xs font-medium uppercase tracking-luxe transition duration-500 ease-luxe ${cat === c ? 'border-charcoal bg-charcoal text-ivory' : 'border-champagne/40 hover:border-champagne-dark'}`}
             >
               {c}
             </button>

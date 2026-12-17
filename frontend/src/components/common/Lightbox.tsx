@@ -1,11 +1,13 @@
 import { useCallback, useEffect, useRef } from 'react';
 import { useFocusTrap } from '@/hooks/useFocusTrap';
-import { AnimatePresence, motion, type PanInfo } from 'framer-motion';
+import { AnimatePresence, LazyMotion, m as motion, type PanInfo } from 'framer-motion';
 import type { PortfolioItem } from '@/content/site';
 import { useSite } from '@/hooks/useContent';
 import { startScroll, stopScroll } from '@/lib/smoothScroll';
 import { ease } from '@/lib/motion';
 import { Photo, hasImage, manifest } from './Photo';
+
+const loadDragFeatures = () => import('@/lib/motionFeatures').then((r) => r.default);
 
 export function Lightbox({ items, index, onClose, onChange }: {
   items: PortfolioItem[]; index: number | null; onClose: () => void; onChange: (i: number) => void;
@@ -40,7 +42,9 @@ export function Lightbox({ items, index, onClose, onChange }: {
 
   const item = index !== null ? items[index] : null;
   const credit = item?.slot && hasImage(item.slot) ? manifest[item.slot]!.credit : null;
+  // drag (swipe) lives in the larger feature set; it loads with the gallery only
   return (
+    <LazyMotion features={loadDragFeatures}>
     <AnimatePresence>
       {item && (
         <motion.div
@@ -73,5 +77,6 @@ export function Lightbox({ items, index, onClose, onChange }: {
         </motion.div>
       )}
     </AnimatePresence>
+    </LazyMotion>
   );
 }
