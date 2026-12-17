@@ -53,8 +53,8 @@ if (env.STORAGE_DRIVER === 'local') {
 app.use('/api', apiLimiter, rejectOperatorKeys, router);
 
 // Production: this server also serves the built React website, so one URL (and one port) covers site + API.
-// Layout is the same for src (tsx) and dist (tsc): <repo>/backend/{src,dist}/app.* -> <repo>/frontend/dist
-const webRoot = path.resolve(import.meta.dirname, '../../frontend/dist');
+// server/ (tsx) and dist-server/ (tsc) both sit next to dist/, so the same relative path works in dev and production.
+const webRoot = path.resolve(import.meta.dirname, '../dist');
 if (fs.existsSync(path.join(webRoot, 'index.html'))) {
   app.use(express.static(webRoot, { index: false, maxAge: '1h', setHeaders: (res, file) => { if (file.includes(`${path.sep}assets${path.sep}`)) res.setHeader('Cache-Control', 'public, max-age=31536000, immutable'); } }));
   // React Router pages (/booking, /admin ...): reloads and deep links get index.html. API and file URLs keep their 404.

@@ -3,11 +3,11 @@ import mongoose from 'mongoose';
 import { env } from '../config/env.js';
 import { User } from '../models/index.js';
 
-/** Creates or updates the first admin from ADMIN_EMAIL / ADMIN_PASSWORD in backend/.env. Usage: npm run seed:admin */
+/** Creates or updates the first admin from ADMIN_EMAIL / ADMIN_PASSWORD in .env. Usage: npm run seed:admin */
 const email = process.env.ADMIN_EMAIL?.trim().toLowerCase();
 const password = process.env.ADMIN_PASSWORD;
 if (!email || !password || password.length < 10) {
-  console.error('Set ADMIN_EMAIL and ADMIN_PASSWORD (min 10 characters) in backend/.env first.');
+  console.error('Set ADMIN_EMAIL and ADMIN_PASSWORD (min 10 characters) in .env first.');
   process.exit(1);
 }
 await mongoose.connect(env.MONGODB_URI);

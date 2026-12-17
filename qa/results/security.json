@@ -92,7 +92,7 @@
   {
     "name": "Security header content-security-policy present",
     "pass": true,
-    "detail": "default-src 'self';base-uri 'self';font-src 'self' https: data:;form-action 'self';frame-ancestors 'self';img-src 'self' data:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' https: 'unsafe-inline';upgrade-insecure-requests"
+    "detail": "default-src 'self';base-uri 'self';font-src 'self' data:;form-action 'self';frame-ancestors 'self';img-src 'self' data: blob:;object-src 'none';script-src 'self';script-src-attr 'none';style-src 'self' 'unsafe-inline';connect-src 'self';frame-src 'none'"
   },
   {
     "name": "Security header referrer-policy present",
@@ -147,7 +147,7 @@
   {
     "name": "Regex-special search input is escaped (no ReDoS / error)",
     "pass": true,
-    "detail": "9 ms"
+    "detail": "7 ms"
   },
   {
     "name": "Mass assignment (status/adminNotes/_id) ignored on public form",
@@ -197,7 +197,7 @@
   {
     "name": "Path-traversal filename cannot choose where the file is stored",
     "pass": true,
-    "detail": "key=8764f4b4-8b71-45d2-bd6a-9ead692518ed.webp url=/uploads/8764f4b4-8b71-45d2-bd6a-9ead692518ed.webp"
+    "detail": "key=50b61cce-a27e-4b53-91fa-d30cd5672488.webp url=/uploads/50b61cce-a27e-4b53-91fa-d30cd5672488.webp"
   },
   {
     "name": "Uploaded file is served as an image with nosniff",

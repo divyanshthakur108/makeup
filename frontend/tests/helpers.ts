@@ -3,9 +3,9 @@ import mongoose from 'mongoose';
 import request from 'supertest';
 import sharp from 'sharp';
 import { afterAll, beforeAll } from 'vitest';
-import { app } from '../src/app.js';
-import { connectDB } from '../src/config/db.js';
-import * as M from '../src/models/index.js';
+import { app } from '../server/app.js';
+import { connectDB } from '../server/config/db.js';
+import * as M from '../server/models/index.js';
 
 export const api = () => request(app);
 export const PASSWORD = 'Sup3rSecret-test';

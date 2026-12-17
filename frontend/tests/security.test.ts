@@ -1,7 +1,7 @@
 import express from 'express';
 import request from 'supertest';
 import { describe, expect, it } from 'vitest';
-import { makeLimiter } from '../src/middleware/security.js';
+import { makeLimiter } from '../server/middleware/security.js';
 import { api, useDb } from './helpers.js';
 
 useDb();

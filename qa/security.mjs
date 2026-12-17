@@ -7,7 +7,7 @@ import { save } from './lib.mjs';
 const API = process.env.API || 'http://localhost:5050/api';
 const ORIGIN = new URL(API).origin;
 const env = Object.fromEntries(
-  fs.readFileSync(path.resolve(import.meta.dirname, '..', 'backend', '.env'), 'utf8').split(/\r?\n/).filter((l) => l.includes('=')).map((l) => [l.slice(0, l.indexOf('=')), l.slice(l.indexOf('=') + 1)]),
+  fs.readFileSync(path.resolve(import.meta.dirname, '..', 'frontend', '.env'), 'utf8').split(/\r?\n/).filter((l) => l.includes('=')).map((l) => [l.slice(0, l.indexOf('=')), l.slice(l.indexOf('=') + 1)]),
 );
 const J = { 'content-type': 'application/json' };
 const results = [];

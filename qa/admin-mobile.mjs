@@ -2,7 +2,7 @@
 import fs from 'node:fs'; import path from 'node:path';
 import { BASE, launch, save } from './lib.mjs';
 const API = process.env.API || 'http://localhost:5051/api';
-const env = Object.fromEntries(fs.readFileSync(path.resolve(import.meta.dirname, '..', 'backend', '.env'), 'utf8').split(/\r?\n/).filter((l) => l.includes('=')).map((l) => [l.slice(0, l.indexOf('=')), l.slice(l.indexOf('=') + 1)]));
+const env = Object.fromEntries(fs.readFileSync(path.resolve(import.meta.dirname, '..', 'frontend', '.env'), 'utf8').split(/\r?\n/).filter((l) => l.includes('=')).map((l) => [l.slice(0, l.indexOf('=')), l.slice(l.indexOf('=') + 1)]));
 const J = { 'content-type': 'application/json' };
 const call = async (p, o = {}) => { const r = await fetch(API + p, o); return { s: r.status, b: await r.json().catch(() => null) }; };
 const root = (await call('/auth/login', { method: 'POST', headers: J, body: JSON.stringify({ email: env.ADMIN_EMAIL, password: env.ADMIN_PASSWORD }) })).b.data.token;

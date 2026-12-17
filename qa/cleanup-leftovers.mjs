@@ -1,6 +1,6 @@
 import fs from 'node:fs'; import path from 'node:path';
 const API='http://localhost:5051/api';
-const env=Object.fromEntries(fs.readFileSync(path.resolve(import.meta.dirname,'..','backend','.env'),'utf8').split(/\r?\n/).filter(l=>l.includes('=')).map(l=>[l.slice(0,l.indexOf('=')),l.slice(l.indexOf('=')+1)]));
+const env=Object.fromEntries(fs.readFileSync(path.resolve(import.meta.dirname,'..','frontend','.env'),'utf8').split(/\r?\n/).filter(l=>l.includes('=')).map(l=>[l.slice(0,l.indexOf('=')),l.slice(l.indexOf('=')+1)]));
 const J={'content-type':'application/json'};
 const tok=(await (await fetch(API+'/auth/login',{method:'POST',headers:J,body:JSON.stringify({email:env.ADMIN_EMAIL,password:env.ADMIN_PASSWORD})})).json()).data.token;
 const A={...J,Authorization:'Bearer '+tok};

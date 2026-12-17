@@ -6,7 +6,7 @@ import sharp from 'sharp';
 import { BASE, SHOTS, launch, attachWatchers, newSink, save } from './lib.mjs';
 
 const API = process.env.API || 'http://localhost:5051/api';
-const env = Object.fromEntries(fs.readFileSync(path.resolve(import.meta.dirname, '..', 'backend', '.env'), 'utf8').split(/\r?\n/).filter((l) => l.includes('=')).map((l) => [l.slice(0, l.indexOf('=')), l.slice(l.indexOf('=') + 1)]));
+const env = Object.fromEntries(fs.readFileSync(path.resolve(import.meta.dirname, '..', 'frontend', '.env'), 'utf8').split(/\r?\n/).filter((l) => l.includes('=')).map((l) => [l.slice(0, l.indexOf('=')), l.slice(l.indexOf('=') + 1)]));
 const J = { 'content-type': 'application/json' };
 const results = [];
 const check = (name, pass, detail = '') => { results.push({ name, pass: !!pass, detail }); console.log(`${pass ? 'PASS' : 'FAIL'}  ${name}${detail ? '  — ' + detail : ''}`); };

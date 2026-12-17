@@ -2,8 +2,8 @@ import fs from 'node:fs';
 import path from 'node:path';
 import sharp from 'sharp';
 import { beforeAll, describe, expect, it } from 'vitest';
-import { assertSafeKey, uploadRoot } from '../src/storage/index.js';
-import { safeDisplayName } from '../src/services/media.js';
+import { assertSafeKey, uploadRoot } from '../server/storage/index.js';
+import { safeDisplayName } from '../server/services/media.js';
 import { api, loginAs, png, useDb } from './helpers.js';
 
 useDb();

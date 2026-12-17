@@ -2,39 +2,42 @@
 
 Full-stack website: React + Vite + TypeScript + Tailwind + Framer Motion + React Router + TanStack Query (frontend) and Node + Express + TypeScript + MongoDB/Mongoose + JWT + Zod (backend).
 
-## Structure (one full-stack app)
+## Structure (one full-stack app, everything in `frontend/`)
 ```
-package.json       the only package.json (all dependencies and scripts); one package-lock.json
-frontend/          React + Vite website (source, configs, public assets)
-backend/           Express + MongoDB API; in production it also serves the built website
-scripts/dev.mjs    runs API + website together
-vercel.json        Vercel Services config (needs revisiting for the single-package layout)
-qa/                browser audit scripts (separate install, not part of the app)
-docs/              screenshots and reports
+frontend/
+  package.json       the only package.json + package-lock.json (all scripts and dependencies)
+  src/               React website (browser code)
+  server/            Express API: config, routes, controllers, models, storage, scripts
+  tests/             API tests (vitest + supertest)
+  public/  scripts/  static assets and build/dev tooling
+  uploads/           locally stored uploaded images (git-ignored contents)
+  .env               ALL settings; only VITE_* variables ever reach the browser
+docs/  qa/           screenshots and reports; browser audit scripts (own install)
 ```
 
 ## Setup
-Requires Node >= 22.12 and a MongoDB instance.
+Requires Node >= 22.12 and a MongoDB instance. Run everything from `frontend/`.
 
 ```bash
-npm install                                     # single install at the root
-cp backend/.env.example backend/.env            # set JWT_SECRET (32+ chars), MONGODB_URI, admin login
-cp frontend/.env.example frontend/.env
+cd frontend
+npm install
+cp .env.example .env     # set JWT_SECRET (32+ chars), MONGODB_URI, ADMIN_EMAIL / ADMIN_PASSWORD
 ```
 
 ## Run
 ```bash
-npm run dev      # development: open http://localhost:5180 (website; /api is proxied to the API on 5050)
-npm run build    # compiles the API and builds the website into frontend/dist
-npm start        # production: ONE URL, http://localhost:5050 serves the website and /api
-npm test         # API tests (use a *_test database)
-npm run lint     # lint both
+npm run dev      # development: http://localhost:5180 (website, with /api proxied to the API on 5050)
+npm run build    # compiles the server to dist-server/ and builds the website to dist/
+npm start        # production: ONE URL, http://localhost:5050 -> website + /api + /uploads
+npm test         # API tests (own *_test database)
+npm run lint
 npm run typecheck
-npm run check:atlas   # connects using backend/.env.atlas.local (git-ignored) and lists collections/indexes
+npm run seed:admin | seed:content | check:atlas
 ```
+API reference: `frontend/docs/API.md`.
 
 ## Environment variables
-Real values live only in untracked `.env` files. See `backend/.env.example` and `frontend/.env.example`. The backend refuses to start if `JWT_SECRET` is missing or shorter than 32 characters.
+Real values live only in untracked `.env` files. See `frontend/.env.example`. The backend refuses to start if `JWT_SECRET` is missing or shorter than 32 characters.
 
 ## API (so far)
 | Method | Path | Auth |
@@ -61,11 +64,11 @@ All copy, services, FAQs, gallery, testimonials and contact details live in `fro
 
 ## Backend, admin dashboard and API
 
-The backend (`backend/`) provides secure admin login with roles, CRUD for services, portfolio, gallery categories, testimonials, appointment requests, contact messages, website settings and media uploads. Every public page and form on the site reads and writes through this API.
+The API (`frontend/server/`) provides secure admin login with roles, CRUD for services, portfolio, gallery categories, testimonials, appointment requests, contact messages, website settings and media uploads. Every public page and form on the site reads and writes through this API.
 
-- **API reference:** `backend/docs/API.md`
+- **API reference:** `frontend/docs/API.md`
 - **Tests:** `cd backend && npm test` (isolated database, never touches real data)
-- **First run:** set ADMIN_EMAIL and ADMIN_PASSWORD in `backend/.env`, then `npm run seed:admin` and `npm run seed:content`
+- **First run:** set ADMIN_EMAIL and ADMIN_PASSWORD in `frontend/.env`, then `npm run seed:admin` and `npm run seed:content`
 - **Dashboard:** open `/admin` on the site and sign in. Manage enquiries, services, portfolio, photos, settings and team members from there.
 - **Storage:** local disk in development; set `STORAGE_DRIVER=s3` plus the S3 variables for production object storage.
 
