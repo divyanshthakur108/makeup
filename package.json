@@ -1,0 +1,22 @@
+{
+  "name": "monia-makeup-artist",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Monia Makeup Artist - website (frontend) and API (backend) in one npm-workspaces monorepo",
+  "workspaces": ["frontend", "backend"],
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "dev:frontend": "npm run dev -w frontend",
+    "dev:backend": "npm run dev -w backend",
+    "build": "npm run build -w backend && npm run build -w frontend",
+    "start": "npm start -w backend",
+    "preview": "npm run preview -w frontend",
+    "test": "npm test -w backend",
+    "lint": "npm run lint -w backend && npm run lint -w frontend",
+    "typecheck": "npm run typecheck -w backend && npm run typecheck -w frontend",
+    "seed:admin": "npm run seed:admin -w backend",
+    "seed:content": "npm run seed:content -w backend",
+    "check:atlas": "npm run check:atlas -w backend"
+  }
+}

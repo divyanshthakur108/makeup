@@ -9,6 +9,7 @@
     "start": "node dist/server.js",
     "seed:admin": "tsx src/scripts/seed-admin.ts",
     "typecheck": "tsc --noEmit",
+    "check:atlas": "tsx src/scripts/atlas-check.ts",
     "seed:content": "tsx src/scripts/seed-content.ts",
     "test": "vitest run",
     "test:watch": "vitest",
