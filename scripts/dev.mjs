@@ -2,8 +2,8 @@
 import { spawn } from 'node:child_process';
 
 const jobs = [
-  ['api', 'npm run dev -w backend', '\x1b[36m'],
-  ['web', 'npm run dev -w frontend', '\x1b[35m'],
+  ['api', 'npm run dev:api', '\x1b[36m'],
+  ['web', 'npm run dev:web', '\x1b[35m'],
 ];
 const children = jobs.map(([name, cmd, color]) => {
   const child = spawn(cmd, { shell: true, stdio: ['ignore', 'pipe', 'pipe'] });

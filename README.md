@@ -2,35 +2,35 @@
 
 Full-stack website: React + Vite + TypeScript + Tailwind + Framer Motion + React Router + TanStack Query (frontend) and Node + Express + TypeScript + MongoDB/Mongoose + JWT + Zod (backend).
 
-## Structure (npm-workspaces monorepo)
+## Structure (one full-stack app)
 ```
-package.json   root scripts + workspaces (frontend, backend); one package-lock.json
-vercel.json    Vercel Services config (frontend at /, API at /api)
-frontend/      React + Vite website
-backend/       Express + MongoDB API
-scripts/       dev.mjs (runs both with one command)
-qa/            browser audit scripts (separate install, not part of the site)
-docs/          screenshots and reports
+package.json       the only package.json (all dependencies and scripts); one package-lock.json
+frontend/          React + Vite website (source, configs, public assets)
+backend/           Express + MongoDB API; in production it also serves the built website
+scripts/dev.mjs    runs API + website together
+vercel.json        Vercel Services config (needs revisiting for the single-package layout)
+qa/                browser audit scripts (separate install, not part of the app)
+docs/              screenshots and reports
 ```
 
 ## Setup
 Requires Node >= 22.12 and a MongoDB instance.
 
 ```bash
-npm install                                     # one install at the root covers both packages
+npm install                                     # single install at the root
 cp backend/.env.example backend/.env            # set JWT_SECRET (32+ chars), MONGODB_URI, admin login
 cp frontend/.env.example frontend/.env
 ```
 
 ## Run
 ```bash
-npm run dev      # API http://localhost:5050 + website http://localhost:5180 (proxies /api)
-npm run build    # backend (tsc) then frontend (tsc + vite)
-npm start        # production API from backend/dist
-npm test         # backend tests (use a *_test database)
-npm run lint     # both packages
+npm run dev      # development: open http://localhost:5180 (website; /api is proxied to the API on 5050)
+npm run build    # compiles the API and builds the website into frontend/dist
+npm start        # production: ONE URL, http://localhost:5050 serves the website and /api
+npm test         # API tests (use a *_test database)
+npm run lint     # lint both
 npm run typecheck
-npm run check:atlas   # connects with backend/.env.atlas.local (git-ignored) and lists collections/indexes
+npm run check:atlas   # connects using backend/.env.atlas.local (git-ignored) and lists collections/indexes
 ```
 
 ## Environment variables
@@ -48,7 +48,7 @@ Real values live only in untracked `.env` files. See `backend/.env.example` and 
 No admin user is seeded; create one yourself with a hashed password (a seed script is a planned step).
 
 ## Scripts
-Run everything from the repository root (see **Run**). Per-package scripts still work with `npm run <script> -w frontend|backend`.
+All scripts run from the repository root (see **Run**).
 
 ## Frontend content (no code changes needed)
 All copy, services, FAQs, gallery, testimonials and contact details live in `frontend/src/content/site.ts`.
