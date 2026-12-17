@@ -5,3 +5,8 @@ dist
 !.env.example
 *.log
 .DS_Store
+
+# build/cache and runtime data
+*.tsbuildinfo
+backend/uploads/*
+!backend/uploads/.gitkeep
